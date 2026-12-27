@@ -1,6 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { repository } from './gh-pages.mjs';
 
 const shallow = execFileSync('git', ['rev-parse', '--is-shallow-repository'], { encoding: 'utf8' });
 if (shallow.trim() === 'true') execFileSync('git', ['fetch', '--unshallow'], { stdio: 'inherit' });
@@ -11,7 +12,7 @@ const tags = execFileSync(
     'ls-remote',
     '--refs',
     '--sort=-version:refname',
-    'https://github.com/EndstoneMC/endstone.git',
+    repository,
     'refs/tags/v0.11.*',
   ],
   { encoding: 'utf8' },

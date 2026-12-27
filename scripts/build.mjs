@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import config from '../wrangler.json' with { type: 'json' };
+import { repository } from './gh-pages.mjs';
 
 const root = path.join(import.meta.dirname, '..');
 const site = path.join(root, config.assets.directory);
@@ -16,7 +17,7 @@ execFileSync(
     '--branch=gh-pages',
     '--config=core.autocrlf=false',
     '--config=core.symlinks=false',
-    'https://github.com/EndstoneMC/endstone.git',
+    repository,
     site,
   ],
   { stdio: 'inherit' },
