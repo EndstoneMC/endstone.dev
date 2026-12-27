@@ -24,6 +24,7 @@ execFileSync(
 
 const versions = JSON.parse(fs.readFileSync(inSite('versions.json'), 'utf8'));
 for (const { version, aliases } of versions) {
+  fs.rmSync(inSite(version, '404.html'));
   for (const alias of aliases) {
     fs.rmSync(inSite(alias));
     fs.cpSync(inSite(version), inSite(alias), { recursive: true });
