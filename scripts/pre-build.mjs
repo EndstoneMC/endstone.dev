@@ -1,0 +1,45 @@
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+
+const tags = execFileSync(
+  'git',
+  [
+    'ls-remote',
+    '--refs',
+    '--sort=-version:refname',
+    'https://github.com/EndstoneMC/endstone.git',
+    'refs/tags/v0.11.*',
+  ],
+  { encoding: 'utf8' },
+);
+const [, version] = tags.match(/refs\/tags\/v(.+)/);
+const response = await fetch(
+  `https://raw.githubusercontent.com/EndstoneMC/endstone/v${version}/CHANGELOG.md`,
+);
+if (!response.ok) throw new Error(`${response.url}: ${response.status}`);
+
+const changelog = (await response.text())
+  .replace(/^# .*\n/, '')
+  .replace(/^## \[Unreleased]$/m, '## Unreleased\n\n[Full Changelog][Unreleased]')
+  .replace(
+    /^## \[(.+)] - (.+)$/gm,
+    (_, name, date) =>
+      `## ${name} - ${date} [#${name.replaceAll('.', '')}-${date}]\n\n[Full Changelog][${name}]`,
+  )
+  .replace(/^### .+$/gm, '$& [!toc]');
+
+const generated = path.join(import.meta.dirname, '../content/generated/v0.11');
+fs.mkdirSync(generated, { recursive: true });
+fs.writeFileSync(path.join(generated, 'changelog.md'), changelog);
+fs.writeFileSync(
+  path.join(generated, 'pip-show.txt'),
+  `Name: endstone
+Version: ${version}
+Summary: Endstone offers a plugin API for Bedrock Dedicated Servers, supporting both Python and C++.
+Home-page:
+Author:
+Author-email: Vincent Wu <magicdroidx@gmail.com>
+License: Apache License
+`,
+);
