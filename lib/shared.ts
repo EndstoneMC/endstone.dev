@@ -1,6 +1,7 @@
 import { createGetUrl } from 'fumadocs-core/source';
 
 export const appName = 'Endstone';
+export const siteUrl = 'https://endstone.dev';
 export const docsRoute = '/docs';
 export const docsImageRoute = '/og/docs';
 
