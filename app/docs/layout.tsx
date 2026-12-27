@@ -4,7 +4,7 @@ import { DocsLayout } from 'fumadocs-ui/layouts/docs';
 import type { LinkItemType } from 'fumadocs-ui/layouts/shared';
 import { baseOptions, linkItems } from '@/lib/layout.shared';
 
-const oldVersions = ['v0.7', 'v0.6', 'v0.5', 'v0.4'];
+const oldVersions = ['v0.6', 'v0.5', 'v0.4'];
 
 const otherVersions: LinkItemType = {
   type: 'menu',
