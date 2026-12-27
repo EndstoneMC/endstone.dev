@@ -1,11 +1,16 @@
 import type { MetadataRoute } from 'next';
 import { siteUrl } from '@/lib/shared';
 import { source } from '@/lib/source';
+import { getVersion, latestVersion } from '@/lib/version';
 
 export const revalidate = false;
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ['', ...source.getPages().map((page) => page.url)].map((url) => ({
+  const pages = source
+    .getPages()
+    .filter((page) => (getVersion(page.url) ?? latestVersion) === latestVersion);
+
+  return ['', ...pages.map((page) => page.url)].map((url) => ({
     url: `${siteUrl}${url}/`,
   }));
 }

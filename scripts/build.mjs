@@ -35,6 +35,11 @@ for (const { version, aliases } of versions) {
 const commit = execFileSync('git', ['-C', site, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 fs.rmSync(inSite('.git'), { recursive: true, force: true });
 fs.rmSync(inSite('index.html'));
+const hidden = ['v0.4', 'v0.5', 'v0.6', 'v0.7', 'v0.8', 'v0.9', 'v0.10'].flatMap((version) => [
+  `/${version}/*`,
+  `/docs/${version}/*`,
+  `/llms.mdx/docs/${version}*`,
+]);
 fs.writeFileSync(
   inSite('_headers'),
   `/*
@@ -46,27 +51,9 @@ fs.writeFileSync(
 /:version/objects.inv
   Content-Type: application/octet-stream
 
-/v0.4/*
+${hidden.map((address) => `${address}
   X-Robots-Tag: noindex
-
-/v0.5/*
-  X-Robots-Tag: noindex
-
-/v0.6/*
-  X-Robots-Tag: noindex
-
-/v0.7/*
-  X-Robots-Tag: noindex
-
-/v0.8/*
-  X-Robots-Tag: noindex
-
-/v0.9/*
-  X-Robots-Tag: noindex
-
-/v0.10/*
-  X-Robots-Tag: noindex
-
+`).join('\n')}
 https://:version.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
 `,
