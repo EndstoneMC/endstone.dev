@@ -22,6 +22,20 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   const page = source.getPage(params.slug);
   if (!page) notFound();
 
+  if (page.type === 'reference') {
+    const renderer = await page.data.load();
+    const { body } = await renderer.render(
+      getMDXComponents({ a: createRelativeLink(source, page) }),
+    );
+    const { toc } = await renderer.render({ small: () => null });
+
+    return (
+      <DocsPage toc={toc.filter((item) => item.depth > 1)}>
+        <DocsBody className="[&_td_p]:my-0">{body}</DocsBody>
+      </DocsPage>
+    );
+  }
+
   const { body: MDX, toc } = await page.data.load();
   const commits = page.data.lastModified ? [] : await getCommits(`content/docs/${page.path}`);
   const lastModified = page.data.lastModified ?? commits[0]?.date;
@@ -72,8 +86,6 @@ export async function generateMetadata(props: PageProps<'/docs/[[...slug]]'>): P
     title: page.data.title,
     description: page.data.description,
     alternates: { canonical: `${page.url}/` },
-    openGraph: {
-      images: getPageImageUrl(page).url,
-    },
+    openGraph: page.type === 'docs' ? { images: getPageImageUrl(page).url } : undefined,
   };
 }

@@ -1,26 +1,6 @@
+import { VersionedDocsLayout } from '@/components/docs-layout';
 import { source } from '@/lib/source';
-import { flattenTree } from 'fumadocs-core/page-tree';
-import { DocsLayout } from 'fumadocs-ui/layouts/docs';
-import type { LinkItemType } from 'fumadocs-ui/layouts/shared';
-import { baseOptions, linkItems } from '@/lib/layout.shared';
-
-const otherVersions: LinkItemType = {
-  type: 'menu',
-  text: 'Other versions',
-  items: [{ text: 'develop', url: '/latest/', external: true }],
-};
 
 export default function Layout({ children }: LayoutProps<'/docs'>) {
-  return (
-    <DocsLayout
-      tree={source.getPageTree()}
-      {...baseOptions()}
-      links={[otherVersions, ...linkItems]}
-      tabs={{
-        transform: (option, version) => ({ ...option, url: flattenTree(version.children)[0].url }),
-      }}
-    >
-      {children}
-    </DocsLayout>
-  );
+  return <VersionedDocsLayout tree={source.getPageTree()}>{children}</VersionedDocsLayout>;
 }

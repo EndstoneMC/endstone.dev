@@ -2,6 +2,8 @@ import { createFromSource } from 'fumadocs-core/search/server';
 import { source } from '@/lib/source';
 import { getVersion, latestVersion } from '@/lib/version';
 
+const cppFile = /\/reference\/cpp\/(files|dir_\w+|\w+_8h(_source)?)$/;
+
 export const revalidate = false;
 
 export async function GET(
@@ -10,13 +12,31 @@ export async function GET(
 ) {
   const { version } = await params;
   const getPages = () =>
-    source.getPages().filter((page) => (getVersion(page.url) ?? latestVersion) === version);
+    source
+      .getPages()
+      .filter((page) => (getVersion(page.url) ?? latestVersion) === version)
+      .filter((page) => !cppFile.test(page.url));
 
   return createFromSource(
     { ...source, getPages },
     {
+      async buildIndex(page) {
+        const { headings, contents } = await page.data.structuredData();
+        const guide = page.type === 'docs';
+        return {
+          title: page.data.title,
+          description: page.data.description,
+          url: page.url,
+          id: page.url,
+          structuredData: guide
+            ? { headings, contents }
+            : { headings: headings.slice(1), contents: [] },
+          tag: page.url.match(/\/reference\/(python|cpp)\//)?.[1] ?? 'docs',
+        };
+      },
       // https://docs.orama.com/docs/orama-js/supported-languages
       language: 'english',
+      sort: { enabled: false },
     },
   ).staticGET();
 }
