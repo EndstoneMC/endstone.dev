@@ -17,6 +17,8 @@ yarn dev
 
 Open http://localhost:3000 with your browser to see the result.
 
+Outside Linux x64, `pnpm dev` and `pnpm build` need Doxygen 1.18.0 on PATH.
+
 ## Explore
 
 In the project, you can see:

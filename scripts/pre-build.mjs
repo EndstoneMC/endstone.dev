@@ -1,6 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { doxygen } from './doxygen.mjs';
 import { repository } from './gh-pages.mjs';
 
 const shallow = execFileSync('git', ['rev-parse', '--is-shallow-repository'], { encoding: 'utf8' });
@@ -47,3 +48,5 @@ Author-email: Vincent Wu <magicdroidx@gmail.com>
 License: Apache License
 `,
 );
+
+execFileSync(await doxygen(), ['--version'], { stdio: 'inherit' });
