@@ -3,27 +3,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { siteUrl } from '../lib/shared.ts';
 import { latestVersion } from '../lib/version.ts';
-import config from '../wrangler.json' with { type: 'json' };
-import { repository } from './gh-pages.mjs';
+import { site } from './gh-pages.mjs';
 
 const root = path.join(import.meta.dirname, '..');
-const site = path.join(root, config.assets.directory);
 const inSite = (...names) => path.join(site, ...names);
-
-fs.rmSync(site, { recursive: true, force: true });
-execFileSync(
-  'git',
-  [
-    'clone',
-    '--depth=1',
-    '--branch=gh-pages',
-    '--config=core.autocrlf=false',
-    '--config=core.symlinks=false',
-    repository,
-    site,
-  ],
-  { stdio: 'inherit' },
-);
 
 const versions = JSON.parse(fs.readFileSync(inSite('versions.json'), 'utf8'));
 for (const { version, aliases } of versions) {
