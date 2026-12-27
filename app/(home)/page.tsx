@@ -1,15 +1,18 @@
-import Link from 'next/link';
-import { appName } from '@/lib/shared';
+import { DocsBody, DocsTitle } from 'fumadocs-ui/layouts/docs/page';
+import { createRelativeLink } from 'fumadocs-ui/mdx';
+import { getMDXComponents } from '@/components/mdx';
+import { source } from '@/lib/source';
 
-export default function HomePage() {
+export default async function HomePage() {
+  const page = source.getPage(['v0.11'])!;
+  const { body: MDX } = await page.data.load();
+
   return (
-    <div className="flex flex-col justify-center text-center flex-1">
-      <h1 className="text-2xl font-bold mb-4">{appName}</h1>
-      <p>
-        <Link href="/docs/v0.11" className="font-medium underline">
-          Documentation
-        </Link>
-      </p>
+    <div className="mx-auto w-full max-w-[900px] px-4 py-12">
+      <DocsTitle>{page.data.title}</DocsTitle>
+      <DocsBody>
+        <MDX components={getMDXComponents({ a: createRelativeLink(source, page) })} />
+      </DocsBody>
     </div>
   );
 }
