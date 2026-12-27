@@ -1,0 +1,47 @@
+---
+title: Start your server
+comments: true
+lastModified: 2024-05-03T16:03:30Z
+authors: [wu-vincent]
+---
+
+After you've [installed] Endstone, you can bootstrap your server using the `endstone` executable. Go to the directory
+where you want your server to be located and enter:
+
+```
+endstone
+```
+
+Alternatively, if you're running Endstone from within Docker, use:
+
+<Tabs groupId="platform" items={["Linux / Powershell", "Command Prompt"]} persist>
+<Tab value="Linux / Powershell">
+
+```
+docker run --rm -it -v ${PWD}:/home/endstone -p 19132:19132/udp endstone/endstone
+```
+
+</Tab>
+<Tab value="Command Prompt">
+
+```
+docker run --rm -it -v "%cd%":/home/endstone -p 19132:19132/udp endstone/endstone
+```
+
+</Tab>
+</Tabs>
+
+You should see this in your console:
+
+![Start your server](./start-your-server.png)
+
+<Callout title="Tip" type="idea">
+
+The first time you run the bootstrap, it will need to download the [Bedrock Dedicated Server] from the official
+mirror. Press <kbd>Y</kbd> and <kbd>Enter</kbd> to continue.
+
+</Callout>
+
+[installed]: ./installation.mdx
+
+[Bedrock Dedicated Server]: https://www.minecraft.net/en-us/download/server/bedrock
