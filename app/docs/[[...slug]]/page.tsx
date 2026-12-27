@@ -5,6 +5,7 @@ import {
   DocsPage,
   DocsTitle,
   MarkdownCopyButton,
+  PageLastUpdate,
   ViewOptionsPopover,
 } from 'fumadocs-ui/layouts/docs/page';
 import { notFound } from 'next/navigation';
@@ -12,6 +13,8 @@ import { Comments } from '@/components/comments';
 import { getMDXComponents } from '@/components/mdx';
 import type { Metadata } from 'next';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
+import { getCommits } from '@/lib/history';
+import { GitContributors } from 'fumadocs-page-history/ui';
 import { getPageImageUrl, gitConfig } from '@/lib/shared';
 
 export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
@@ -20,6 +23,7 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   if (!page) notFound();
 
   const { body: MDX, toc } = await page.data.load();
+  const commits = await getCommits(`content/docs/${page.path}`);
   const markdownUrl = `/llms.mdx${page.url}.md`;
 
   return (
@@ -41,6 +45,12 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
           })}
         />
       </DocsBody>
+      {commits.length > 0 && (
+        <>
+          <GitContributors commits={commits} />
+          <PageLastUpdate date={new Date(commits[0].date)} />
+        </>
+      )}
       {page.data.comments && <Comments term={`stable/${page.slugs.slice(1).join('/')}/`} />}
     </DocsPage>
   );
