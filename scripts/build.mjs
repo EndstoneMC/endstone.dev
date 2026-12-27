@@ -45,6 +45,27 @@ fs.writeFileSync(
 /:version/objects.inv
   Content-Type: application/octet-stream
 
+/v0.4/*
+  X-Robots-Tag: noindex
+
+/v0.5/*
+  X-Robots-Tag: noindex
+
+/v0.6/*
+  X-Robots-Tag: noindex
+
+/v0.7/*
+  X-Robots-Tag: noindex
+
+/v0.8/*
+  X-Robots-Tag: noindex
+
+/v0.9/*
+  X-Robots-Tag: noindex
+
+/v0.10/*
+  X-Robots-Tag: noindex
+
 https://:version.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
 `,
