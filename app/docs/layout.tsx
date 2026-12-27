@@ -4,15 +4,10 @@ import { DocsLayout } from 'fumadocs-ui/layouts/docs';
 import type { LinkItemType } from 'fumadocs-ui/layouts/shared';
 import { baseOptions, linkItems } from '@/lib/layout.shared';
 
-const oldVersions = ['v0.4'];
-
 const otherVersions: LinkItemType = {
   type: 'menu',
   text: 'Other versions',
-  items: [
-    { text: 'develop', url: '/latest/', external: true },
-    ...oldVersions.map((version) => ({ text: version, url: `/${version}/`, external: true })),
-  ],
+  items: [{ text: 'develop', url: '/latest/', external: true }],
 };
 
 export default function Layout({ children }: LayoutProps<'/docs'>) {
