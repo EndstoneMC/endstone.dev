@@ -2,6 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "endstone-dev",
   "compatibility_date": "2026-12-17",
+  "routes": [{ "pattern": "endstone.dev", "custom_domain": true }],
   "preview_urls": true,
   "assets": {
     "directory": "build",
