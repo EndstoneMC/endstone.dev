@@ -49,4 +49,12 @@ https://:version.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
 `,
 );
-fs.cpSync(path.join(root, 'out'), site, { recursive: true, force: false, errorOnExist: true });
+
+const out = path.join(root, 'out');
+for (const name of fs.readdirSync(out)) {
+  fs.cpSync(path.join(out, name), inSite(name), {
+    recursive: true,
+    force: false,
+    errorOnExist: true,
+  });
+}
