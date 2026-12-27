@@ -13,7 +13,7 @@ import { Comments } from '@/components/comments';
 import { getMDXComponents } from '@/components/mdx';
 import type { Metadata } from 'next';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
-import { getCommits } from '@/lib/history';
+import { getAuthors, getCommits } from '@/lib/history';
 import { GitContributors } from 'fumadocs-page-history/ui';
 import { getPageImageUrl, gitConfig } from '@/lib/shared';
 
@@ -23,7 +23,8 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   if (!page) notFound();
 
   const { body: MDX, toc } = await page.data.load();
-  const commits = await getCommits(`content/docs/${page.path}`);
+  const commits = page.data.lastModified ? [] : await getCommits(`content/docs/${page.path}`);
+  const lastModified = page.data.lastModified ?? commits[0]?.date;
   const markdownUrl = `/llms.mdx${page.url}.md`;
 
   return (
@@ -45,10 +46,10 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
           })}
         />
       </DocsBody>
-      {commits.length > 0 && (
+      {lastModified && (
         <>
-          <GitContributors commits={commits} />
-          <PageLastUpdate date={new Date(commits[0].date)} />
+          <GitContributors commits={commits} authors={getAuthors(page.data.authors ?? [])} />
+          <PageLastUpdate date={new Date(lastModified)} />
         </>
       )}
       {page.data.comments && (

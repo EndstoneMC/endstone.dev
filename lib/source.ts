@@ -2,6 +2,7 @@ import { llms, loader } from 'fumadocs-core/source';
 import { docsRoute } from './shared';
 import { applyMdxPreset } from 'fumadocs-mdx/config';
 import { defineDocs } from 'fumadocs-mdx/macro';
+import { gitChangelogSchema } from 'fumadocs-page-history/schema';
 import remarkGithub from 'remark-github';
 import { metaSchema, pageSchema } from 'fumadocs-core/source/schema';
 import { z } from 'zod';
@@ -10,7 +11,9 @@ const docs = defineDocs({
   dir: 'content/docs',
   docs: {
     schema: pageSchema.extend({
+      authors: gitChangelogSchema.shape.authors,
       comments: z.boolean().optional(),
+      lastModified: z.coerce.date().optional(),
     }),
     mdxOptions: applyMdxPreset({
       remarkPlugins: [
