@@ -1,0 +1,11 @@
+{
+  "title": "Getting Started",
+  "defaultOpen": true,
+  "pages": [
+    "installation",
+    "start-your-server",
+    "project-structure",
+    "contributing",
+    "faq"
+  ]
+}

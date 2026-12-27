@@ -1,0 +1,120 @@
+---
+title: Register event listeners
+---
+
+Endstone provides a powerful event system that allows plugins to listen to various events that happen in the
+server. Let's walk you through registering a simple event listener.
+
+## Add event handlers [#add-event-handlers]
+
+Let's say your plugin want to listen to when a player joins the server and send a message to inform everyone on the
+server.
+
+<Tabs groupId="language" items={["Python", "C++"]} persist>
+<Tab value="Python">
+
+```python title="src/endstone_my_plugin/my_plugin.py" lineNumbers
+# [!code highlight:2]
+from endstone import ColorFormat
+from endstone.event import event_handler, PlayerJoinEvent
+from endstone.plugin import Plugin
+
+class MyPlugin(Plugin):
+    api_version = "0.11"
+
+    # ...
+
+    def on_enable(self) -> None:
+        self.logger.info("on_enable is called!")
+
+    # [!code highlight:4]
+    @event_handler
+    def on_player_join(self, event: PlayerJoinEvent):
+        self.server.broadcast_message(ColorFormat.YELLOW + f"{event.player.name} has joined the server")
+```
+
+</Tab>
+<Tab value="C++">
+
+```cpp title="include/my_plugin.h" lineNumbers
+#include <endstone/endstone.hpp>
+
+class MyPlugin : public endstone::Plugin {
+public:
+    // ...
+
+    void onEnable() override
+    {
+        getLogger().info("onEnable is called");
+    }
+
+    // [!code highlight:4]
+    void onPlayerJoin(endstone::PlayerJoinEvent& event)
+    {
+        getServer().broadcastMessage(ColorFormat::Yellow + "{} has joined the server", event.getPlayer().getName());
+    }
+};
+```
+
+</Tab>
+</Tabs>
+
+## Register listeners [#register-listeners]
+
+Now, we need to register our event handlers to the Endstone event system.
+
+<Tabs groupId="language" items={["Python", "C++"]} persist>
+<Tab value="Python">
+
+```python title="src/endstone_my_plugin/my_plugin.py" lineNumbers
+from endstone import ColorFormat
+from endstone.event import event_handler, PlayerJoinEvent
+from endstone.plugin import Plugin
+
+class MyPlugin(Plugin):
+    api_version = "0.11"
+
+    # ...
+
+    def on_enable(self) -> None:
+        self.logger.info("on_enable is called!")
+        # [!code highlight:1]
+        self.register_events(self)
+
+    @event_handler
+    def on_player_join(self, event: PlayerJoinEvent):
+        self.server.broadcast_message(ColorFormat.YELLOW + f"{event.player.name} has joined the server")
+```
+
+By calling `self.register_events`, Endstone will look into the object that is passed in as the argument and
+register all handlers with a `@event_handler` decorator to the event system.
+
+</Tab>
+<Tab value="C++">
+
+```cpp title="include/my_plugin.h" lineNumbers
+#include <endstone/endstone.hpp>
+
+class MyPlugin : public endstone::Plugin {
+public:
+    // ...
+
+    void onEnable() override
+    {
+        getLogger().info("onEnable is called");
+        // [!code highlight:1]
+        registerEvent(&MyPlugin::onPlayerJoin, *this);
+    }
+
+    void onPlayerJoin(endstone::PlayerJoinEvent& event)
+    {
+        getServer().broadcastMessage(ColorFormat::Yellow + "{} has joined the server", event.getPlayer().getName());
+    }
+};
+```
+
+</Tab>
+</Tabs>
+
+**🥳 And that's it!** Your plugin should now listen to and handle events when player joins.
+Remember, you can add as many methods as you want to listen to any event.

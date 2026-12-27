@@ -1,12 +1,22 @@
 import { llms, loader } from 'fumadocs-core/source';
 import { docsRoute } from './shared';
+import { applyMdxPreset } from 'fumadocs-mdx/config';
 import { defineDocs } from 'fumadocs-mdx/macro';
+import remarkGithub from 'remark-github';
 import { metaSchema, pageSchema } from 'fumadocs-core/source/schema';
+import { z } from 'zod';
 
 const docs = defineDocs({
   dir: 'content/docs',
   docs: {
-    schema: pageSchema,
+    schema: pageSchema.extend({
+      comments: z.boolean().optional(),
+    }),
+    mdxOptions: applyMdxPreset({
+      remarkPlugins: [
+        [remarkGithub, { repository: 'EndstoneMC/endstone', mentionStrong: false }],
+      ],
+    }),
   },
   meta: {
     schema: metaSchema,

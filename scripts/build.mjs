@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import config from '../wrangler.json' with { type: 'json' };
+import { repository } from './gh-pages.mjs';
 
 const root = path.join(import.meta.dirname, '..');
 const site = path.join(root, config.assets.directory);
@@ -16,7 +17,7 @@ execFileSync(
     '--branch=gh-pages',
     '--config=core.autocrlf=false',
     '--config=core.symlinks=false',
-    'https://github.com/EndstoneMC/endstone.git',
+    repository,
     site,
   ],
   { stdio: 'inherit' },
@@ -24,6 +25,7 @@ execFileSync(
 
 const versions = JSON.parse(fs.readFileSync(inSite('versions.json'), 'utf8'));
 for (const { version, aliases } of versions) {
+  fs.rmSync(inSite(version, '404.html'));
   for (const alias of aliases) {
     fs.rmSync(inSite(alias));
     fs.cpSync(inSite(version), inSite(alias), { recursive: true });
@@ -32,7 +34,7 @@ for (const { version, aliases } of versions) {
 
 const commit = execFileSync('git', ['-C', site, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 fs.rmSync(inSite('.git'), { recursive: true, force: true });
-fs.copyFileSync(path.join(import.meta.dirname, '404.html'), inSite('404.html'));
+fs.rmSync(inSite('index.html'));
 fs.writeFileSync(
   inSite('_headers'),
   `/*
@@ -44,7 +46,37 @@ fs.writeFileSync(
 /:version/objects.inv
   Content-Type: application/octet-stream
 
+/v0.4/*
+  X-Robots-Tag: noindex
+
+/v0.5/*
+  X-Robots-Tag: noindex
+
+/v0.6/*
+  X-Robots-Tag: noindex
+
+/v0.7/*
+  X-Robots-Tag: noindex
+
+/v0.8/*
+  X-Robots-Tag: noindex
+
+/v0.9/*
+  X-Robots-Tag: noindex
+
+/v0.10/*
+  X-Robots-Tag: noindex
+
 https://:version.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
 `,
 );
+
+const out = path.join(root, 'out');
+for (const name of fs.readdirSync(out)) {
+  fs.cpSync(path.join(out, name), inSite(name), {
+    recursive: true,
+    force: false,
+    errorOnExist: true,
+  });
+}

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
-import { appName } from '@/lib/shared';
+import { appName, siteUrl } from '@/lib/shared';
 import { Provider } from '@/components/provider';
 import './global.css';
 
@@ -9,6 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: { default: appName, template: `%s | ${appName}` },
 };
 

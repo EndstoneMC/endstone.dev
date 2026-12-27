@@ -4,6 +4,7 @@
 # generated content
 .wrangler
 .source
+/content/generated
 
 # test & build
 /coverage
