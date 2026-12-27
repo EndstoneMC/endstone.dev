@@ -81,14 +81,12 @@ class MyPlugin(Plugin):
     permissions = {
         "my_plugin.command.hello": {
             "description": "Allow users to use the /hello command.",
-            "default": True, #(1)
+            "default": True,
         }
     }
 
     # ...
 ```
-
-1.  ⭐ See tips
 
 <Callout title="Tip" type="idea">
 
@@ -121,11 +119,9 @@ ENDSTONE_PLUGIN("my_plugin", "0.1.0", MyPlugin)
     // [!code highlight:3]
     permission("my_plugin.command.hello")
         .description("Allow users to use the /hello command.")
-        .default_(endstone::PermissionDefault::True); /*(1)*/
+        .default_(endstone::PermissionDefault::True);
 }
 ```
-
-1.  ⭐ See tips
 
 <Callout title="Tip" type="idea">
 
@@ -260,8 +256,8 @@ class MyPlugin(Plugin):
 
     def on_command(self, sender: CommandSender, command: Command, args: list[str]) -> bool:
         if command.name == "hello":
-            # [!code highlight:4]
-            if len(args) == 0: #(1)
+            # check if the optional parameter is provided [!code highlight:5]
+            if len(args) == 0:
                 sender.send_message("Hello World!")
             else:
                 sender.send_message(args[0])
@@ -270,8 +266,6 @@ class MyPlugin(Plugin):
 
     # ...
 ```
-
-1.  ✅ Here, we checked if the optional parameter is provided.
 
 </Tab>
 <Tab value="C++">

@@ -158,12 +158,17 @@ include(FetchContent)
 FetchContent_Declare(
     endstone
     GIT_REPOSITORY https://github.com/EndstoneMC/endstone.git
-    GIT_TAG v0.11 #(1)
+    # [!code highlight:1]
+    GIT_TAG v0.11
 )
 FetchContent_MakeAvailable(endstone)
 ```
 
-1.  ⚠️ **Important:** This specifies the targeted API version of Endstone. Ensure you update it after every major release of Endstone to stay up to date.
+<Callout title="Important" type="warn">
+
+This specifies the targeted API version of Endstone. Ensure you update it after every major release of Endstone to stay up to date.
+
+</Callout>
 
 [JetBrains CLion]: https://www.jetbrains.com/clion/
 
@@ -388,15 +393,15 @@ Now, the plugin is almost finished. Let's tell the server about our name, versio
 #include "my_plugin.h"
 
 // [!code highlight:4]
-ENDSTONE_PLUGIN(/*(1)*/"my_plugin", /*(2)*/"0.1.0", /*(3)*/MyPlugin)
+ENDSTONE_PLUGIN("my_plugin", "0.1.0", MyPlugin)
 {
     description = "My first C++ plugin for Endstone servers";
 }
 ```
 
-1.  🔤 This is the plugin name!
-2.  #️⃣ This is the plugin version!
-3.  ✅ This is the main class of the plugin!
+- `"my_plugin"`: the plugin name
+- `"0.1.0"`: the plugin version
+- `MyPlugin`: the main class of the plugin
 
 <Callout title="Notice" type="info">
 
