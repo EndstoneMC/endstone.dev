@@ -32,7 +32,7 @@ for (const { version, aliases } of versions) {
 
 const commit = execFileSync('git', ['-C', site, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 fs.rmSync(inSite('.git'), { recursive: true, force: true });
-fs.copyFileSync(path.join(import.meta.dirname, '404.html'), inSite('404.html'));
+fs.rmSync(inSite('index.html'));
 fs.writeFileSync(
   inSite('_headers'),
   `/*
@@ -48,3 +48,4 @@ https://:version.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
 `,
 );
+fs.cpSync(path.join(root, 'out'), site, { recursive: true, force: false, errorOnExist: true });

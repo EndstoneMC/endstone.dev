@@ -4,6 +4,7 @@
   "compatibility_date": "2026-12-17",
   "routes": [{ "pattern": "endstone.dev", "custom_domain": true }],
   "preview_urls": true,
+  "previews": {},
   "assets": {
     "directory": "build",
     "not_found_handling": "404-page"

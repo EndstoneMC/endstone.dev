@@ -3,7 +3,7 @@
   "version": "0.0.89",
   "private": true,
   "scripts": {
-    "build": "node scripts/build.mjs",
+    "build": "next build && node scripts/build.mjs",
     "dev": "next dev",
     "start": "serve out",
     "types:check": "next typegen && tsc --noEmit"
