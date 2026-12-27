@@ -9,6 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://endstone.dev'),
   title: { default: appName, template: `%s | ${appName}` },
 };
 
