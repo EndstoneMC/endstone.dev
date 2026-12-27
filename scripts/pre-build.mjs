@@ -32,11 +32,11 @@ const changelog = (await response.text())
   )
   .replace(/^### .+$/gm, '$& [!toc]');
 
-const generated = path.join(import.meta.dirname, '../content/generated/v0.11');
-fs.mkdirSync(generated, { recursive: true });
+const generated = path.join(import.meta.dirname, '../content/generated');
+fs.mkdirSync(path.join(generated, 'v0.11'), { recursive: true });
 fs.writeFileSync(path.join(generated, 'changelog.md'), changelog);
 fs.writeFileSync(
-  path.join(generated, 'pip-show.txt'),
+  path.join(generated, 'v0.11/pip-show.txt'),
   `Name: endstone
 Version: ${version}
 Summary: Endstone offers a plugin API for Bedrock Dedicated Servers, supporting both Python and C++.

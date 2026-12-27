@@ -51,7 +51,9 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
           <PageLastUpdate date={new Date(commits[0].date)} />
         </>
       )}
-      {page.data.comments && <Comments term={`stable/${page.slugs.slice(1).join('/')}/`} />}
+      {page.data.comments && (
+        <Comments term={`${page.url.slice(1)}/`.replace('docs/v0.11/', 'stable/')} />
+      )}
     </DocsPage>
   );
 }

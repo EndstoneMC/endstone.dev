@@ -6,6 +6,8 @@ const ignored = new Set(fs.readFileSync('.git-blame-ignore-revs', 'utf8').split(
 
 const history = createHistoryReader({
   repository: { url: `https://github.com/${gitConfig.user}/${gitConfig.repo}` },
+  getHistoryPaths: (path) =>
+    path === 'content/docs/changelog.mdx' ? ['content/docs/v0.11/changelog.mdx'] : [],
   authorMappings: [
     { gitName: 'Gurkan', githubUsername: 'thatgurkangurk' },
     { gitName: 'Lucy', githubUsername: 'theaddonn' },

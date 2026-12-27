@@ -13,7 +13,7 @@
 /v0.11/tutorials/register-event-listeners/ /docs/v0.11/tutorials/register-event-listeners/ 302
 /v0.11/tutorials/schedule-tasks/ /docs/v0.11/tutorials/schedule-tasks/ 302
 /v0.11/tutorials/publish-your-plugin/ /docs/v0.11/tutorials/publish-your-plugin/ 302
-/v0.11/changelog/ /docs/v0.11/changelog/ 302
+/v0.11/changelog/ /docs/changelog/ 302
 /stable/ /docs/v0.11/ 302
 /stable/getting-started/installation/ /docs/v0.11/getting-started/installation/ 302
 /stable/getting-started/start-your-server/ /docs/v0.11/getting-started/start-your-server/ 302
@@ -27,4 +27,4 @@
 /stable/tutorials/register-event-listeners/ /docs/v0.11/tutorials/register-event-listeners/ 302
 /stable/tutorials/schedule-tasks/ /docs/v0.11/tutorials/schedule-tasks/ 302
 /stable/tutorials/publish-your-plugin/ /docs/v0.11/tutorials/publish-your-plugin/ 302
-/stable/changelog/ /docs/v0.11/changelog/ 302
+/stable/changelog/ /docs/changelog/ 302
