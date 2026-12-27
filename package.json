@@ -3,7 +3,7 @@
   "version": "0.0.89",
   "private": true,
   "scripts": {
-    "build": "next build",
+    "build": "node scripts/build.mjs",
     "dev": "next dev",
     "start": "serve out",
     "types:check": "next typegen && tsc --noEmit"
@@ -26,6 +26,8 @@
     "postcss": "^8.5.34",
     "serve": "^14.2.8",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.1.2"
-  }
+    "typescript": "^7.1.2",
+    "wrangler": "4.177.0"
+  },
+  "packageManager": "pnpm@10.30.3"
 }

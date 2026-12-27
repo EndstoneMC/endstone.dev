@@ -2,6 +2,7 @@
 /node_modules
 
 # generated content
+.wrangler
 .source
 
 # test & build

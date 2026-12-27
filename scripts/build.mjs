@@ -1,0 +1,49 @@
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import config from '../wrangler.json' with { type: 'json' };
+
+const root = path.join(import.meta.dirname, '..');
+const site = path.join(root, config.assets.directory);
+const inSite = (...names) => path.join(site, ...names);
+
+fs.rmSync(site, { recursive: true, force: true });
+execFileSync(
+  'git',
+  [
+    'clone',
+    '--depth=1',
+    '--branch=gh-pages',
+    '--config=core.autocrlf=false',
+    '--config=core.symlinks=false',
+    'https://github.com/EndstoneMC/endstone.git',
+    site,
+  ],
+  { stdio: 'inherit' },
+);
+
+const versions = JSON.parse(fs.readFileSync(inSite('versions.json'), 'utf8'));
+for (const { version, aliases } of versions) {
+  for (const alias of aliases) {
+    fs.rmSync(inSite(alias));
+    fs.cpSync(inSite(version), inSite(alias), { recursive: true });
+  }
+}
+
+const commit = execFileSync('git', ['-C', site, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
+fs.rmSync(inSite('.git'), { recursive: true, force: true });
+fs.copyFileSync(path.join(import.meta.dirname, '404.html'), inSite('404.html'));
+fs.writeFileSync(
+  inSite('_headers'),
+  `/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=600
+  X-Gh-Pages-Commit: ${commit}
+
+/:version/objects.inv
+  Content-Type: application/octet-stream
+
+https://:version.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
+`,
+);
