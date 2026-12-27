@@ -1,362 +1,411 @@
 ---
+title: Create your first plugin
 comments: true
-toc_depth: 2
 ---
 
-# Create your first plugin
+import { SquareTerminalIcon } from 'lucide-react';
 
-## Prerequisites
+## Prerequisites [#prerequisites]
 
-=== ":fontawesome-brands-python: Python"
+<Tabs groupId="language" items={["Python", "C++"]} persist>
+<Tab value="Python">
 
-    To develop your first plugin with the Python API, you will have to install the following prerequisites:
-    
-    -   [JetBrains PyCharm]
-    -   [Python] (>= 3.11)
-    -   [endstone Python package]
+To develop your first plugin with the Python API, you will have to install the following prerequisites:
 
-=== ":simple-cplusplus: C++"
+-   [JetBrains PyCharm]
+-   [Python] (>= 3.11)
+-   [endstone Python package]
 
-    To develop your first plugin with the C++ API, you will have to install the following prerequisites:
+</Tab>
+<Tab value="C++">
 
-    -   [JetBrains CLion]
-    -   [CMake] (>= 3.15)
-    -   C++ Compiler
-        -   **:fontawesome-brands-windows: Windows**: [Visual Studio] 2022 or newer
-        -   **:fontawesome-brands-linux: Linux**: [LLVM Toolchain] 18 or newer with Clang and libc++
+To develop your first plugin with the C++ API, you will have to install the following prerequisites:
 
-## Create a new project
+-   [JetBrains CLion]
+-   [CMake] (>= 3.15)
+-   C++ Compiler
+    -   **Windows**: [Visual Studio] 2022 or newer
+    -   **Linux**: [LLVM Toolchain] 18 or newer with Clang and libc++
 
-=== ":fontawesome-brands-python: Python"
+</Tab>
+</Tabs>
 
-    When you start up PyCharm, you will see this welcome screen:
+## Create a new project [#create-a-new-project]
 
-    ![Welcome to PyCharm](screenshots/pycharm-welcome.png)
+<Tabs groupId="language" items={["Python", "C++"]} persist>
+<Tab value="Python">
 
-    Click on **New Project**
+When you start up PyCharm, you will see this welcome screen:
 
-    ![New PyCharm Project](screenshots/pycharm-create-project.png)
+![Welcome to PyCharm](./screenshots/pycharm-welcome.png)
 
-    Let's say you want to name your plugin **MyPlugin**. In Endstone plugin development, we follow the following 
-    naming convention:
+Click on **New Project**
 
-    1. Use `lower-case-with-dash` for project name
-    2. Prefix your project name with `endstone-`
+![New PyCharm Project](./screenshots/pycharm-create-project.png)
 
-    Hence, you should put `endstone-my-plugin` in the **Name** field.
+Let's say you want to name your plugin **MyPlugin**. In Endstone plugin development, we follow the following 
+naming convention:
 
-    Then, in the **Interpreter type**, select **Custom environment**. Select **Select existing**, and set the path to 
-    where you previously installed `endstone` as stated in the prerequisites.
+1. Use `lower-case-with-dash` for project name
+2. Prefix your project name with `endstone-`
 
-    Finally, click on **Create**. The PyCharm workspace will pop up and you will see this.
+Hence, you should put `endstone-my-plugin` in the **Name** field.
 
-    ![PyCharm Workspace](screenshots/pycharm-workspace.png)
+Then, in the **Interpreter type**, select **Custom environment**. Select **Select existing**, and set the path to 
+where you previously installed `endstone` as stated in the prerequisites.
 
-    !!! tip
-        Endstone server requires its plugins to be installed in the same Python environment. A virtual environment is
-        **strongly recommended**.
+Finally, click on **Create**. The PyCharm workspace will pop up and you will see this.
 
-    ### Check your dependencies
+![PyCharm Workspace](./screenshots/pycharm-workspace.png)
 
-    In the last step, you selected the existing interpreter where `endstone` package is installed. For now, that's the
-    only dependency we need for a simple plugin. To check its installation, click on the :octicons-terminal-16: icon on
-    the side bar to open the terminal and type:
-    ```
-    pip show endstone
-    ```
+<Callout title="Tip" type="idea">
 
-    You show see something like this:
-    ```
-    Name: endstone
-    Version: {{ git.short_tag[1:] }}
-    Summary: Endstone offers a plugin API for Bedrock Dedicated Servers, supporting both Python and C++.
-    Home-page:
-    Author:
-    Author-email: Vincent Wu <magicdroidx@gmail.com>
-    License: Apache License
-    ```
+Endstone server requires its plugins to be installed in the same Python environment. A virtual environment is
+**strongly recommended**.
 
-    ### Create `pyproject.toml`
+</Callout>
 
-    Modern Python packages can contain a `pyproject.toml` file, first introduced in [PEP 518]. This file contains build 
-    system requirements and information, which are used by pip to build the package.
-    
-    Now, right click on the project folder and select **New > File** to create a `pyproject.toml`. 
+### Check your dependencies [!toc] [#check-your-dependencies]
 
-    ![Create pyproject.toml](screenshots/pycharm-create-pyproject-toml.png)    
+In the last step, you selected the existing interpreter where `endstone` package is installed. For now, that's the
+only dependency we need for a simple plugin. To check its installation, click on the <SquareTerminalIcon className="inline size-4" /> icon on
+the side bar to open the terminal and type:
+```
+pip show endstone
+```
 
-    Copy the following content and paste into the file.
-    ``` toml title="pyproject.toml" linenums="1"
-    [build-system]
-    requires = ["hatchling"]
-    build-backend = "hatchling.build"
-    
-    [project]
-    name = "endstone-my-plugin"
-    version = "0.1.0"
-    description = "My first Python plugin for Endstone servers!"
-    ```
+You show see something like this:
+```
+Name: endstone
+Version: 0.11.18
+Summary: Endstone offers a plugin API for Bedrock Dedicated Servers, supporting both Python and C++.
+Home-page:
+Author:
+Author-email: Vincent Wu <magicdroidx@gmail.com>
+License: Apache License
+```
 
-    !!! notice
-        The name field should always be the project name. It must start with `endstone-` which is **enforced** by the 
-        plugin loader. The name should also use `lower-case-with-dash` style.
+### Create `pyproject.toml` [!toc] [#create-pyprojecttoml]
 
-=== ":simple-cplusplus: C++"
+Modern Python packages can contain a `pyproject.toml` file, first introduced in [PEP 518]. This file contains build 
+system requirements and information, which are used by pip to build the package.
 
-     When you start up CLion, you will see this welcome screen:
+Now, right click on the project folder and select **New > File** to create a `pyproject.toml`. 
 
-    ![Welcome to CLion](screenshots/clion-welcome.png)
+![Create pyproject.toml](./screenshots/pycharm-create-pyproject-toml.png)    
 
-    Click on **New Project**
+Copy the following content and paste into the file.
+```toml title="pyproject.toml" lineNumbers
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
 
-    ![New CLion Project](screenshots/clion-create-project.png)
+[project]
+name = "endstone-my-plugin"
+version = "0.1.0"
+description = "My first Python plugin for Endstone servers!"
+```
 
-    In the side bar, select **C++ Library**. Select **C++ 20** for **Language standard**. 
-    Select **shared** for **Library type**. Click on **Create**. The CLion workspace will pop up and you will see this.
-
-    ![CLion Workspace](screenshots/clion-workspace.png)
+<Callout title="Notice" type="info">
 
-    ### File structure
-    From the project view in the side bar, you will notice that CLion created a few files for us.
+The name field should always be the project name. It must start with `endstone-` which is **enforced** by the 
+plugin loader. The name should also use `lower-case-with-dash` style.
 
-    -   `.clang-format`: The configuration file for ClangFormat
-    -   `CMakeLists.txt`: The manifest file for CMake build system
-    -   `library.cpp`: Source file
-    -   `library.h`: Header file
-    
-    **Delete** `library.cpp` and `library.h` as we don't need them. You can keep the `.clang-format` and 
-    `CMakeLists.txt`.
+</Callout>
 
-    ### Update `CMakeLists.txt`
+</Tab>
+<Tab value="C++">
 
-    Now, open the `CMakeLists.txt` in the side bar and delete all the existing content. 
-    Then, copy and paste the following into your `CMakeLists.txt`.
+ When you start up CLion, you will see this welcome screen:
 
-    ``` CMake title="CMakeLists.txt" linenums="1"
-    cmake_minimum_required(VERSION 3.15)
-    
-    project(my_plugin CXX)
-    
-    set(CMAKE_CXX_STANDARD 20)
-    set(CMAKE_CXX_STANDARD_REQUIRED ON)
-    
-    include(FetchContent)
-    FetchContent_Declare(
-        endstone
-        GIT_REPOSITORY https://github.com/EndstoneMC/endstone.git
-        GIT_TAG v{{ git.short_tag[1:].rsplit('.', 1)[0] }} #(1)!
-    )
-    FetchContent_MakeAvailable(endstone)
-    ```
+![Welcome to CLion](./screenshots/clion-welcome.png)
 
-    1.  :warning: **Important:** This specifies the targeted API version of Endstone. Ensure you update it after every major release of Endstone to stay up to date.
-    
-    [JetBrains CLion]: https://www.jetbrains.com/clion/
+Click on **New Project**
 
-## Create the main plugin class
+![New CLion Project](./screenshots/clion-create-project.png)
 
-=== ":fontawesome-brands-python: Python"
+In the side bar, select **C++ Library**. Select **C++ 20** for **Language standard**. 
+Select **shared** for **Library type**. Click on **Create**. The CLion workspace will pop up and you will see this.
 
-    Now, right click on the project folder and select **New > Directory** to create a `src` directory. 
+![CLion Workspace](./screenshots/clion-workspace.png)
 
-    Right click on the `src` directory you just created and select **Mark Directory as > Sources Root**. You will notice
-    the colour of the icon changes to blue.
+### File structure [!toc] [#file-structure]
 
-    Right click again on the `src` directory and select **New > Python Package** to create a package for our plugin. 
-    Since my project name is `endstone-my-plugin`, I will name the package `endstone_my_plugin`.
-    
-    You should have something similar to this:
+From the project view in the side bar, you will notice that CLion created a few files for us.
 
-    ![Create Python Package](screenshots/pycharm-create-package.png)
-    
-    !!! tip
-        For Python packages, it is a common practice to use `lower-case-with-dash` for project name and 
-        `lower_case_with_underscore` for the package name. See [PEP 8] for the style guide for Python.
+-   `.clang-format`: The configuration file for ClangFormat
+-   `CMakeLists.txt`: The manifest file for CMake build system
+-   `library.cpp`: Source file
+-   `library.h`: Header file
 
-    Right click on the package you just created and select **New > Python File** to create a `my_plugin.py`. Create a
-    class named `MyPlugin` which extends the `Plugin` class from `endstone.plugin`.
+**Delete** `library.cpp` and `library.h` as we don't need them. You can keep the `.clang-format` and 
+`CMakeLists.txt`.
 
-    ``` python title="src/endstone_my_plugin/my_plugin.py" linenums="1" 
-    from endstone.plugin import Plugin
+### Update `CMakeLists.txt` [!toc] [#update-cmakeliststxt]
 
-    class MyPlugin(Plugin):
-        pass
-    ```
+Now, open the `CMakeLists.txt` in the side bar and delete all the existing content. 
+Then, copy and paste the following into your `CMakeLists.txt`.
 
-    Then, open the `__init__.py` under the same folder and import the `MyPlugin` class from the Python file and add it 
-    to the `__all__` variable.
+```cmake title="CMakeLists.txt" lineNumbers
+cmake_minimum_required(VERSION 3.15)
 
-    ``` python title="src/endstone_my_plugin/__init__.py" linenums="1"
-    from endstone_my_plugin.my_plugin import MyPlugin
+project(my_plugin CXX)
 
-    __all__ = ["MyPlugin"]
-    ```
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-=== ":simple-cplusplus: C++"
+include(FetchContent)
+FetchContent_Declare(
+    endstone
+    GIT_REPOSITORY https://github.com/EndstoneMC/endstone.git
+    GIT_TAG v0.11 #(1)
+)
+FetchContent_MakeAvailable(endstone)
+```
 
-    Now, create two files: `src/my_plugin.cpp` and `include/my_plugin.h`.
+1.  ⚠️ **Important:** This specifies the targeted API version of Endstone. Ensure you update it after every major release of Endstone to stay up to date.
 
-    Open `CMakeLists.txt` and add a new target.
+[JetBrains CLion]: https://www.jetbrains.com/clion/
 
-    ``` CMake title="CMakeLists.txt" linenums="1" hl_lines="16"
-    cmake_minimum_required(VERSION 3.15)
-    
-    project(my_plugin CXX)
-    
-    set(CMAKE_CXX_STANDARD 20)
-    set(CMAKE_CXX_STANDARD_REQUIRED ON)
-    
-    include(FetchContent)
-    FetchContent_Declare(
-        endstone
-        GIT_REPOSITORY https://github.com/EndstoneMC/endstone.git
-        GIT_TAG v{{ git.short_tag[1:].rsplit('.', 1)[0] }}
-    )
-    FetchContent_MakeAvailable(endstone)
+</Tab>
+</Tabs>
 
-    endstone_add_plugin(${PROJECT_NAME} src/my_plugin.cpp)
-    ```
+## Create the main plugin class [#create-the-main-plugin-class]
 
-    You should have something similar to this:
+<Tabs groupId="language" items={["Python", "C++"]} persist>
+<Tab value="Python">
 
-    ![Update CMakeLists](screenshots/clion-update-cmakelists.png)
+Now, right click on the project folder and select **New > Directory** to create a `src` directory. 
 
-    Open `include/my_plugin.h` and add a new class `MyPlugin` which extends the `endstone::Plugin` class.
+Right click on the `src` directory you just created and select **Mark Directory as > Sources Root**. You will notice
+the colour of the icon changes to blue.
 
-    ``` c++ title="include/my_plugin.h" linenums="1" 
-    #include <endstone/endstone.hpp>
+Right click again on the `src` directory and select **New > Python Package** to create a package for our plugin. 
+Since my project name is `endstone-my-plugin`, I will name the package `endstone_my_plugin`.
 
-    class MyPlugin : public endstone::Plugin {};
-    ```
+You should have something similar to this:
 
-    Then, in `src/my_plugin.cpp`, include the header file.
+![Create Python Package](./screenshots/pycharm-create-package.png)
 
-    ``` c++ title="src/my_plugin.cpp" linenums="1"
-    #include "my_plugin.h"
-    ```
+<Callout title="Tip" type="idea">
 
-## Add methods
+For Python packages, it is a common practice to use `lower-case-with-dash` for project name and 
+`lower_case_with_underscore` for the package name. See [PEP 8] for the style guide for Python.
 
-=== ":fontawesome-brands-python: Python"
+</Callout>
 
-    Now we want to override a few methods from the base class:
-    
-    - `on_load`: this will be called when the plugin is loaded by the server
-    - `on_enable`: this will be called when the plugin is enabled
-    - `on_disable`: this will be called when the plugin is disabled (e.g. during server shutdown)
+Right click on the package you just created and select **New > Python File** to create a `my_plugin.py`. Create a
+class named `MyPlugin` which extends the `Plugin` class from `endstone.plugin`.
 
-    You can use the logger to log a message when the plugin is loaded, enabled and disabled like below:
+```python title="src/endstone_my_plugin/my_plugin.py" lineNumbers
+from endstone.plugin import Plugin
 
-    ``` python title="src/endstone_my_plugin/my_plugin.py" linenums="1" hl_lines="4-5 7-8 10-11"
-    from endstone.plugin import Plugin
+class MyPlugin(Plugin):
+    pass
+```
 
-    class MyPlugin(Plugin):
-        def on_load(self) -> None:
-            self.logger.info("on_load is called!")
+Then, open the `__init__.py` under the same folder and import the `MyPlugin` class from the Python file and add it 
+to the `__all__` variable.
 
-        def on_enable(self) -> None:
-            self.logger.info("on_enable is called!")
+```python title="src/endstone_my_plugin/__init__.py" lineNumbers
+from endstone_my_plugin.my_plugin import MyPlugin
 
-        def on_disable(self) -> None:
-            self.logger.info("on_disable is called!")
-    ```
+__all__ = ["MyPlugin"]
+```
 
-=== ":simple-cplusplus: C++"
+</Tab>
+<Tab value="C++">
 
-    Now we want to override a few methods from the base class:
-    
-    - `onLoad`: this will be called when the plugin is loaded by the server
-    - `onEnable`: this will be called when the plugin is enabled
-    - `onDisable`: this will be called when the plugin is disabled (e.g. during server shutdown)
+Now, create two files: `src/my_plugin.cpp` and `include/my_plugin.h`.
 
-    You can use the logger to log a message when the plugin is loaded, enabled and disabled like below:
+Open `CMakeLists.txt` and add a new target.
 
-    ``` c++ title="include/my_plugin.h" linenums="1" hl_lines="4-8 10-13 15-18"
-    #include <endstone/endstone.hpp>
+```cmake title="CMakeLists.txt" lineNumbers
+cmake_minimum_required(VERSION 3.15)
 
-    class MyPlugin : public endstone::Plugin {
-    public:
-        void onLoad() override
-        {
-            getLogger().info("onLoad is called");
-        }
-    
-        void onEnable() override
-        {
-            getLogger().info("onEnable is called");
-        }
-    
-        void onDisable() override
-        {
-            getLogger().info("onDisable is called");
-        }
-    };
-    ```
+project(my_plugin CXX)
 
-## Configure plugin metadata
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-=== ":fontawesome-brands-python: Python"
+include(FetchContent)
+FetchContent_Declare(
+    endstone
+    GIT_REPOSITORY https://github.com/EndstoneMC/endstone.git
+    GIT_TAG v0.11
+)
+FetchContent_MakeAvailable(endstone)
 
-    Now, the plugin is almost finished. Let's tell the server about our compatible API version.
+# [!code highlight:1]
+endstone_add_plugin(${PROJECT_NAME} src/my_plugin.cpp)
+```
 
-    ``` python title="src/endstone_my_plugin/my_plugin.py" linenums="1" hl_lines="4"
-    from endstone.plugin import Plugin
+You should have something similar to this:
 
-    class MyPlugin(Plugin):
-        api_version = "{{ git.short_tag[1:].rsplit('.', 1)[0] }}"
+![Update CMakeLists](./screenshots/clion-update-cmakelists.png)
 
-        def on_load(self) -> None:
-            self.logger.info("on_load is called!")
+Open `include/my_plugin.h` and add a new class `MyPlugin` which extends the `endstone::Plugin` class.
 
-        def on_enable(self) -> None:
-            self.logger.info("on_enable is called!")
+```cpp title="include/my_plugin.h" lineNumbers
+#include <endstone/endstone.hpp>
 
-        def on_disable(self) -> None:
-            self.logger.info("on_disable is called!")
-    ```
-    
-    Lastly, to have the plugin discoverable by the server, you must specify an entry point in `pyproject.toml`.
+class MyPlugin : public endstone::Plugin {};
+```
 
-    ``` toml title="pyproject.toml" linenums="1" hl_lines="10-11"
-    [build-system]
-    requires = ["hatchling"]
-    build-backend = "hatchling.build"
-    
-    [project]
-    name = "endstone-my-plugin"
-    version = "0.1.0"
-    description = "My first Python plugin for Endstone servers!"
+Then, in `src/my_plugin.cpp`, include the header file.
 
-    [project.entry-points."endstone"]
-    my-plugin = "endstone_my_plugin:MyPlugin"
-    ```
+```cpp title="src/my_plugin.cpp" lineNumbers
+#include "my_plugin.h"
+```
 
-    !!! notice
-    
-        For the entry point, the name **must** be the name of your project **without** the `endstone-` prefix. For example,
-        our project name is `endstone-my-plugin` so the entry point's name should be `my-plugin`. The value is simply 
-        `{module}:{class}`.
+</Tab>
+</Tabs>
 
-=== ":simple-cplusplus: C++"
+## Add methods [#add-methods]
 
-    Now, the plugin is almost finished. Let's tell the server about our name, version, main class and the description.
+<Tabs groupId="language" items={["Python", "C++"]} persist>
+<Tab value="Python">
 
-    ``` c++ title="src/my_plugin.cpp" linenums="1" hl_lines="3-6"
-    #include "my_plugin.h"
+Now we want to override a few methods from the base class:
 
-    ENDSTONE_PLUGIN(/*(1)!*/"my_plugin", /*(2)!*/"0.1.0", /*(3)!*/MyPlugin)
+- `on_load`: this will be called when the plugin is loaded by the server
+- `on_enable`: this will be called when the plugin is enabled
+- `on_disable`: this will be called when the plugin is disabled (e.g. during server shutdown)
+
+You can use the logger to log a message when the plugin is loaded, enabled and disabled like below:
+
+```python title="src/endstone_my_plugin/my_plugin.py" lineNumbers
+from endstone.plugin import Plugin
+
+class MyPlugin(Plugin):
+    # [!code highlight:2]
+    def on_load(self) -> None:
+        self.logger.info("on_load is called!")
+
+    # [!code highlight:2]
+    def on_enable(self) -> None:
+        self.logger.info("on_enable is called!")
+
+    # [!code highlight:2]
+    def on_disable(self) -> None:
+        self.logger.info("on_disable is called!")
+```
+
+</Tab>
+<Tab value="C++">
+
+Now we want to override a few methods from the base class:
+
+- `onLoad`: this will be called when the plugin is loaded by the server
+- `onEnable`: this will be called when the plugin is enabled
+- `onDisable`: this will be called when the plugin is disabled (e.g. during server shutdown)
+
+You can use the logger to log a message when the plugin is loaded, enabled and disabled like below:
+
+```cpp title="include/my_plugin.h" lineNumbers
+#include <endstone/endstone.hpp>
+
+class MyPlugin : public endstone::Plugin {
+// [!code highlight:5]
+public:
+    void onLoad() override
     {
-        description = "My first C++ plugin for Endstone servers";
+        getLogger().info("onLoad is called");
     }
-    ```
 
-    1.  :abc: This is the plugin name!
-    2.  :hash: This is the plugin version!
-    3.  :white_check_mark: This is the main class of the plugin!
+    // [!code highlight:4]
+    void onEnable() override
+    {
+        getLogger().info("onEnable is called");
+    }
 
-    !!! notice
-        
-        For plugin name, it must contains **only** lowercase letters, numbers and underscores.
+    // [!code highlight:4]
+    void onDisable() override
+    {
+        getLogger().info("onDisable is called");
+    }
+};
+```
+
+</Tab>
+</Tabs>
+
+## Configure plugin metadata [#configure-plugin-metadata]
+
+<Tabs groupId="language" items={["Python", "C++"]} persist>
+<Tab value="Python">
+
+Now, the plugin is almost finished. Let's tell the server about our compatible API version.
+
+```python title="src/endstone_my_plugin/my_plugin.py" lineNumbers
+from endstone.plugin import Plugin
+
+class MyPlugin(Plugin):
+    # [!code highlight:1]
+    api_version = "0.11"
+
+    def on_load(self) -> None:
+        self.logger.info("on_load is called!")
+
+    def on_enable(self) -> None:
+        self.logger.info("on_enable is called!")
+
+    def on_disable(self) -> None:
+        self.logger.info("on_disable is called!")
+```
+
+Lastly, to have the plugin discoverable by the server, you must specify an entry point in `pyproject.toml`.
+
+```toml title="pyproject.toml" lineNumbers
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "endstone-my-plugin"
+version = "0.1.0"
+description = "My first Python plugin for Endstone servers!"
+
+# [!code highlight:2]
+[project.entry-points."endstone"]
+my-plugin = "endstone_my_plugin:MyPlugin"
+```
+
+<Callout title="Notice" type="info">
+
+For the entry point, the name **must** be the name of your project **without** the `endstone-` prefix. For example,
+our project name is `endstone-my-plugin` so the entry point's name should be `my-plugin`. The value is simply 
+`{module}:{class}`.
+
+</Callout>
+
+</Tab>
+<Tab value="C++">
+
+Now, the plugin is almost finished. Let's tell the server about our name, version, main class and the description.
+
+```cpp title="src/my_plugin.cpp" lineNumbers
+#include "my_plugin.h"
+
+// [!code highlight:4]
+ENDSTONE_PLUGIN(/*(1)*/"my_plugin", /*(2)*/"0.1.0", /*(3)*/MyPlugin)
+{
+    description = "My first C++ plugin for Endstone servers";
+}
+```
+
+1.  🔤 This is the plugin name!
+2.  #️⃣ This is the plugin version!
+3.  ✅ This is the main class of the plugin!
+
+<Callout title="Notice" type="info">
+
+For plugin name, it must contains **only** lowercase letters, numbers and underscores.
+
+</Callout>
+
+</Tab>
+</Tabs>
 
 [JetBrains PyCharm]: https://www.jetbrains.com/pycharm/
 
@@ -364,7 +413,7 @@ toc_depth: 2
 
 [Python]: https://www.python.org/downloads/
 
-[endstone Python package]: ../getting-started/installation.md#with-pip
+[endstone Python package]: ../getting-started/installation.mdx#with-pip
 
 [CMake]: https://cmake.org/
 

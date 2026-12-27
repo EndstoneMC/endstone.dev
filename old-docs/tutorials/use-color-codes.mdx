@@ -1,4 +1,5 @@
 ---
+title: Use color codes
 comments: true
 ---
 
@@ -7,45 +8,52 @@ forms and more. These color codes are represented by the section sign (`§`) fol
 represents a different color or formatting option. Endstone wants to make it easy to use them, that is why an easy to
 use api is provided.
 
-## Usage
+## Usage [#usage]
 
-=== ":fontawesome-brands-python: Python"
+<Tabs groupId="language" items={["Python", "C++"]} persist>
+<Tab value="Python">
 
-    This code shows how easy it is to use colored text in endstone:
+This code shows how easy it is to use colored text in endstone:
 
-    ```python
-    from endstone import ColorFormat
+```python
+from endstone import ColorFormat
 
-    my_beautiful_text = f"This is {ColorFormat.YELLOW}yellow, {ColorFormat.AQUA}aqua and {ColorFormat.GOLD}gold{ColorFormat.RESET}."
-    ```
+my_beautiful_text = f"This is {ColorFormat.YELLOW}yellow, {ColorFormat.AQUA}aqua and {ColorFormat.GOLD}gold{ColorFormat.RESET}."
+```
 
-    *[Pythons f-strings] are awesome.*
-    
-    !!! tip
+*[Pythons f-strings] are awesome.*
 
-        Don't forget to end the colored text with `ColorFormat.RESET`,
-        it ends all extra color format options and resets them. 
+<Callout title="Tip" type="idea">
 
-    [Pythons f-strings]: https://docs.python.org/3/tutorial/inputoutput.html#tut-f-strings
+Don't forget to end the colored text with `ColorFormat.RESET`,
+it ends all extra color format options and resets them. 
 
-=== ":simple-cplusplus: C++"
+</Callout>
 
-    This code shows how easy it is to use colored text in endstone:
-    
-    ```cpp
-    #include <endstone/endstone.hpp>
+[Pythons f-strings]: https://docs.python.org/3/tutorial/inputoutput.html#tut-f-strings
 
-    auto my_beautiful_text = "This is " + endstone::ColorFormat::DarkGreen + "dark green." + endstone::ColorFormat::Reset;
-    ```
-    
-    !!! tip
-    
-        Don't forget to end the colored text with `endstone::ColorFormat::Reset`,
-        it ends all extra color format options and resets them. 
+</Tab>
+<Tab value="C++">
 
-## All color and format codes
+This code shows how easy it is to use colored text in endstone:
 
-<div class="center-table" markdown>
+```cpp
+#include <endstone/endstone.hpp>
+
+auto my_beautiful_text = "This is " + endstone::ColorFormat::DarkGreen + "dark green." + endstone::ColorFormat::Reset;
+```
+
+<Callout title="Tip" type="idea">
+
+Don't forget to end the colored text with `endstone::ColorFormat::Reset`,
+it ends all extra color format options and resets them. 
+
+</Callout>
+
+</Tab>
+</Tabs>
+
+## All color and format codes [#all-color-and-format-codes]
 
 | Code |        Name        |
 |:----:|:------------------:|
@@ -80,5 +88,3 @@ use api is provided.
 | `§s` |  material_diamond  |
 | `§t` |   material_lapis   |
 | `§u` | material_amethyst  |
-
-</div>

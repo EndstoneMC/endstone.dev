@@ -1,95 +1,108 @@
 ---
+title: Install your plugin
 comments: true
 ---
 
+import { SquareTerminalIcon } from 'lucide-react';
+
 Before installing your first plugin, you will need to build it.
 
-=== ":fontawesome-brands-python: Python"
+<Tabs groupId="language" items={["Python", "C++"]} persist>
+<Tab value="Python">
 
-    Click on the :octicons-terminal-16: icon on the side bar to open the 
-    terminal and type:
+Click on the <SquareTerminalIcon className="inline size-4" /> icon on the side bar to open the 
+terminal and type:
 
-    ```bash
-    pip install pipx
-    pipx run build --wheel
-    ```
+```bash
+pip install pipx
+pipx run build --wheel
+```
 
-    You should see something like this in your console:
+You should see something like this in your console:
 
-    ![PyCharm build plugin](screenshots/pycharm-build-plugin.png)
+![PyCharm build plugin](./screenshots/pycharm-build-plugin.png)
 
-    Then, copy the built wheel package `endstone_my_plugin.whl` under the `dist`
-    folder to the plugins folder `path/to/bedrock_server/plugins`.
+Then, copy the built wheel package `endstone_my_plugin.whl` under the `dist`
+folder to the plugins folder `path/to/bedrock_server/plugins`.
 
-    Now, [start your server] again. You should see your plugin has been successfully
-    loaded.
-    
-    ![Start server with plugin](screenshots/start-server-with-plugin.png)
+Now, [start your server] again. You should see your plugin has been successfully
+loaded.
 
-    **:partying_face: Congratulations!** You've made your first plugin for Endstone servers!
+![Start server with plugin](./screenshots/start-server-with-plugin.png)
 
-    ## Development Mode (a.k.a Editable Installs)
-    
-    When creating a plugin, developers usually want to implement and test changes iteratively, before cutting a release 
-    and preparing a distribution archive. In normal circumstances this can be quite cumbersome and require the 
-    developers to continuously re-build and re-install the plugin.
+**🥳 Congratulations!** You've made your first plugin for Endstone servers!
 
-    **But we've got you!** Endstone also allows developers to load the code under development directly from the project folder 
-    without having to copy the `whl` files to the `plugins` folder.
+## Development Mode (a.k.a Editable Installs) [#development-mode-aka-editable-installs]
 
-    To do so, you will need the activate the [virtual environment]. Please make sure Endstone is also installed inside the environment.
+When creating a plugin, developers usually want to implement and test changes iteratively, before cutting a release 
+and preparing a distribution archive. In normal circumstances this can be quite cumbersome and require the 
+developers to continuously re-build and re-install the plugin.
 
-    === ":fontawesome-brands-windows: Command Prompt"
+**But we've got you!** Endstone also allows developers to load the code under development directly from the project folder 
+without having to copy the `whl` files to the `plugins` folder.
 
-        ``` cmd
-        . .venv\Scripts\activate.bat
-        ```
+To do so, you will need the activate the [virtual environment]. Please make sure Endstone is also installed inside the environment.
 
-    === ":fontawesome-brands-windows: PowerShell"
+<Tabs groupId="platform" items={["Command Prompt", "PowerShell", "Linux"]} persist>
+<Tab value="Command Prompt">
 
-        ``` powershell
-        . .venv\Scripts\Activate.ps1
-        ```
+```cmd
+. .venv\Scripts\activate.bat
+```
 
-    === ":fontawesome-brands-linux: Linux"
+</Tab>
+<Tab value="PowerShell">
 
-        ``` sh
-        . .venv/bin/activate
-        ```
-    
-    You can now enter this “development mode” by performing an [editable installation] inside the virtual environment, 
-    using pip’s `-e/--editable` flag, as shown below:
+```powershell
+. .venv\Scripts\Activate.ps1
+```
 
-    ``` sh title="(.venv)"
-    pip install --editable .
-    ```
+</Tab>
+<Tab value="Linux">
 
-    Now, if you change the source code on the disk, you can simply run the `/reload` command in Endstone and you change
-    will be effective immediately.
+```sh
+. .venv/bin/activate
+```
 
-    When you’re done with a given development task, you can simply uninstall your package 
-    (as you would normally do with `pip uninstall <package name>`).
+</Tab>
+</Tabs>
 
-=== ":simple-cplusplus: C++"
+You can now enter this “development mode” by performing an [editable installation] inside the virtual environment, 
+using pip’s `-e/--editable` flag, as shown below:
 
-    Click on the menu icon on the top bar and select **Build > Build Project** 
-    to build your plugin.
+```sh title="(.venv)"
+pip install --editable .
+```
 
-    ![CLion build plugin](screenshots/clion-build-plugin.png)
-    
-    Then, copy the built shared library `endstone_my_plugin.dll` to the plugins 
-    folder `path/to/bedrock_server/plugins`.
+Now, if you change the source code on the disk, you can simply run the `/reload` command in Endstone and you change
+will be effective immediately.
 
-    Now, [start your server] again. You should see your plugin has been successfully
-    loaded.
-    
-    ![Start server with plugin](screenshots/start-server-with-plugin.png)
+When you’re done with a given development task, you can simply uninstall your package 
+(as you would normally do with `pip uninstall <package name>`).
 
-    **:partying_face: Congratulations!** You've made your first plugin for Endstone servers!
+</Tab>
+<Tab value="C++">
 
+Click on the menu icon on the top bar and select **Build > Build Project** 
+to build your plugin.
 
-[start your server]: ../getting-started/start-your-server.md
+![CLion build plugin](./screenshots/clion-build-plugin.png)
+
+Then, copy the built shared library `endstone_my_plugin.dll` to the plugins 
+folder `path/to/bedrock_server/plugins`.
+
+Now, [start your server] again. You should see your plugin has been successfully
+loaded.
+
+![Start server with plugin](./screenshots/start-server-with-plugin.png)
+
+**🥳 Congratulations!** You've made your first plugin for Endstone servers!
+
+</Tab>
+</Tabs>
+
+[start your server]: ../getting-started/start-your-server.mdx
 
 [editable installation]: https://pip.pypa.io/en/latest/topics/local-project-installs/
 
-[virtual environment]: ../getting-started/installation.md#environment
+[virtual environment]: ../getting-started/installation.mdx#environment
