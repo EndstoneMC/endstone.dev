@@ -1,6 +1,8 @@
-/docs /docs/v0.11/ 302
-/docs/ /docs/v0.11/ 302
-/v0.11/ /docs/v0.11/ 302
+/docs /docs/v0.11/getting-started/installation/ 302
+/docs/ /docs/v0.11/getting-started/installation/ 302
+/docs/v0.11 /docs/v0.11/getting-started/installation/ 302
+/docs/v0.11/ /docs/v0.11/getting-started/installation/ 302
+/v0.11/ / 302
 /v0.11/getting-started/installation/ /docs/v0.11/getting-started/installation/ 302
 /v0.11/getting-started/start-your-server/ /docs/v0.11/getting-started/start-your-server/ 302
 /v0.11/getting-started/project-structure/ /docs/v0.11/getting-started/project-structure/ 302
@@ -14,7 +16,7 @@
 /v0.11/tutorials/schedule-tasks/ /docs/v0.11/tutorials/schedule-tasks/ 302
 /v0.11/tutorials/publish-your-plugin/ /docs/v0.11/tutorials/publish-your-plugin/ 302
 /v0.11/changelog/ /docs/changelog/ 302
-/stable/ /docs/v0.11/ 302
+/stable/ / 302
 /stable/getting-started/installation/ /docs/v0.11/getting-started/installation/ 302
 /stable/getting-started/start-your-server/ /docs/v0.11/getting-started/start-your-server/ 302
 /stable/getting-started/project-structure/ /docs/v0.11/getting-started/project-structure/ 302

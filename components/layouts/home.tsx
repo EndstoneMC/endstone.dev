@@ -6,7 +6,7 @@ export function SiteHomeLayout({ children }: { children: ReactNode }) {
   return (
     <HomeLayout
       {...baseOptions()}
-      links={[{ text: 'Documentation', url: '/docs/v0.11' }, ...linkItems]}
+      links={[{ text: 'Documentation', url: '/docs/v0.11/getting-started/installation' }, ...linkItems]}
     >
       {children}
     </HomeLayout>

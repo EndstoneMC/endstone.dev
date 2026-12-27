@@ -2,7 +2,6 @@
   "title": "v0.11",
   "root": "version",
   "pages": [
-    "index",
     "getting-started",
     "tutorials",
     "external:[Reference](/v0.11/reference/)",
