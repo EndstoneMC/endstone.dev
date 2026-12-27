@@ -1,0 +1,11 @@
+{
+  "title": "0.11 (stable)",
+  "root": "version",
+  "pages": [
+    "index",
+    "getting-started",
+    "tutorials",
+    "[Reference](/v0.11/reference/)",
+    "changelog"
+  ]
+}
