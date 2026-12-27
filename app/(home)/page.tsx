@@ -1,7 +1,12 @@
+import type { Metadata } from 'next';
 import { DocsBody, DocsTitle } from 'fumadocs-ui/layouts/docs/page';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
 import { getMDXComponents } from '@/components/mdx';
 import { source } from '@/lib/source';
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+};
 
 export default async function HomePage() {
   const page = source.getPage(['v0.11'])!;
