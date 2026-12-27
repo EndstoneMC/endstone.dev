@@ -1,6 +1,8 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import { siteUrl } from '../lib/shared.ts';
+import { latestVersion } from '../lib/version.ts';
 import config from '../wrangler.json' with { type: 'json' };
 import { repository } from './gh-pages.mjs';
 
@@ -54,6 +56,12 @@ fs.writeFileSync(
 ${hidden.map((address) => `${address}
   X-Robots-Tag: noindex
 `).join('\n')}
+/llms.mdx/docs/changelog.md
+  Link: <${siteUrl}/docs/changelog/>; rel="canonical"
+
+/llms.mdx/docs/${latestVersion}/:section/:page.md
+  Link: <${siteUrl}/docs/${latestVersion}/:section/:page/>; rel="canonical"
+
 https://:version.:subdomain.workers.dev/*
   X-Robots-Tag: noindex
 `,
