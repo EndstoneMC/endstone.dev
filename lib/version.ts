@@ -1,5 +1,5 @@
 export const latestVersion = 'v0.11';
 
 export function getVersion(url: string) {
-  return url.match(/^\/docs\/(v\d[^/]*)/)?.[1];
+  return url.match(/^\/docs\/(?:cpp\/)?(v\d[^/]*|dev)/)?.[1];
 }

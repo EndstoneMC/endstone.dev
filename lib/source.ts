@@ -1,4 +1,4 @@
-import { llms, loader } from 'fumadocs-core/source';
+import { type InferPageType, llms, loader } from 'fumadocs-core/source';
 import { docsRoute } from './shared';
 import { applyMdxPreset } from 'fumadocs-mdx/config';
 import { defineDocs } from 'fumadocs-mdx/macro';
@@ -39,10 +39,18 @@ export const source = loader(
   },
 );
 
-export const docsLlms = llms(source, {
-  renderPage: async (page) => `# ${page.data.title} (${page.url})
+const llmsOptions = {
+  renderPage: async (page: InferPageType<typeof source>) => `# ${page.data.title} (${page.url})
 
 ${await page.data.getText('processed')}`,
   // link to the files under `/llms.mdx`
-  renderUrl: (item) => (/^\/.*\.(md|txt)$/.test(item.url) ? `/llms.mdx${item.url}` : item.url),
-});
+  renderUrl: (item: { url: string }) => (/^\/.*\.(md|txt)$/.test(item.url) ? `/llms.mdx${item.url}` : item.url),
+};
+
+export const docsLlms = llms(source, llmsOptions);
+
+// the files that name every page leave out the develop ones, which are all in the c++ reference
+const guides = docs.toFumadocsSource();
+// without its meta files, content/docs/cpp would be listed as an empty folder
+const released = { ...guides, files: guides.files.filter((file) => !file.path.startsWith('cpp/')) };
+export const releasedLlms = llms(loader({ docs: released }, { baseUrl: docsRoute }), llmsOptions);
