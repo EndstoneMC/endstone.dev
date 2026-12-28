@@ -1,6 +1,8 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
+import { extract } from '../lib/fumadocs-cpp/extract.mts';
 import { doxygen } from './doxygen.mjs';
 import { repository, site } from './gh-pages.mjs';
 
@@ -64,4 +66,14 @@ License: Apache License
 `,
 );
 
-execFileSync(await doxygen(), ['--version'], { stdio: 'inherit' });
+const checkout = fs.mkdtempSync(path.join(os.tmpdir(), 'endstone-'));
+execFileSync(
+  'git',
+  ['clone', '--depth=1', '--filter=blob:none', '--sparse', '--branch=develop', repository, checkout],
+  { stdio: 'inherit' },
+);
+execFileSync('git', ['-C', checkout, 'sparse-checkout', 'set', 'include'], { stdio: 'inherit' });
+const api = extract(path.join(checkout, 'include'), await doxygen());
+fs.mkdirSync(path.join(generated, 'cpp'), { recursive: true });
+fs.writeFileSync(path.join(generated, 'cpp/dev.json'), JSON.stringify(api));
+fs.rmSync(checkout, { recursive: true, force: true });
