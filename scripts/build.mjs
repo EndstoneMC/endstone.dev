@@ -24,7 +24,7 @@ const hidden = ['v0.4', 'v0.5', 'v0.6', 'v0.7', 'v0.8', 'v0.9', 'v0.10'].flatMap
   `/${version}/*`,
   `/docs/${version}/*`,
   `/llms.mdx/docs/${version}*`,
-]);
+]).concat(...['cpp', 'python'].flatMap((language) => [`/docs/${language}/dev/*`, `/llms.mdx/docs/${language}/dev*`]));
 fs.writeFileSync(
   inSite('_headers'),
   `/*

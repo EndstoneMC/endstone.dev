@@ -14,6 +14,7 @@ import { getMDXComponents } from '@/components/mdx';
 import type { Metadata } from 'next';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
 import { getAuthors, getCommits } from '@/lib/history';
+import { apiComponents } from '@/lib/api-reference/components';
 import { GitContributors } from 'fumadocs-page-history/ui';
 import { getPageImageUrl, gitConfig } from '@/lib/shared';
 
@@ -36,10 +37,25 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
     );
   }
 
+  const markdownUrl = `/llms.mdx${page.url}.md`;
+  if (page.type === 'cpp' || page.type === 'python') {
+    const { body: Body, toc } = await page.data.load();
+    return (
+      <DocsPage toc={toc} breadcrumb={{ includePage: true, includeSeparator: true }}>
+        <DocsTitle className="wrap-anywhere">{page.data.title}</DocsTitle>
+        <div className="flex flex-row gap-2 items-center border-b pb-6">
+          <MarkdownCopyButton markdownUrl={markdownUrl} />
+        </div>
+        <DocsBody className="[&_h2]:wrap-anywhere">
+          <Body components={getMDXComponents(apiComponents)} />
+        </DocsBody>
+      </DocsPage>
+    );
+  }
+
   const { body: MDX, toc } = await page.data.load();
   const commits = page.data.lastModified ? [] : await getCommits(`content/docs/${page.path}`);
   const lastModified = page.data.lastModified ?? commits[0]?.date;
-  const markdownUrl = `/llms.mdx${page.url}.md`;
 
   return (
     <DocsPage toc={toc} full={page.data.full}>

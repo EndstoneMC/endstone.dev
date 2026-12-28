@@ -1,6 +1,10 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
+import { extract as extractCpp } from '../lib/fumadocs-cpp/extract.mts';
+import { extract as extractPython } from '../lib/fumadocs-python/extract.mts';
+import { doxygen } from './doxygen.mjs';
 import { repository, site } from './gh-pages.mjs';
 
 const shallow = execFileSync('git', ['rev-parse', '--is-shallow-repository'], { encoding: 'utf8' });
@@ -62,3 +66,20 @@ Author-email: Vincent Wu <magicdroidx@gmail.com>
 License: Apache License
 `,
 );
+
+const checkout = fs.mkdtempSync(path.join(os.tmpdir(), 'endstone-'));
+execFileSync(
+  'git',
+  ['clone', '--depth=1', '--filter=blob:none', '--sparse', '--branch=develop', repository, checkout],
+  { stdio: 'inherit' },
+);
+execFileSync('git', ['-C', checkout, 'sparse-checkout', 'set', 'include', 'endstone'], { stdio: 'inherit' });
+const references = {
+  cpp: extractCpp(path.join(checkout, 'include'), await doxygen()),
+  python: extractPython(checkout, 'endstone'),
+};
+for (const [language, api] of Object.entries(references)) {
+  fs.mkdirSync(path.join(generated, language), { recursive: true });
+  fs.writeFileSync(path.join(generated, language, 'dev.json'), JSON.stringify(api));
+}
+fs.rmSync(checkout, { recursive: true, force: true });

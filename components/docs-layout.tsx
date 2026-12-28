@@ -18,8 +18,11 @@ export function VersionedDocsLayout({ tree, children }: { tree: Root; children: 
   const tabs = getLayoutTabs(tree, {
     transform: (option, version) => ({ ...option, url: flattenTree(version.children)[0].url }),
   });
-  const version = tabs.find((tab) => tab.title === getVersion(url))?.$folder;
-  const unlisted = version && !flattenTree(version.children).some((page) => page.url === url);
+  // languages share version names, so the page is looked for in each folder of its version
+  const versions = tabs.filter((tab) => tab.title === getVersion(url)).map((tab) => tab.$folder!);
+  const listed = versions.some((folder) => flattenTree(folder.children).some((page) => page.url === url));
+  const version = versions[0];
+  const unlisted = version && !listed;
 
   return (
     <DocsLayout
