@@ -1,0 +1,28 @@
+{
+  "title": "Python API",
+  "pages": [
+    "server",
+    "player",
+    "actor",
+    "attribute",
+    "ban",
+    "block",
+    "boss",
+    "command",
+    "damage",
+    "enchantments",
+    "event",
+    "form",
+    "lang",
+    "level",
+    "inventory",
+    "map",
+    "nbt",
+    "permissions",
+    "plugin",
+    "potion",
+    "scoreboard",
+    "scheduler",
+    "misc"
+  ]
+}

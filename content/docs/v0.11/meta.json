@@ -4,7 +4,7 @@
   "pages": [
     "getting-started",
     "tutorials",
-    "external:[Reference](/v0.11/reference/)",
+    "reference",
     "[Changelog](/docs/changelog)"
   ]
 }
