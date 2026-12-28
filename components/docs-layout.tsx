@@ -29,10 +29,12 @@ export function VersionedDocsLayout({ tree, children }: { tree: Root; children: 
       tree={unlisted ? { ...version, type: 'root' } : tree}
       tabs={
         unlisted
-          ? tabs.map(({ $folder, ...tab }) => ({
-              ...tab,
-              urls: new Set($folder === version ? [url] : []),
-            }))
+          ? tabs
+              .filter((tab) => tree.children.includes(tab.$folder!) && tab.$folder!.root === 'version')
+              .map(({ $folder, ...tab }) => ({
+                ...tab,
+                urls: new Set($folder === version ? [url] : []),
+              }))
           : tabs
       }
       {...baseOptions()}
