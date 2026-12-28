@@ -31,7 +31,8 @@ export async function GET(
           structuredData: guide
             ? { headings, contents }
             : { headings: headings.slice(1), contents: [] },
-          tag: page.url.match(/\/reference\/(python|cpp)\//)?.[1] ?? 'docs',
+          // the old reference is found by its address, the other pages know their language
+          tag: page.type === 'reference' ? page.url.match(/\/reference\/(python|cpp)\b/)![1] : page.type,
         };
       },
       // https://docs.orama.com/docs/orama-js/supported-languages
