@@ -60,3 +60,9 @@ ${await page.data.getText('processed')}`;
 };
 
 export const docsLlms = llms(source, llmsOptions);
+
+// `/llms.txt` and `/llms-full.txt` leave out the development pages, all of them the C++ reference
+const guideSource = docs.toFumadocsSource();
+// without its meta files, content/docs/cpp would be listed as an empty folder
+const released = { ...guideSource, files: guideSource.files.filter((file) => !file.path.startsWith('cpp/')) };
+export const releasedLlms = llms(loader({ docs: released, reference }, loaderOptions), llmsOptions);
