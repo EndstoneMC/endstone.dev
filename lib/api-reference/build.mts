@@ -51,26 +51,31 @@ export function buildPages(api: Api, lang: Language): BuiltPage[] {
     for (const item of page.attributes) targets.set(`#${item.name}`, { folder, anchor: `${page.scope ?? ''}${item.name}` });
   }
 
-  // the names an ancestor declares and the class does not, each linked to where it is documented
-  function inherited(cls: Class, isProtected: boolean): RootContent[] {
+  // the members an ancestor declares and the class does not, in one block per ancestor, nearest first
+  function inherited(cls: Class): RootContent[] {
     const seen = new Set([...cls.functions, ...cls.attributes].map((member) => member.name));
     return cls.ancestors.flatMap((path): RootContent[] => {
       const parent = classes.get(path)!;
       const functions = parent.functions.filter(
         (func) => func.kind !== 'constructor' && !func.name.startsWith('~') && func.name !== 'operator=',
       );
-      const declared = [...functions, ...parent.attributes]
-        .filter((member) => member.isProtected === isProtected)
-        .map((member) => member.name);
-      const names = [...new Set(declared)].filter((name) => !seen.has(name));
-      if (names.length === 0) return [];
-      names.forEach((name) => seen.add(name));
-      const links = names.flatMap((name, i): any[] => {
-        const link = { type: 'link', url: `ref:${parent.path}#${name}`, children: [{ type: 'inlineCode', value: name }] };
-        return i ? [{ type: 'text', value: ', ' }, link] : [link];
-      });
-      const from: RootContent = { type: 'text', value: `From ${parent.name}: ` };
-      return [{ type: 'paragraph', children: [from, ...links] }];
+      // a name is listed once: the filter keeps the first overload, whose id is the name
+      const members = [
+        ...parent.attributes.map(({ name, declaration }) => ({ name, title: declaration })),
+        ...functions.map(({ name, signature }) => ({ name, title: signature })),
+      ].filter(({ name }) => !seen.has(name) && seen.add(name));
+      if (members.length === 0) return [];
+      const url = `ref:${parent.path}`;
+      const links = members.sort(byName).flatMap((member, i): any[] => [
+        ...(i ? [text(', ')] : []),
+        { type: 'link', url: `${url}#${member.name}`, title: member.title, children: [code(member.name)] },
+      ]);
+      const from = { type: 'link', url, children: [code(parent.name)] };
+      // the box and text of Fumadocs' code block; `py-0` keeps the chips of wrapped lines apart
+      const className =
+        'my-4 rounded-xl border bg-fd-card px-4 py-3.5 font-mono text-[0.8125rem]/(--text-sm--line-height) prose-no-margin [&_code]:py-0';
+      const block = jsx('div', { className, 'data-inherited': 'true' }, [paragraph(...links)]);
+      return [paragraph(text('Inherited from '), from, text(':')), block];
     });
   }
 
@@ -112,8 +117,7 @@ export function buildPages(api: Api, lang: Language): BuiltPage[] {
       ...templateTable(cls.templateParameters),
       ...(nested.length > 0 ? [paragraph(text('Classes:')), summaryTable(nested, scopeOfMembers)] : []),
       ...summary,
-      ...section(paragraph(text('Inherited members:')), inherited(cls, false)),
-      ...section(paragraph(text('Protected inherited members:')), inherited(cls, true)),
+      ...inherited(cls),
       ...details,
     ];
   }
@@ -308,13 +312,13 @@ function resolveRefs(nodes: any[], href: (ref: string) => string): any[] {
     ...node,
     ...(node.type === 'link' &&
       !node.url.startsWith('#') &&
-      withTitle(node.url.startsWith('ref:') ? href(node.url.slice(4)) : node.url)),
+      withTitle(node.url.startsWith('ref:') ? href(node.url.slice(4)) : node.url, node.title)),
     ...(node.meta && { meta: node.meta.replace(/ref:(\S+)/g, (_: string, ref: string) => href(ref)) }),
     ...(node.children && { children: resolveRefs(node.children, href) }),
   }));
 }
 
-const withTitle = (url: string) => ({ url, title: qualifiedName(url) });
+const withTitle = (url: string, title = qualifiedName(url)) => ({ url, title });
 
 // an element inside a line of text
 const inJsx = (name: string, props: Record<string, string | undefined>, children: any[]): any => ({

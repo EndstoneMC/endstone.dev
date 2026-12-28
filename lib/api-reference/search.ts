@@ -11,7 +11,7 @@ const record = (node: any, contents: { id?: string; heading?: string; content: s
 // a member is found by its qualified name, without the kind its heading shows
 export function remarkMemberRecords() {
   return (tree: Root) => {
-    for (const node of tree.children as any[]) {
+    for (const [i, node] of (tree.children as any[]).entries()) {
       const id: string | undefined = node.type === 'heading' ? node.data.hProperties.id : idOf(node);
       if (node.data?.hProperties?.['data-fd-toc'] === 'only') {
         // the twin of a heading that "On this page" lists
@@ -19,6 +19,10 @@ export function remarkMemberRecords() {
       } else if (idOf(node) && node.attributes.some((attribute: any) => attribute.name === 'data-constructor')) {
         // a search for a constructor finds its class, which its text belongs to
         record(node, []);
+      } else if (node.attributes?.some((attribute: any) => attribute.name === 'data-inherited')) {
+        // an inherited name is found at its declaration: no record for the list or the line that titles it
+        record(node, []);
+        record(tree.children[i - 1], []);
       } else if (node.type === 'heading' && node.depth === 2) {
         record(node, [{ id, content: textOf({ children: node.children.filter((child: any) => child.type === 'text') }).trim() }]);
       } else if (id) {
