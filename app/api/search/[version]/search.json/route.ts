@@ -22,7 +22,7 @@ export async function GET(
     {
       async buildIndex(page) {
         const { headings, contents } = await page.data.structuredData();
-        const guide = page.type === 'docs';
+        const guide = page.type !== 'reference';
         return {
           title: page.data.title,
           description: page.data.description,
