@@ -2,7 +2,8 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { extract } from '../lib/fumadocs-cpp/extract.mts';
+import { extract as extractCpp } from '../lib/fumadocs-cpp/extract.mts';
+import { extract as extractPython } from '../lib/fumadocs-python/extract.mts';
 import { doxygen } from './doxygen.mjs';
 import { repository, site } from './gh-pages.mjs';
 
@@ -72,8 +73,13 @@ execFileSync(
   ['clone', '--depth=1', '--filter=blob:none', '--sparse', '--branch=develop', repository, checkout],
   { stdio: 'inherit' },
 );
-execFileSync('git', ['-C', checkout, 'sparse-checkout', 'set', 'include'], { stdio: 'inherit' });
-const api = extract(path.join(checkout, 'include'), await doxygen());
-fs.mkdirSync(path.join(generated, 'cpp'), { recursive: true });
-fs.writeFileSync(path.join(generated, 'cpp/dev.json'), JSON.stringify(api));
+execFileSync('git', ['-C', checkout, 'sparse-checkout', 'set', 'include', 'endstone'], { stdio: 'inherit' });
+const references = {
+  cpp: extractCpp(path.join(checkout, 'include'), await doxygen()),
+  python: extractPython(checkout, 'endstone'),
+};
+for (const [language, api] of Object.entries(references)) {
+  fs.mkdirSync(path.join(generated, language), { recursive: true });
+  fs.writeFileSync(path.join(generated, language, 'dev.json'), JSON.stringify(api));
+}
 fs.rmSync(checkout, { recursive: true, force: true });
