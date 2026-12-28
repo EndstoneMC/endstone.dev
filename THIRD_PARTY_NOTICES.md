@@ -4,7 +4,8 @@ This repository includes material from the project below.
 
 ## Fumadocs
 
-The site template comes from [Fumadocs](https://github.com/fuma-nama/fumadocs).
+The site template comes from [Fumadocs](https://github.com/fuma-nama/fumadocs), and the API reference pages and components in
+`lib/api-reference` are ported from its `fumadocs-python`.
 
 ```text
 MIT License
