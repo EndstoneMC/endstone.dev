@@ -1,6 +1,6 @@
 'use client';
 import { usePathname } from 'fumadocs-core/framework';
-import { flattenTree, type Root } from 'fumadocs-core/page-tree';
+import { flattenTree, type Folder, type Node, type Root } from 'fumadocs-core/page-tree';
 import { DocsLayout } from 'fumadocs-ui/layouts/docs';
 import { getLayoutTabs, type LinkItemType } from 'fumadocs-ui/layouts/shared';
 import type { ReactNode } from 'react';
@@ -15,8 +15,13 @@ const otherVersions: LinkItemType = {
 
 export function VersionedDocsLayout({ tree, children }: { tree: Root; children: ReactNode }) {
   const url = usePathname().replace(/\/$/, '');
+  const isOpen = (node: Node): node is Folder => node.type === 'folder' && node.name === getVersion(url);
   const tabs = getLayoutTabs(tree, {
-    transform: (option, version) => ({ ...option, url: flattenTree(version.children)[0].url }),
+    // another language opens in the version being read
+    transform: (option, folder) => ({
+      ...option,
+      url: flattenTree((folder.children.find(isOpen) ?? folder).children)[0].url,
+    }),
   });
   // languages share version names, so the page is looked for in each folder of its version
   const versions = tabs.filter((tab) => tab.title === getVersion(url)).map((tab) => tab.$folder!);
