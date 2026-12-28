@@ -10,11 +10,12 @@ import remarkMdx from 'remark-mdx';
 import { buildPages, type BuiltPage } from './build.mts';
 import { cppComponents } from './components.tsx';
 import { propsOf } from './jsx.mts';
+import { remarkMemberRecords } from './search.ts';
 import type { Api } from './types.ts';
 
 const mdx = remark().use(remarkMdx).use(remarkGfm);
 const compiler = createCompiler({
-  remarkPlugins: [remarkStructure],
+  remarkPlugins: [remarkMemberRecords, remarkStructure],
   // the Markdown of a page reads a code block's text and language from its elements
   rehypeCodeOptions: { tokens: 'jsx', addLanguageClass: true },
   remarkImageOptions: false,
