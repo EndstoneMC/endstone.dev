@@ -1,5 +1,4 @@
 import { type InferPageType, llms, loader } from 'fumadocs-core/source';
-import { reference } from './reference';
 import { docsRoute } from './shared';
 import { applyMdxPreset } from 'fumadocs-mdx/config';
 import { defineDocs } from 'fumadocs-mdx/macro';
@@ -38,11 +37,20 @@ const loaderOptions = {
 export const source = loader(
   {
     docs: docs.toFumadocsSource(),
-    reference,
     cpp: await createApiSource({ file: 'content/generated/cpp/dev.json', baseDir: 'cpp/dev/reference', lang: 'cpp' }),
     python: await createApiSource({
       file: 'content/generated/python/dev.json',
       baseDir: 'python/dev/reference',
+      lang: 'python',
+    }),
+    cpp11: await createApiSource({
+      file: 'content/generated/cpp/v0.11.json',
+      baseDir: 'v0.11/reference/cpp',
+      lang: 'cpp',
+    }),
+    python11: await createApiSource({
+      file: 'content/generated/python/v0.11.json',
+      baseDir: 'v0.11/reference/python',
       lang: 'python',
     }),
   },
@@ -52,10 +60,7 @@ export const source = loader(
 export const guides = source.getPages().filter((page) => page.type === 'docs');
 
 const llmsOptions = {
-  // the old reference is HTML and has no Markdown
-  filter: (page: InferPageType<typeof source>) => page.type !== 'reference',
   renderPage: async (page: InferPageType<typeof source>) => {
-    if (page.type === 'reference') throw new Error(page.url);
     return `# ${page.data.title} (${page.url})
 
 ${await page.data.getText('processed')}`;
@@ -66,8 +71,8 @@ ${await page.data.getText('processed')}`;
 
 export const docsLlms = llms(source, llmsOptions);
 
-// `/llms.txt` and `/llms-full.txt` leave out the development pages, all of them API references
+// `/llms.txt` and `/llms-full.txt` leave out the API references
 const guideSource = docs.toFumadocsSource();
 // without their meta files, the reference folders would be listed as empty ones
 const released = { ...guideSource, files: guideSource.files.filter((file) => !/^(cpp|python)\//.test(file.path)) };
-export const releasedLlms = llms(loader({ docs: released, reference }, loaderOptions), llmsOptions);
+export const releasedLlms = llms(loader({ docs: released }, loaderOptions), llmsOptions);

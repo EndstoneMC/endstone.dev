@@ -45,6 +45,7 @@ const compiler = createCompiler({
 
 export interface ApiPage extends PageData {
   title: string;
+  lang: Language;
   load: () => Promise<Awaited<ReturnType<typeof compiler.compile>>>;
   structuredData: () => Promise<StructuredData>;
   getText: (type: 'processed') => Promise<string>;
@@ -96,6 +97,7 @@ export async function createApiSource({ file, baseDir, lang }: { file: string; b
           path: page.path,
           data: {
             title: page.title,
+            lang,
             load,
             structuredData: async () => (await load()).vfile.data.structuredData!,
             // the body is called, not rendered: a component without asMarkdown() stays JSX
