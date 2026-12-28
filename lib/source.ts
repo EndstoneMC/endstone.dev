@@ -40,6 +40,11 @@ export const source = loader(
     docs: docs.toFumadocsSource(),
     reference,
     cpp: await createApiSource({ file: 'content/generated/cpp/dev.json', baseDir: 'cpp/dev/reference', lang: 'cpp' }),
+    python: await createApiSource({
+      file: 'content/generated/python/dev.json',
+      baseDir: 'python/dev/reference',
+      lang: 'python',
+    }),
   },
   loaderOptions,
 );
@@ -61,8 +66,8 @@ ${await page.data.getText('processed')}`;
 
 export const docsLlms = llms(source, llmsOptions);
 
-// `/llms.txt` and `/llms-full.txt` leave out the development pages, all of them the C++ reference
+// `/llms.txt` and `/llms-full.txt` leave out the development pages, all of them API references
 const guideSource = docs.toFumadocsSource();
-// without its meta files, content/docs/cpp would be listed as an empty folder
-const released = { ...guideSource, files: guideSource.files.filter((file) => !file.path.startsWith('cpp/')) };
+// without their meta files, the reference folders would be listed as empty ones
+const released = { ...guideSource, files: guideSource.files.filter((file) => !/^(cpp|python)\//.test(file.path)) };
 export const releasedLlms = llms(loader({ docs: released, reference }, loaderOptions), llmsOptions);

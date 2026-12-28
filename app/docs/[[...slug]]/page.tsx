@@ -38,7 +38,7 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   }
 
   const markdownUrl = `/llms.mdx${page.url}.md`;
-  if (page.type === 'cpp') {
+  if (page.type === 'cpp' || page.type === 'python') {
     const { body: Body, toc } = await page.data.load();
     return (
       <DocsPage toc={toc} breadcrumb={{ includePage: true, includeSeparator: true }}>
