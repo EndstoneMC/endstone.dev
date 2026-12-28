@@ -2,6 +2,7 @@
   "name": "endstone.dev",
   "version": "0.0.89",
   "private": true,
+  "license": "Apache-2.0",
   "scripts": {
     "build": "pnpm build:pre && next build && node scripts/build.mjs",
     "build:pre": "node scripts/pre-build.mjs",

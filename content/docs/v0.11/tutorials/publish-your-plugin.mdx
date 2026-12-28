@@ -30,8 +30,8 @@ This will build the package in an isolated environment, generating a source-dist
 Unlike [PyPI], which is the actual index of all python packages, [TestPyPI] is a separate instance of the Python
 Package Index. It's a good place to try distribution tools and processes without affecting the real index.
 
-Because [TestPyPI] has a separate database from the live [PyPI], you’ll need a separate user account specifically
-for TestPyPI. Go to https://test.pypi.org/account/register/ to register your account.
+Your [PyPI] login does not work on [TestPyPI] because the two indexes do not share accounts.
+Register at https://test.pypi.org/account/register/ before you upload your plugin.
 
 Once done, you can upload your distributions to [TestPyPI] using twine by specifying the `--repository`/`-r` flag:
 
@@ -60,7 +60,8 @@ twine upload -r pypi dist/*
 
 ## Publish using GitHub Actions CI/CD workflows [#publish-using-github-actions-cicd-workflows]
 
-GitHub Actions CI/CD allows you to run a series of commands whenever an event occurs on the GitHub platform.
+GitHub Actions is GitHub's CI/CD service and runs the commands in a workflow file in your repository when events
+such as a push or a new release occur.
 This can be a great choice if you want your plugin be published to PyPI automatically whenever you created a release.
 
 For more information, please follow
