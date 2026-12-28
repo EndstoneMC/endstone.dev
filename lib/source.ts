@@ -45,12 +45,14 @@ export const source = loader(
     }),
     cpp11: await createApiSource({
       file: 'content/generated/cpp/v0.11.json',
-      baseDir: 'v0.11/reference/cpp',
+      baseDir: 'cpp/v0.11/reference',
+      baseSlugs: ['v0.11', 'reference', 'cpp'],
       lang: 'cpp',
     }),
     python11: await createApiSource({
       file: 'content/generated/python/v0.11.json',
-      baseDir: 'v0.11/reference/python',
+      baseDir: 'python/v0.11/reference/endstone',
+      baseSlugs: ['v0.11', 'reference', 'python'],
       lang: 'python',
     }),
   },
@@ -74,5 +76,5 @@ export const docsLlms = llms(source, llmsOptions);
 // `/llms.txt` and `/llms-full.txt` leave out the API references
 const guideSource = docs.toFumadocsSource();
 // without their meta files, the reference folders would be listed as empty ones
-const released = { ...guideSource, files: guideSource.files.filter((file) => !/^(cpp|python)\//.test(file.path)) };
+const released = { ...guideSource, files: guideSource.files.filter((file) => !/^(cpp|python|dev)\//.test(file.path)) };
 export const releasedLlms = llms(loader({ docs: released }, loaderOptions), llmsOptions);

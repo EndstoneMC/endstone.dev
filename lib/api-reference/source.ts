@@ -2,7 +2,7 @@ import { readFile } from 'node:fs/promises';
 import { createCompiler } from '@fumadocs/mdx-remote';
 import { remarkGfm } from 'fumadocs-core/mdx-plugins/remark-gfm';
 import { remarkStructure, type StructuredData } from 'fumadocs-core/mdx-plugins/remark-structure';
-import type { MetaData, PageData, StaticSource } from 'fumadocs-core/source';
+import { getSlugs, type MetaData, type PageData, type StaticSource } from 'fumadocs-core/source';
 import { renderToMarkdown } from 'fumadocs-core/server';
 import { remark } from 'remark';
 import remarkMdx from 'remark-mdx';
@@ -69,7 +69,17 @@ function folderMetas(paths: string[]) {
   }));
 }
 
-export async function createApiSource({ file, baseDir, lang }: { file: string; baseDir: string; lang: Language }) {
+export async function createApiSource({
+  file,
+  baseDir,
+  baseSlugs = baseDir.split('/'),
+  lang,
+}: {
+  file: string;
+  baseDir: string;
+  baseSlugs?: string[];
+  lang: Language;
+}) {
   let resolvePage: ((path: string) => string | undefined) | undefined;
   const href = (path: string) => {
     const url = resolvePage?.(path);
@@ -95,6 +105,7 @@ export async function createApiSource({ file, baseDir, lang }: { file: string; b
         return {
           type: 'page' as const,
           path: page.path,
+          slugs: [...baseSlugs, ...getSlugs(page.path)],
           data: {
             title: page.title,
             lang,
