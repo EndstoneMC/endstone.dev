@@ -32,7 +32,7 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
         <div className="flex flex-row gap-2 items-center border-b pb-6">
           <MarkdownCopyButton markdownUrl={markdownUrl} />
         </div>
-        <DocsBody className="[&_h2]:wrap-anywhere">
+        <DocsBody className="[&_:is(h2,h3)]:wrap-anywhere">
           <Body components={getMDXComponents(apiComponents)} />
         </DocsBody>
       </DocsPage>
