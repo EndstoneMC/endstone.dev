@@ -33,7 +33,7 @@ for (const [link, { mode, hash }] of files) {
 }
 files.delete('index.html');
 
-const ids = (html) => new Set([...html.toString().matchAll(/\sid=["']?([^"'\s>]+)/g)].map((match) => match[1]));
+const ids = (html) => new Set([...html.toString().matchAll(/\sid=["']?(?!__)([^"'\s>]+)/g)].map((match) => match[1]));
 
 function heading(html) {
   const [, content = ''] = html.toString().match(/<h1[^>]*>(.*?)<\/h1>/s) ?? [];
@@ -69,6 +69,10 @@ async function check([file, { hash }]) {
     const oldPage = git('cat-file', 'blob', hash);
     if (heading(body) !== heading(oldPage)) {
       throw new Error(`redirects to "${heading(body)}", not "${heading(oldPage)}"`);
+    }
+    const bare = await open(new URL(url.pathname.replace(/\/$/, ''), origin));
+    if (bare.response.url !== response.url) {
+      throw new Error(`opens ${bare.response.url} without the final slash`);
     }
     const kept = ids(body);
     for (const id of ids(oldPage)) {

@@ -5,6 +5,10 @@
 /v0.11/ / 302
 /stable/ / 302
 /stable/changelog/ /docs/changelog/ 302
+/v0.11/reference /docs/v0.11/reference/ 302
+/stable/reference /docs/v0.11/reference/ 302
+/v0.11/reference/* /docs/v0.11/reference/:splat 302
+/stable/reference/* /docs/v0.11/reference/:splat 302
 /stable/getting-started/:page/ /docs/v0.11/getting-started/:page/ 302
 /stable/tutorials/:page/ /docs/v0.11/tutorials/:page/ 302
 /v0.:minor/ /docs/v0.:minor/ 302
