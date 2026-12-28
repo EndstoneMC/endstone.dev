@@ -10,6 +10,7 @@ import { buildPages, type BuiltPage } from './build.mts';
 import { qualifiedName } from './links.ts';
 import { apiComponents } from './components.tsx';
 import { linkNames } from '../link-names';
+import { remarkMemberRecords } from './search.ts';
 import type { Api, Language } from './types.ts';
 
 const linksIn = (meta: string) =>
@@ -23,7 +24,7 @@ const linksIn = (meta: string) =>
 
 const mdx = remark().use(remarkMdx).use(remarkGfm);
 const compiler = createCompiler({
-  remarkPlugins: [remarkStructure],
+  remarkPlugins: [remarkMemberRecords, remarkStructure],
   // the Markdown of a page reads a code block's text and language from its elements
   rehypeCodeOptions: {
     tokens: 'jsx',
