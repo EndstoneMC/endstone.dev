@@ -1,9 +1,12 @@
+import { readFile } from 'node:fs/promises';
 import { guides, source } from '@/lib/source';
 import { notFound } from 'next/navigation';
 import { generateOGImage } from 'fumadocs-ui/og';
 import { appName, getPageImageUrl } from '@/lib/shared';
 
 export const revalidate = false;
+
+const icon = `data:image/svg+xml;base64,${await readFile('app/icon.svg', 'base64')}`;
 
 export async function GET(_req: Request, { params }: RouteContext<'/og/docs/[...slug]'>) {
   const { slug } = await params;
@@ -14,6 +17,7 @@ export async function GET(_req: Request, { params }: RouteContext<'/og/docs/[...
     title: page.data.title,
     description: page.data.description,
     site: appName,
+    icon: <img src={icon} alt="" width={56} height={56} />,
   });
 }
 
