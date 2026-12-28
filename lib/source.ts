@@ -4,6 +4,7 @@ import { applyMdxPreset } from 'fumadocs-mdx/config';
 import { defineDocs } from 'fumadocs-mdx/macro';
 import { gitChangelogSchema } from 'fumadocs-page-history/schema';
 import remarkGithub from 'remark-github';
+import { createCpp } from './fumadocs-cpp/source';
 import { metaSchema, pageSchema } from 'fumadocs-core/source/schema';
 import { z } from 'zod';
 
@@ -27,10 +28,16 @@ const docs = defineDocs({
 });
 
 // See https://fumadocs.dev/docs/headless/source-api for more info
-export const source = loader(docs.toFumadocsSource(), {
-  baseUrl: docsRoute,
-  plugins: [],
-});
+export const source = loader(
+  {
+    docs: docs.toFumadocsSource(),
+    cpp: await createCpp({ file: 'content/generated/cpp/dev.json', baseDir: 'cpp/dev/reference' }),
+  },
+  {
+    baseUrl: docsRoute,
+    plugins: [],
+  },
+);
 
 export const docsLlms = llms(source, {
   renderPage: async (page) => `# ${page.data.title} (${page.url})
