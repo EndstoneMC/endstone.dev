@@ -383,7 +383,6 @@ export function extract(include: string, doxygen: string): Api {
     'EXCLUDE_SYMBOLS = endstone::ItemStack::Impl',
     'EXTRACT_ALL = YES',
     'AUTOLINK_SUPPORT = NO',
-    'INHERIT_DOCS = NO',
     'RECURSIVE = YES',
     'GENERATE_XML = YES',
     'GENERATE_HTML = NO',
