@@ -13,15 +13,18 @@ const otherVersions: LinkItemType = {
   items: [{ text: 'develop', url: '/latest/', external: true }],
 };
 
+function firstPage(folder: Folder) {
+  const pages = flattenTree(folder.children);
+  // only the page of a file has a `$ref`, a link has none
+  return pages.find((page) => page.$ref) ?? pages[0];
+}
+
 export function VersionedDocsLayout({ tree, children }: { tree: Root; children: ReactNode }) {
   const url = usePathname().replace(/\/$/, '');
   const isOpen = (node: Node): node is Folder => node.type === 'folder' && node.name === getVersion(url);
   const tabs = getLayoutTabs(tree, {
     // another language opens in the version being read
-    transform: (option, folder) => ({
-      ...option,
-      url: flattenTree((folder.children.find(isOpen) ?? folder).children)[0].url,
-    }),
+    transform: (option, folder) => ({ ...option, url: firstPage(folder.children.find(isOpen) ?? folder).url }),
   });
   // languages share version names, so the page is looked for in each folder of its version
   const versions = tabs.filter((tab) => tab.title === getVersion(url)).map((tab) => tab.$folder!);

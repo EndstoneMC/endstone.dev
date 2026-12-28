@@ -1,5 +1,9 @@
 {
   "title": "v0.11",
   "root": "version",
-  "pages": ["---Reference---", "...reference"]
+  "pages": [
+    "[Guides](/docs/v0.11/getting-started/installation/)",
+    "---Reference---",
+    "...reference"
+  ]
 }
