@@ -1,4 +1,6 @@
 import type { BaseLayoutProps, LinkItemType } from 'fumadocs-ui/layouts/shared';
+import Image from 'next/image';
+import icon from '@/app/icon.svg';
 import { appName } from './shared';
 
 export const linkItems: LinkItemType[] = [
@@ -18,7 +20,12 @@ export const linkItems: LinkItemType[] = [
 export function baseOptions(): BaseLayoutProps {
   return {
     nav: {
-      title: appName,
+      title: (
+        <>
+          <Image src={icon} alt="" className="size-7" />
+          <span className="font-mono text-base font-bold uppercase tracking-wider">{appName}</span>
+        </>
+      ),
     },
     githubUrl: 'https://github.com/EndstoneMC/endstone',
   };
