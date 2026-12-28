@@ -1,0 +1,13 @@
+{
+  "title": "Tutorials",
+  "defaultOpen": true,
+  "pages": [
+    "create-your-first-plugin",
+    "install-your-plugin",
+    "use-color-codes",
+    "register-commands",
+    "register-event-listeners",
+    "schedule-tasks",
+    "publish-your-plugin"
+  ]
+}

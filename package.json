@@ -10,21 +10,25 @@
     "types:check": "next typegen && tsc --noEmit"
   },
   "dependencies": {
+    "@fumadocs/local-html": "^0.2.4",
     "@giscus/react": "^3.1.0",
     "cn": "^0.5.2",
     "fumadocs-core": "17.0.7",
     "fumadocs-mdx": "16.1.7",
     "fumadocs-page-history": "^0.5.4",
     "fumadocs-ui": "17.0.7",
+    "hast-util-select": "^7.0.0",
     "lucide-react": "^1.96.0",
     "next": "16.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remark-github": "^12.0.0",
+    "unist-util-remove": "^4.0.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
+    "@types/hast": "^3.0.5",
     "@types/mdx": "^2.0.14",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",

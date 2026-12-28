@@ -1,10 +1,25 @@
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
-import { repository } from './gh-pages.mjs';
+import { repository, site } from './gh-pages.mjs';
 
 const shallow = execFileSync('git', ['rev-parse', '--is-shallow-repository'], { encoding: 'utf8' });
 if (shallow.trim() === 'true') execFileSync('git', ['fetch', '--unshallow'], { stdio: 'inherit' });
+
+fs.rmSync(site, { recursive: true, force: true });
+execFileSync(
+  'git',
+  [
+    'clone',
+    '--depth=1',
+    '--branch=gh-pages',
+    '--config=core.autocrlf=false',
+    '--config=core.symlinks=false',
+    repository,
+    site,
+  ],
+  { stdio: 'inherit' },
+);
 
 const tags = execFileSync(
   'git',

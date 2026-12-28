@@ -1,0 +1,10 @@
+{
+  "title": "v0.8",
+  "root": "version",
+  "pages": [
+    "index",
+    "getting-started",
+    "tutorials",
+    "external:[Reference](/v0.8/reference/)"
+  ]
+}

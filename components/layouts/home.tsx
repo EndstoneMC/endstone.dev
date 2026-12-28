@@ -1,12 +1,13 @@
 import type { ReactNode } from 'react';
 import { HomeLayout } from 'fumadocs-ui/layouts/home';
 import { baseOptions, linkItems } from '@/lib/layout.shared';
+import { latestVersion } from '@/lib/version';
 
 export function SiteHomeLayout({ children }: { children: ReactNode }) {
   return (
     <HomeLayout
       {...baseOptions()}
-      links={[{ text: 'Documentation', url: '/docs/v0.11/getting-started/installation' }, ...linkItems]}
+      links={[{ text: 'Documentation', url: `/docs/${latestVersion}/getting-started/installation` }, ...linkItems]}
     >
       {children}
     </HomeLayout>

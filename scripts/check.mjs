@@ -33,7 +33,15 @@ for (const [link, { mode, hash }] of files) {
 }
 files.delete('index.html');
 
-const ids = (html) => new Set([...html.toString().matchAll(/\sid=["']?([^"'\s>]+)/g)].map((match) => match[1]));
+const ids = (html) => new Set([...html.toString().matchAll(/\sid=["']?(?!__)([^"'\s>]+)/g)].map((match) => match[1]));
+
+function heading(html) {
+  const [, content = ''] = html.toString().match(/<h1[^>]*>(.*?)<\/h1>/s) ?? [];
+  return content
+    .replace(/<a class="headerlink".*?<\/a>|<button.*?<\/button>/gs, '')
+    .replace(/<[^>]+>/g, '')
+    .trim();
+}
 
 async function open(url) {
   for (let redirects = 0; redirects <= 3; redirects++) {
@@ -58,8 +66,16 @@ async function check([file, { hash }]) {
     if (createHash('sha1').update(`blob ${body.length}\0`).update(body).digest('hex') === hash) return;
     const movedPage = redirected && file.endsWith('.html') && response.headers.get('content-type')?.startsWith('text/html');
     if (!movedPage) throw new Error('different content');
+    const oldPage = git('cat-file', 'blob', hash);
+    if (heading(body) !== heading(oldPage)) {
+      throw new Error(`redirects to "${heading(body)}", not "${heading(oldPage)}"`);
+    }
+    const bare = await open(new URL(url.pathname.replace(/\/$/, ''), origin));
+    if (bare.response.url !== response.url) {
+      throw new Error(`opens ${bare.response.url} without the final slash`);
+    }
     const kept = ids(body);
-    for (const id of ids(git('cat-file', 'blob', hash))) {
+    for (const id of ids(oldPage)) {
       if (!kept.has(id)) lostAnchors.push(`${url.pathname}#${id}`);
     }
   } catch (error) {

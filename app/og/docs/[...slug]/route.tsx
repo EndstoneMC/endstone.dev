@@ -1,4 +1,4 @@
-import { source } from '@/lib/source';
+import { guides, source } from '@/lib/source';
 import { notFound } from 'next/navigation';
 import { generateOGImage } from 'fumadocs-ui/og';
 import { appName, getPageImageUrl } from '@/lib/shared';
@@ -18,7 +18,7 @@ export async function GET(_req: Request, { params }: RouteContext<'/og/docs/[...
 }
 
 export function generateStaticParams() {
-  return source.getPages().map((page) => ({
+  return guides.map((page) => ({
     lang: page.locale,
     slug: getPageImageUrl(page).segments,
   }));

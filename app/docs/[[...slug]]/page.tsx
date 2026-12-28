@@ -13,7 +13,7 @@ import { Comments } from '@/components/comments';
 import { getMDXComponents } from '@/components/mdx';
 import type { Metadata } from 'next';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
-import { getCommits } from '@/lib/history';
+import { getAuthors, getCommits } from '@/lib/history';
 import { GitContributors } from 'fumadocs-page-history/ui';
 import { getPageImageUrl, gitConfig } from '@/lib/shared';
 
@@ -22,8 +22,23 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   const page = source.getPage(params.slug);
   if (!page) notFound();
 
+  if (page.type === 'reference') {
+    const renderer = await page.data.load();
+    const { body } = await renderer.render(
+      getMDXComponents({ a: createRelativeLink(source, page) }),
+    );
+    const { toc } = await renderer.render({ small: () => null });
+
+    return (
+      <DocsPage toc={toc.filter((item) => item.depth > 1)}>
+        <DocsBody className="[&_td_p]:my-0">{body}</DocsBody>
+      </DocsPage>
+    );
+  }
+
   const { body: MDX, toc } = await page.data.load();
-  const commits = await getCommits(`content/docs/${page.path}`);
+  const commits = page.data.lastModified ? [] : await getCommits(`content/docs/${page.path}`);
+  const lastModified = page.data.lastModified ?? commits[0]?.date;
   const markdownUrl = `/llms.mdx${page.url}.md`;
 
   return (
@@ -45,10 +60,10 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
           })}
         />
       </DocsBody>
-      {commits.length > 0 && (
+      {lastModified && (
         <>
-          <GitContributors commits={commits} />
-          <PageLastUpdate date={new Date(commits[0].date)} />
+          <GitContributors commits={commits} authors={getAuthors(page.data.authors ?? [])} />
+          <PageLastUpdate date={new Date(lastModified)} />
         </>
       )}
       {page.data.comments && (
@@ -71,8 +86,6 @@ export async function generateMetadata(props: PageProps<'/docs/[[...slug]]'>): P
     title: page.data.title,
     description: page.data.description,
     alternates: { canonical: `${page.url}/` },
-    openGraph: {
-      images: getPageImageUrl(page).url,
-    },
+    openGraph: page.type === 'docs' ? { images: getPageImageUrl(page).url } : undefined,
   };
 }
