@@ -45,3 +45,12 @@ resources:
   features and API.
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 - [Fumadocs](https://fumadocs.dev) - learn about Fumadocs
+
+## License
+
+This repository is licensed under the [Apache License 2.0](LICENSE). The guides come from
+[EndstoneMC/endstone](https://github.com/EndstoneMC/endstone). [Third-party notices](THIRD_PARTY_NOTICES.md) lists the
+code from other projects.
+
+The license does not cover the BisectHosting banner, the screenshots of IDEs and Minecraft, or Mojang's End Stone image,
+which the home pages only link to.
