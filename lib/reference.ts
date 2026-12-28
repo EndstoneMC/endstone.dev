@@ -34,8 +34,8 @@ function selectArticle(root: Root) {
 
 const pages = localHtml({
   dir: wrangler.assets.directory,
-  include: referenceVersions.map((version) => `${version}/reference/**/index.html`),
-  exclude: ['aside', 'svg'],
+  include: referenceVersions.map((version) => `${version}/reference/*/**/index.html`),
+  exclude: ['aside'],
   selectContent: selectArticle,
 });
 

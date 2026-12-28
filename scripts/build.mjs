@@ -42,6 +42,9 @@ ${hidden.map((address) => `${address}
 /llms.mdx/docs/changelog.md
   Link: <${siteUrl}/docs/changelog/>; rel="canonical"
 
+/llms.mdx/docs/${latestVersion}/:page.md
+  Link: <${siteUrl}/docs/${latestVersion}/:page/>; rel="canonical"
+
 /llms.mdx/docs/${latestVersion}/:section/:page.md
   Link: <${siteUrl}/docs/${latestVersion}/:section/:page/>; rel="canonical"
 
