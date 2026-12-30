@@ -19,7 +19,7 @@ import { useI18n } from 'fumadocs-ui/contexts/i18n';
 import { useState } from 'react';
 import { getVersion, latestVersion, referenceVersions } from '@/lib/version';
 
-const tagLabels: Record<string, string> = { docs: 'Guides', python: 'Python', cpp: 'C++' };
+const tagLabels: Record<string, string> = { docs: 'Docs', python: 'Python', cpp: 'C++' };
 
 export default function DefaultSearchDialog(props: SharedProps) {
   const { locale } = useI18n(); // (optional) for i18n

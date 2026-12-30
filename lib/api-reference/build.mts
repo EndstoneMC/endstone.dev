@@ -38,8 +38,8 @@ export function buildPages(api: Api, lang: Language): BuiltPage[] {
     const folder = path.slice(0, path.lastIndexOf('/'));
     return folder in api ? folder : parentOf(folder);
   };
-  const parents = new Set(Object.keys(api).map(parentOf));
-  const fileOf = (path: string) => (parents.has(path) ? `${path}/index.mdx` : `${path}.mdx`);
+  // the menus match pages by file, and a module can be a folder in one language only
+  const fileOf = (path: string) => `${path}/index.mdx`;
 
   const classes = new Map<string, Class>();
   const targets = new Map<string, { folder: string; anchor: string }>();
@@ -68,12 +68,12 @@ export function buildPages(api: Api, lang: Language): BuiltPage[] {
       const url = `ref:${parent.path}`;
       const links = members.sort(byName).flatMap((member, i): any[] => [
         ...(i ? [text(', ')] : []),
-        { type: 'link', url: `${url}#${member.name}`, title: member.title, children: [code(member.name)] },
+        { type: 'link', url: `${url}#${member.name}`, title: member.title, children: [plainCode(member.name)] },
       ]);
       const from = { type: 'link', url, children: [code(parent.name)] };
-      // the box and text of Fumadocs' code block; `py-0` keeps the chips of wrapped lines apart
+      // the box and text of Fumadocs' code block
       const className =
-        'my-4 rounded-xl border bg-fd-card px-4 py-3.5 font-mono text-[0.8125rem]/(--text-sm--line-height) prose-no-margin [&_code]:py-0';
+        'my-4 rounded-xl border bg-fd-card px-4 py-3.5 font-mono text-[0.8125rem]/(--text-sm--line-height) prose-no-margin';
       const block = jsx('div', { className, 'data-inherited': 'true' }, [paragraph(...links)]);
       return [paragraph(text('Inherited from '), from, text(':')), block];
     });
@@ -328,6 +328,7 @@ const inJsx = (name: string, props: Record<string, string | undefined>, children
 
 const text = (value: string) => ({ type: 'text' as const, value });
 const code = (value: string) => ({ type: 'inlineCode' as const, value });
+const plainCode = (value: string) => inJsx('code', { className: 'not-prose font-normal' }, [text(value)]);
 const paragraph = (...children: any[]): RootContent => ({ type: 'paragraph', children });
 const section = (title: RootContent, content: RootContent[]) => (content.length > 0 ? [title, ...content] : []);
 
@@ -336,7 +337,10 @@ const byName = (a: { name: string }, b: { name: string }) => a.name.localeCompar
 
 // the tables of a class that hold its functions, by kind
 const functionTitles: Record<string, string> = { macro: 'Macros' };
-const badges: Record<string, string> = { function: 'func', variable: 'var', attribute: 'attr' };
+const keywords: Record<string, string> = { function: 'func', variable: 'var', attribute: 'attr' };
+
+const small = (children: any[]) =>
+  inJsx('small', { className: 'not-prose font-mono text-[0.8125rem] font-normal text-fd-muted-foreground' }, children);
 
 // the explicit id keeps the case of the name
 function heading(depth: 2 | 3, kind: string, name: string, id: string, labels: string[] = []): RootContent[] {
@@ -344,13 +348,13 @@ function heading(depth: 2 | 3, kind: string, name: string, id: string, labels: s
     type: 'heading',
     depth,
     children: [
-      ...(kind ? [code(badges[kind] ?? kind), text(' ')] : []),
+      ...(kind ? [small([code(keywords[kind] ?? kind), text(' ')])] : []),
       text(name),
-      ...shown.flatMap((value) => [text(' '), inJsx('small', {}, [code(value)])]),
+      ...(shown.length > 0 ? [small(shown.flatMap((value) => [text(' '), code(value)]))] : []),
       text(` [#${id}]${marker}`),
     ],
   });
-  // "On this page" lists the badge and the name only, so a heading with labels has a second one for it
+  // "On this page" lists the kind and the name only, so a heading with labels has a second one for it
   return labels.length > 0 ? [of(labels, ' [!toc]'), of([], ' [toc]')] : [of([], '')];
 }
 

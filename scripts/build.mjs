@@ -9,13 +9,8 @@ const root = path.join(import.meta.dirname, '..');
 const inSite = (...names) => path.join(site, ...names);
 
 const versions = JSON.parse(fs.readFileSync(inSite('versions.json'), 'utf8'));
-for (const { version, aliases } of versions) {
-  fs.rmSync(inSite(version, '404.html'));
-  for (const alias of aliases) {
-    fs.rmSync(inSite(alias));
-    fs.cpSync(inSite(version), inSite(alias), { recursive: true });
-  }
-}
+for (const { version } of versions) fs.rmSync(inSite(version, '404.html'));
+for (const name of ['latest', 'stable']) fs.rmSync(inSite(name), { recursive: true });
 
 const commit = execFileSync('git', ['-C', site, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 fs.rmSync(inSite('.git'), { recursive: true, force: true });

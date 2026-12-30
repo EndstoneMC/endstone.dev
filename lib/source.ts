@@ -2,7 +2,6 @@ import { type InferPageType, llms, loader } from 'fumadocs-core/source';
 import { codeThemes, docsRoute } from './shared';
 import { applyMdxPreset } from 'fumadocs-mdx/config';
 import { defineDocs } from 'fumadocs-mdx/macro';
-import { gitChangelogSchema } from 'fumadocs-page-history/schema';
 import remarkGithub from 'remark-github';
 import { createApiSource } from './api-reference/source';
 import { metaSchema, pageSchema } from 'fumadocs-core/source/schema';
@@ -12,8 +11,6 @@ const docs = defineDocs({
   dir: 'content/docs',
   docs: {
     schema: pageSchema.extend({
-      authors: gitChangelogSchema.shape.authors,
-      comments: z.boolean().optional(),
       lastModified: z.coerce.date().optional(),
     }),
     mdxOptions: applyMdxPreset({
@@ -82,6 +79,6 @@ const guideSource = docs.toFumadocsSource();
 // the other versions have only a link to their guides here
 const released = {
   ...guideSource,
-  files: guideSource.files.filter((file) => !/^(dev|(cpp|python)\/(?!v0\.11\/).+)\//.test(file.path)),
+  files: guideSource.files.filter((file) => !/^(cpp|python)\/(?!v0\.11\/).+\//.test(file.path)),
 };
 export const releasedLlms = llms(loader({ docs: released, cppV011, pythonV011 }, loaderOptions), llmsOptions);

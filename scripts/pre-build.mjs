@@ -19,7 +19,6 @@ execFileSync(
     '--depth=1',
     '--branch=gh-pages',
     '--config=core.autocrlf=false',
-    '--config=core.symlinks=false',
     repository,
     site,
   ],

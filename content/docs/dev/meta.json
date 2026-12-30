@@ -1,8 +1,0 @@
-{
-  "title": "dev",
-  "root": "version",
-  "pages": [
-    "[Python API](/docs/python/dev/reference/endstone/)",
-    "[C++ API](/docs/cpp/dev/reference/endstone/)"
-  ]
-}

@@ -1,7 +1,6 @@
 @import 'tailwindcss';
 @import 'fumadocs-ui/css/neutral.css';
 @import 'fumadocs-ui/css/preset.css';
-@import 'fumadocs-page-history/css/preset.css';
 
 @theme inline {
   --font-sans: var(--font-geist-sans);
