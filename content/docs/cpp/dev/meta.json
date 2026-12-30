@@ -2,7 +2,7 @@
   "title": "dev",
   "root": "version",
   "pages": [
-    "[Guides](/docs/v0.11/getting-started/installation/)",
+    "[Docs](/docs/v0.11/getting-started/installation/)",
     "---Reference---",
     "...reference"
   ]
