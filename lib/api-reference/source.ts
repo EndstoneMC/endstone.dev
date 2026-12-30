@@ -10,6 +10,7 @@ import { buildPages, type BuiltPage } from './build.mts';
 import { qualifiedName } from './links.ts';
 import { apiComponents } from './components.tsx';
 import { linkNames } from '../link-names';
+import { codeThemes } from '../shared';
 import { remarkMemberRecords } from './search.ts';
 import type { Api, Language } from './types.ts';
 
@@ -27,6 +28,7 @@ const compiler = createCompiler({
   remarkPlugins: [remarkMemberRecords, remarkStructure],
   // the Markdown of a page reads a code block's text and language from its elements
   rehypeCodeOptions: {
+    themes: codeThemes,
     tokens: 'jsx',
     addLanguageClass: true,
     // "Location=/a Player=/b" after the language of a code block links its words

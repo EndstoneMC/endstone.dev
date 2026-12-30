@@ -86,24 +86,10 @@ function extractReferences(branch) {
   return references;
 }
 
-// the pages of the old reference, which had `endstone` and `endstone.util` on three of them
-function splitPython({ endstone, 'endstone/util': util, ...modules }) {
-  const page = (title, classes) => ({ ...endstone, title, description: [], classes });
-  const classesOf = (...names) => endstone.classes.filter((cls) => names.includes(cls.name.split('.')[0]));
-  const server = classesOf('Server');
-  const player = classesOf('Player', 'OfflinePlayer', 'Skin');
-  const others = endstone.classes.filter((cls) => ![...server, ...player].includes(cls));
-  return {
-    ...Object.fromEntries(Object.entries(modules).map(([name, module]) => [name.replace('endstone/', ''), module])),
-    server: page('server', server),
-    player: page('player', player),
-    misc: page('misc', [...others, ...util.classes]),
-  };
-}
-
-const dev = extractReferences('develop');
-const { cpp, python } = extractReferences(`v${version}`);
-for (const [name, references] of Object.entries({ dev, [latestVersion]: { cpp, python: splitPython(python) } })) {
+for (const [name, references] of Object.entries({
+  dev: extractReferences('develop'),
+  [latestVersion]: extractReferences(`v${version}`),
+})) {
   for (const [language, api] of Object.entries(references)) {
     fs.mkdirSync(path.join(generated, language), { recursive: true });
     fs.writeFileSync(path.join(generated, language, `${name}.json`), JSON.stringify(api));
