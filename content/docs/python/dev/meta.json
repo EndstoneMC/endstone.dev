@@ -1,5 +1,5 @@
 {
   "title": "dev",
   "root": "version",
-  "pages": ["---Reference---", "...reference"]
+  "pages": ["external:[Guides](/latest/)", "---Reference---", "...reference"]
 }

@@ -7,6 +7,8 @@ import { repository } from './gh-pages.mjs';
 
 const origin = new URL(process.argv[2]).origin;
 const replaced = /^([^/]+\/)?404\.html$/;
+// these pages are generated anew, with other titles and anchors, and source listings open on GitHub
+const generated = /^(v0\.11|stable)\/reference\//;
 
 const home = await fetch(origin);
 const commit = home.headers.get('x-gh-pages-commit');
@@ -50,7 +52,7 @@ async function open(url) {
     const location = response.headers.get('location');
     if (!location) return { response, body, redirected: redirects > 0 };
     url = new URL(location, url);
-    if (url.origin !== origin) throw new Error(`redirects to ${url}`);
+    if (url.origin !== origin) return { external: url.href };
   }
   throw new Error('redirects too often');
 }
@@ -61,18 +63,26 @@ const lostAnchors = [];
 async function check([file, { hash }]) {
   const url = new URL(file.replace(/(^|\/)index\.html$/, '$1'), `${origin}/`);
   try {
-    const { response, body, redirected } = await open(url);
+    const bareUrl = new URL(url.pathname.replace(/\/$/, ''), origin);
+    const { response, body, redirected, external } = await open(url);
+    if (external) {
+      if (!generated.test(file)) throw new Error(`redirects to ${external}`);
+      const bare = await open(bareUrl);
+      if (bare.external !== external) throw new Error(`opens ${bare.external ?? bare.response.url} without the final slash`);
+      return;
+    }
     if (response.status !== 200) throw new Error(`status ${response.status}`);
     if (createHash('sha1').update(`blob ${body.length}\0`).update(body).digest('hex') === hash) return;
     const movedPage = redirected && file.endsWith('.html') && response.headers.get('content-type')?.startsWith('text/html');
     if (!movedPage) throw new Error('different content');
+    const bare = await open(bareUrl);
+    if (bare.response?.url !== response.url) {
+      throw new Error(`opens ${bare.external ?? bare.response.url} without the final slash`);
+    }
+    if (generated.test(file)) return;
     const oldPage = git('cat-file', 'blob', hash);
     if (heading(body) !== heading(oldPage)) {
       throw new Error(`redirects to "${heading(body)}", not "${heading(oldPage)}"`);
-    }
-    const bare = await open(new URL(url.pathname.replace(/\/$/, ''), origin));
-    if (bare.response.url !== response.url) {
-      throw new Error(`opens ${bare.response.url} without the final slash`);
     }
     const kept = ids(body);
     for (const id of ids(oldPage)) {

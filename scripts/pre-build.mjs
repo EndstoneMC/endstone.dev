@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { extract as extractCpp } from '../lib/fumadocs-cpp/extract.mts';
 import { extract as extractPython } from '../lib/fumadocs-python/extract.mts';
+import { latestVersion } from '../lib/version.ts';
 import { doxygen } from './doxygen.mjs';
 import { repository, site } from './gh-pages.mjs';
 
@@ -67,19 +68,44 @@ License: Apache License
 `,
 );
 
-const checkout = fs.mkdtempSync(path.join(os.tmpdir(), 'endstone-'));
-execFileSync(
-  'git',
-  ['clone', '--depth=1', '--filter=blob:none', '--sparse', '--branch=develop', repository, checkout],
-  { stdio: 'inherit' },
-);
-execFileSync('git', ['-C', checkout, 'sparse-checkout', 'set', 'include', 'endstone'], { stdio: 'inherit' });
-const references = {
-  cpp: extractCpp(path.join(checkout, 'include'), await doxygen()),
-  python: extractPython(checkout, 'endstone'),
-};
-for (const [language, api] of Object.entries(references)) {
-  fs.mkdirSync(path.join(generated, language), { recursive: true });
-  fs.writeFileSync(path.join(generated, language, 'dev.json'), JSON.stringify(api));
+const doxygenPath = await doxygen();
+
+function extractReferences(branch) {
+  const checkout = fs.mkdtempSync(path.join(os.tmpdir(), 'endstone-'));
+  execFileSync(
+    'git',
+    ['clone', '--depth=1', '--filter=blob:none', '--sparse', `--branch=${branch}`, repository, checkout],
+    { stdio: 'inherit' },
+  );
+  execFileSync('git', ['-C', checkout, 'sparse-checkout', 'set', 'include', 'endstone'], { stdio: 'inherit' });
+  const references = {
+    cpp: extractCpp(path.join(checkout, 'include'), doxygenPath),
+    python: extractPython(checkout, 'endstone'),
+  };
+  fs.rmSync(checkout, { recursive: true, force: true });
+  return references;
 }
-fs.rmSync(checkout, { recursive: true, force: true });
+
+// the pages of the old reference, which had `endstone` and `endstone.util` on three of them
+function splitPython({ endstone, 'endstone/util': util, ...modules }) {
+  const page = (title, classes) => ({ ...endstone, title, description: [], classes });
+  const classesOf = (...names) => endstone.classes.filter((cls) => names.includes(cls.name.split('.')[0]));
+  const server = classesOf('Server');
+  const player = classesOf('Player', 'OfflinePlayer', 'Skin');
+  const others = endstone.classes.filter((cls) => ![...server, ...player].includes(cls));
+  return {
+    ...Object.fromEntries(Object.entries(modules).map(([name, module]) => [name.replace('endstone/', ''), module])),
+    server: page('server', server),
+    player: page('player', player),
+    misc: page('misc', [...others, ...util.classes]),
+  };
+}
+
+const dev = extractReferences('develop');
+const { cpp, python } = extractReferences(`v${version}`);
+for (const [name, references] of Object.entries({ dev, [latestVersion]: { cpp, python: splitPython(python) } })) {
+  for (const [language, api] of Object.entries(references)) {
+    fs.mkdirSync(path.join(generated, language), { recursive: true });
+    fs.writeFileSync(path.join(generated, language, `${name}.json`), JSON.stringify(api));
+  }
+}

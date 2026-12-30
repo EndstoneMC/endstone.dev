@@ -23,22 +23,8 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   const page = source.getPage(params.slug);
   if (!page) notFound();
 
-  if (page.type === 'reference') {
-    const renderer = await page.data.load();
-    const { body } = await renderer.render(
-      getMDXComponents({ a: createRelativeLink(source, page) }),
-    );
-    const { toc } = await renderer.render({ small: () => null });
-
-    return (
-      <DocsPage toc={toc.filter((item) => item.depth > 1)}>
-        <DocsBody className="[&_td_p]:my-0">{body}</DocsBody>
-      </DocsPage>
-    );
-  }
-
   const markdownUrl = `/llms.mdx${page.url}.md`;
-  if (page.type === 'cpp' || page.type === 'python') {
+  if (page.type !== 'docs') {
     const { body: Body, toc } = await page.data.load();
     return (
       <DocsPage toc={toc} breadcrumb={{ includePage: true, includeSeparator: true }}>

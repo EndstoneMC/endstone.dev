@@ -1,5 +1,5 @@
 {
-  "title": "Python API",
+  "title": "endstone",
   "pages": [
     "server",
     "player",
@@ -23,6 +23,7 @@
     "potion",
     "scoreboard",
     "scheduler",
-    "misc"
+    "misc",
+    "..."
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "title": "v0.11",
+  "root": "version",
+  "pages": [
+    "[Guides](/docs/v0.11/getting-started/installation/)",
+    "---Reference---",
+    "...reference"
+  ]
+}
