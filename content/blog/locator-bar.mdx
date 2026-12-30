@@ -5,58 +5,68 @@ date: 2026-12-30
 authors: [vincent]
 ---
 
-We had already shipped a fix for the locator bar. It made the server faster while leaving Mojang's code in charge of what players saw. Then we threw it away.
+import { Design, Growth, Result } from './locator-bar/figures';
 
-The locator bar is the strip at the top of the screen with a dot for every other player. In October, we were profiling Bedrock Dedicated Server, or BDS, because of an autosave problem. BDS is the closed source server Mojang ships. We build Endstone, a plugin API, on top of it.
+The locator bar is the strip at the top of the screen with a dot for every other player. With 200 bots, it cost Bedrock Dedicated Server 132 ms a tick. Just keeping those dots up to date took longer than the server had for the whole 50 ms tick.
 
-The bar was a small line in that profile. Its cost grew quickly as we added bots, though. Every player needs to know about every other player, and the server went through every pair on every tick. Nearly all those visits ended with nothing to send.
+We found it in October while profiling an autosave problem. Bedrock Dedicated Server, or BDS, is the closed source server Mojang ships. We build Endstone, a plugin API, on top of it. The bar was a small line in that profile, but its cost grew quickly as we added bots.
 
-Some of the time went into bookkeeping. Looking up a pair with no record created an empty one, until a table we expected to stay small held every pair. The same short text was also copied for each pair each tick, even when it hadn't changed.
+<Growth />
 
-## The first fix
+*Twice the crowd takes plain BDS from 23.2 to 132.2 ms per tick, almost six times the cost, past the line marking 50 ms for a whole tick.*
 
-Our rule for performance work is that gameplay must stay the same. That made keeping Mojang's decision code attractive. It already knew when a player should see a dot and when the server should send an update. Replacing it meant taking responsibility for all of that.
+## Skipping pairs with nothing to send
 
-So we kept it and put a cheap check in front. If nothing relevant about a pair could have changed, we skipped the call. When something could have changed, Mojang's code still made the decision. We could save time without having to write our own version of every rule for the bar.
+Every player needs to know about every other player, and the server went through every pair on every tick. Nearly all those visits ended with nothing to send. Some time went into bookkeeping: looking up a pair with no record created an empty one, until a table we expected to stay small held every pair. The same short text was copied for each pair each tick, even when it hadn't changed.
 
-This shipped in Endstone 0.11.14 and helped a lot, as the [October notes](https://github.com/EndstoneMC/autobench/blob/main/docs/blog/opt-locator.md) show.
+Our rule for performance work is that gameplay must stay the same. Mojang's decision code already knew when a player should see a dot and when to send an update. Keeping that code gave us a way to save work while preserving those decisions.
 
-To recognise which server callbacks we were looking at, the patch read names the compiler had left in the binary. BDS 1.26.70 arrived without those names and broke it. We reworked the fix twice in one evening and got it working again. We still depended on being able to recognise the right bits of Mojang's loop.
+So our first step was a cheap check in front of it. If nothing relevant about a pair could have changed, we skipped the call. When something could have changed, Mojang's code still made the decision.
 
-In December we went back over every performance patch we had shipped. Each would be measured, then dropped or redesigned. With 200 bots, the locator bar still took about 48 ms per tick with our fix. The server has 50 ms for everything.
+This shipped in Endstone 0.11.14 and helped a lot, as the [October notes](https://github.com/EndstoneMC/autobench/blob/main/docs/blog/opt-locator.md) show. In December we set out to measure our performance patches with up to 200 bots. The improvement held: Endstone 0.11.17, still with that first step, took about 48 ms with 200 bots, close to the whole tick budget.
 
-The check itself was cheap, but it still had to run for 39,800 pairs each tick, counting A seeing B and B seeing A as two. Bedrock has a sender for the bar and another for player locations, so we had put the guard in both. Each sender still walked through the crowd. Even a skipped pair had to be reached and checked.
+## Taking a cue from Java
 
-## Looking at Java
+There was still a lot to look at. The check was cheap, but every pair still had to be reached and checked. A seeing B and B seeing A are separate jobs. Bedrock also has a sender for the bar and another for player locations, so we had put the guard in both. Each sender still walked through the crowd every tick.
 
-One evening during that review I asked, "Is there any specific reason Bedrock doesn't use Java's design?"
+One evening that month I asked, "Is there any specific reason Bedrock doesn't use Java's design?"
 
 Java has a `ServerWaypointManager` that owns the connections between players. A player who moves tells the manager, which can then deal with the connections affected by that movement. The information comes from the player whose state changed. It doesn't need to be rediscovered by visiting every possible pair.
 
-We know of no reason Bedrock needs to do this differently. The first commit of the replacement was made within four hours of the question.
+We know of no reason Bedrock needs to do this differently. The first commit of our manager was made within four hours of the question.
 
-The new version gives each level a manager that replaces both senders. Each pair has a connection that serves both kinds of packet, so the bar and player locations share the work of keeping track of that pair.
+Each level now has a manager that takes over from both senders. Each pair has a connection serving both kinds of packet, so the bar and player locations share the work of keeping track of that pair.
 
-Once a tick, we read each player's state into a small record. That includes their position and dimension, as well as whether they are hidden or spectating. When a record changes, we look at the connections that player is part of. When nothing about a player changed, that player gives us no pairs to work out. We still read every player and go through the connections to collect anything waiting to be sent, but working out a pair now depends on something having changed.
+<Design />
 
-There is a small detail here that matters when everyone is moving. If both players in a pair changed, we still look at each direction of their connection only once. The manager has the changed players together, so it can avoid doing the same work again when it reaches the other end of a connection.
+*One manager brings changed players and their connections together, sharing the work for both kinds of packet.*
 
-We borrowed Java's shape and its names, and kept Bedrock's rules about what to send and when. Those rules still determine what appears on the players' screens.
+## Sharing player state and connection work
 
-One idea from October became possible again. We'd wanted to read a player's state once and let every viewer use that reading. The trouble was that the server could change the player between viewers. Sharing the earlier reading would then give a later viewer stale information, so we'd turned it down.
+Each tick, we read each player's state into a small record: their position and dimension, and whether they are hidden or spectating. When a record changes, we look at that player's connections. An unchanged player gives us no pairs to work out. We still read every player and go through the connections to collect anything waiting to be sent. Working out a pair now depends on something having changed.
 
-The manager gives us one point in the tick at which to read the players, so all viewers can share that reading. If the server updates a player again, we read that player again before reusing their state. We now have somewhere to keep track of when a reading needs replacing.
+If A and B both changed, we still look at each of the two pairs between them only once. The manager has the changed players together, so it can avoid doing the same work again when it reaches the second player.
 
-## Living with it
+We borrowed Java's shape and names, and kept Bedrock's rules about what to send and when. Those rules still determine what appears on the players' screens.
 
-The first build of the replacement followed plain BDS's rules for what to send, and players had to keep seeing the same thing as we reworked it. We ran the newer manager beside that first build on the same server with 100 players and compared what each would send; there was no difference.
+This also let us read a player's state once and share it between viewers. We'd considered that in October, but the server could change the player between viewers. Reusing an earlier reading could give a later viewer stale information.
 
-With the larger bot crowd all flying about, the replacement took [11 ms per tick](https://github.com/EndstoneMC/endstone/pull/602). Plain BDS took 132 ms in that case. Most pairs still needed a look because everyone was moving. Each look now did a small job covering both packets, where the old senders each did their own larger job. An idle crowd probably gains more because unchanged players give us no pairs to work out.
+The manager gives us one point in the tick at which to read the players, so all viewers can share that reading. If the server updates a player again, we read that player again before reusing their state. There's now one place to keep track of when a reading needs refreshing.
 
-The replacement shipped in 0.11.18.
+## Checking behaviour and measuring the result
 
-The old patch depended on recognising pieces of Mojang's loop. We had to work out which callback we were intercepting and be right about where to let the original code run. The replacement hooks into the server in two places, where the old senders ran, and puts our manager there instead. After that we're reading our own code. If you know Java's manager, the layout and names should be familiar enough to follow this one.
+To check that players kept seeing the same thing as we refined the manager, we ran it beside its first build on the same server with 100 players. That first build followed plain BDS's rules for what to send. We compared what each would send; there was no difference.
 
-That gives us a different job when Bedrock changes. Its rules for the bar are ours to keep up with now. We've replaced the loop, so we also have to maintain the decisions it used to make.
+The [larger test](https://github.com/EndstoneMC/endstone/pull/602) had the bots all flying about. Most pairs still needed a look because everyone was moving. Each look now did a small job covering both packets, where the old senders each did their own larger job.
+
+<Result />
+
+*At 200 bots, the bar goes from more than two whole ticks of time to less than a quarter of one.*
+
+An idle crowd probably gains more because unchanged players give us no pairs to work out. The manager shipped in Endstone 0.11.18.
+
+It's also easier to follow when we need to change it. The first step depended on recognising server callbacks from names the compiler left in the binary, and knowing where to let Mojang's code run. The manager hooks into the server in two places, where the senders ran. After that we're reading our own code. If you know Java's manager, the layout and names should be familiar.
+
+Bedrock's rules for the bar are ours to keep up with now. Owning the loop means maintaining the decisions it makes too, with the state, connections and sending logic together where we can follow them.
 
 Next might be distance. Two players looking at each other are the same distance apart. We still work it out twice.
