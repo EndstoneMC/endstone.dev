@@ -24,7 +24,6 @@ fs.writeFileSync(
   inSite('_headers'),
   `/*
   Access-Control-Allow-Origin: *
-  Cache-Control: public, max-age=600
   Strict-Transport-Security: max-age=31556952
   X-Gh-Pages-Commit: ${commit}
 
