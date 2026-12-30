@@ -46,7 +46,7 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
       <DocsDescription className="mb-0">{page.data.description}</DocsDescription>
       <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-b pb-6">
         {lastModified && (
-          <p className="text-sm text-fd-muted-foreground">
+          <p className="text-xs text-fd-muted-foreground">
             Last updated{' '}
             <time dateTime={lastModified.toISOString()}>
               {lastModified.toLocaleDateString('en-GB', { dateStyle: 'medium', timeZone: 'UTC' })}
