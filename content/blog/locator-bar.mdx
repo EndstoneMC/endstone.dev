@@ -7,11 +7,11 @@ authors: [vincent]
 
 import { Design, Growth, Result } from './locator-bar/figures';
 
-In December, with 200 bots, [Bedrock Dedicated Server](https://www.minecraft.net/en-us/download/server/bedrock) (BDS) spent 132 ms per tick updating the [locator bar](https://minecraft.wiki/w/Locator_Bar). The whole server had a 50 ms tick budget.
+In December, with 200 bots, [Bedrock Dedicated Server](https://www.minecraft.net/en-us/download/server/bedrock) (BDS) spent 132 ms per tick updating the [locator bar](https://minecraft.wiki/w/Locator_Bar). The whole server has a 50 ms tick budget.
 
 ## Where the time went
 
-An October sampling profile with bots spread out had already shown the cost growing too fast: 3.2 ms at 60 players, 10.9 ms at 100.
+An October sampling profile had already shown the cost growing faster than the number of pairs.
 
 Both senders, one for the bar's packets and one for player locations, visited every ordered pair each tick. With n players, that meant n(n−1) pairs in each sender.
 
@@ -25,7 +25,7 @@ The bar's missing-dot search checks whether a viewer already has a dot for each 
 
 ## Making each visit cheaper
 
-Nearly all those visits produced no packet. Most movement sends nothing until a player's direction from the viewer turns by more than four degrees. A moving player can stay within that threshold, so a cheap check helps even when everyone moves.
+Nearly all those visits produced no packet. Most movement sends nothing until a player's direction from the viewer turns by more than four degrees, so a cheap check helps even when everyone moves.
 
 We wanted to keep gameplay unchanged, so we kept most of Mojang's decisions and wrapped its player-location code with an O(1) conservative filter. We skipped the call only when we knew it wouldn't send a packet; otherwise, we called Mojang's code.
 
@@ -33,9 +33,9 @@ A dense matrix made pair-record lookup O(1). Sorting each viewer's dot IDs and u
 
 ## A Linux hash collision
 
-In October, before shipping, we ran Mojang's code beside ours for every pair and compared packets. Windows showed no differences. On Linux, about a quarter of the checks disagreed. We assumed our code had the bug until we compared table sizes: with 23 players, we expected 506 ordered pairs. Our table had 506 entries; BDS's had 504.
+In October, before shipping, we ran Mojang's code beside ours for every pair and compared packets. Windows showed no differences. On Linux, about a quarter of the checks disagreed. Each check compared one pair on one tick. We assumed our code had the bug until we compared table sizes: with 23 players, we expected 506 ordered pairs. Our table had 506 entries; BDS's had 504.
 
-On Linux, BDS keyed records by a weak hash of the two player IDs. Colliding pairs overwrote each other's records. Depending on the order, either both pairs resent their location every tick or one dot never appeared. Our records don't collide.
+On Linux, BDS keyed records by a weak hash of the two player IDs. With 100 players, between 46% and 66% of pairs shared a hash with another pair. Colliding pairs overwrote each other's records. Depending on the order, either both pairs resent their location every tick or one dot never appeared. Our records don't collide.
 
 The first fix went into [Endstone](https://endstone.dev) 0.11.14, as our [October notes](https://github.com/EndstoneMC/autobench/blob/main/docs/blog/opt-locator.md) describe. By December, we measured about 48 ms per tick at 200 bots on 0.11.17.
 
@@ -45,7 +45,7 @@ On 0.11.17, doubling the players from 100 to 200 bots raised the time from 12.3 
 
 One evening in December, we asked, "Is there any specific reason Bedrock doesn't use Java's design?"
 
-We knew of no reason. Java's `ServerWaypointManager` owns the connections between players: when a player moves, it tells the manager, which handles the affected connections. We could start with changed players and follow their connections too.
+We knew of no reason. Minecraft Java Edition's `ServerWaypointManager` owns the connections between players: when a player moves, it tells the manager, which handles the affected connections. We could start with changed players and follow their connections too.
 
 That meant taking over the sending decisions we still left to Mojang's code. We wrote down what it decided: distance, the four-degree turn, a large position jump, texture, visibility and hiding. The list was short enough to implement and test ourselves.
 
@@ -57,9 +57,9 @@ Our Bedrock manager gives each ordered pair one connection serving both packet k
 
 ## Making the busy case cheaper
 
-Dirty tracking starts with an O(n) snapshot pass over players. With c changed players, the manager evaluates O(cn) pairs. When few players change, few pairs need evaluation; when everyone changes, we're back to all pairs.
+Starting with changed players is what dirty tracking does. It begins with an O(n) snapshot pass over players. With c changed players, the manager evaluates O(cn) pairs. When few players change, few pairs need evaluation; when everyone changes, we're back to all pairs.
 
-Dirty tracking pays off when few players move. In the [200-bot test](https://github.com/EndstoneMC/endstone/pull/602), everyone was flying and changing nearly every tick, so the drop from about 48 to 11 ms per tick came from making each pair cheaper.
+In the [200-bot test](https://github.com/EndstoneMC/endstone/pull/602), everyone was flying and changing nearly every tick, so the drop from about 48 to 11 ms per tick came from making each pair cheaper.
 
 One evaluation per ordered pair now serves both packet kinds, even when both players changed. It works from compact snapshots rather than returning to full player objects.
 
