@@ -13,6 +13,7 @@ import {
 } from '@/components/blog';
 import { getMDXComponents } from '@/components/mdx';
 import { findPost, getPosts } from '@/lib/blog';
+import { rssLink } from '@/lib/rss';
 import { getPageImageUrl } from '@/lib/shared';
 import { blogAuthors, blogSource } from '@/lib/source';
 
@@ -54,7 +55,7 @@ export async function generateMetadata(props: PageProps<'/blog/[slug]'>): Promis
   return {
     title: page.data.title,
     description: page.data.description,
-    alternates: { canonical: `${page.url}/` },
+    alternates: { canonical: `${page.url}/`, types: { 'application/rss+xml': [rssLink] } },
     openGraph: { images: getPageImageUrl(page).url },
   };
 }

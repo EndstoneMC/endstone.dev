@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
 import { BlogCards, BlogHeader, BlogTitle } from '@/components/blog';
 import { getPosts } from '@/lib/blog';
+import { rssLink } from '@/lib/rss';
 import { blogAuthors, blogSource } from '@/lib/source';
 
 export const metadata: Metadata = {
   title: 'Blog',
-  alternates: { canonical: '/blog/' },
+  alternates: { canonical: '/blog/', types: { 'application/rss+xml': [rssLink] } },
 };
 
 export default function Page() {
