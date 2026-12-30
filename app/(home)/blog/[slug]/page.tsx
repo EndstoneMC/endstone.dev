@@ -33,7 +33,7 @@ export default async function Page(props: PageProps<'/blog/[slug]'>) {
         <BlogTitle>{post.title}</BlogTitle>
         <BlogDescription>{post.description}</BlogDescription>
         <BlogAuthors authors={post.authors} />
-        {post.date && <BlogDate date={post.date} />}
+        {post.date && <BlogDate date={post.date} className="text-sm text-fd-muted-foreground" />}
       </BlogHeader>
       <BlogBody>
         <MDX components={getMDXComponents()} />
