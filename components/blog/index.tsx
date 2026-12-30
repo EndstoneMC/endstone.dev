@@ -8,7 +8,7 @@ import { cn } from '../../lib/cn';
 import type { BlogAuthor, BlogPost, BlogTag } from '../../lib/blog';
 import { BlogPanel } from './panel';
 
-const dateFormat = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZone: 'UTC' });
+const dateFormat = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeZone: 'UTC' });
 
 export function BlogCards({
   posts,
