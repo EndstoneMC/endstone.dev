@@ -6,9 +6,9 @@ import path from 'node:path';
 import { repository } from './gh-pages.mjs';
 
 const origin = new URL(process.argv[2]).origin;
-const replaced = /^([^/]+\/)?404\.html$/;
+const replaced = /^([^/]+\/)?404\.html$|^(latest|stable)(\/|$)/;
 // these pages are generated anew, with other titles and anchors, and source listings open on GitHub
-const generated = /^(v0\.11|stable)\/reference\//;
+const generated = /^v0\.11\/reference\//;
 
 const home = await fetch(origin);
 const commit = home.headers.get('x-gh-pages-commit');
@@ -22,16 +22,7 @@ git('fetch', '--quiet', '--depth=1', repository, commit);
 const files = new Map();
 for (const entry of git('ls-tree', '-r', '-z', commit).toString().split('\0').filter(Boolean)) {
   const [info, file] = entry.split('\t');
-  const [mode, , hash] = info.split(' ');
-  files.set(file, { mode, hash });
-}
-for (const [link, { mode, hash }] of files) {
-  if (mode !== '120000') continue;
-  files.delete(link);
-  const target = `${git('cat-file', 'blob', hash)}/`;
-  for (const [file, entry] of [...files]) {
-    if (file.startsWith(target)) files.set(`${link}/${file.slice(target.length)}`, entry);
-  }
+  files.set(file, info.split(' ')[2]);
 }
 files.delete('index.html');
 
@@ -60,7 +51,7 @@ async function open(url) {
 const failures = [];
 const lostAnchors = [];
 
-async function check([file, { hash }]) {
+async function check([file, hash]) {
   const url = new URL(file.replace(/(^|\/)index\.html$/, '$1'), `${origin}/`);
   try {
     const bareUrl = new URL(url.pathname.replace(/\/$/, ''), origin);
