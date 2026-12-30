@@ -24,6 +24,9 @@
 /docs/cpp/dev/ /docs/cpp/dev/reference/endstone/ 302
 /docs/cpp/dev/reference /docs/cpp/dev/reference/endstone/ 302
 /docs/cpp/dev/reference/ /docs/cpp/dev/reference/endstone/ 302
+/docs/reference /docs/reference/ 302
+/docs/python/reference /docs/reference/python/ 302
+/docs/cpp/reference /docs/reference/cpp/ 302
 /v0.11/ / 302
 /latest / 302
 /stable / 302
@@ -717,6 +720,11 @@
 /docs/cpp/v0.:minor/ /docs/v0.:minor/ 302
 /docs/python/v0.11/reference/* /docs/v0.11/reference/python/:splat 302
 /docs/cpp/v0.11/reference/* /docs/v0.11/reference/cpp/:splat 302
+/docs/reference/* /docs/v0.11/reference/:splat 302
+/docs/getting-started/* /docs/v0.11/getting-started/:splat 302
+/docs/tutorials/* /docs/v0.11/tutorials/:splat 302
+/docs/python/reference/* /docs/reference/python/:splat 302
+/docs/cpp/reference/* /docs/reference/cpp/:splat 302
 /latest/* / 302
 /stable/* / 302
 /v0.11/reference/* /docs/v0.11/reference/:splat 302
