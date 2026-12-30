@@ -3,7 +3,7 @@ import { createGetUrl } from 'fumadocs-core/source';
 export const appName = 'Endstone';
 export const siteUrl = 'https://endstone.dev';
 export const docsRoute = '/docs';
-export const docsImageRoute = '/og/docs';
+export const imageRoute = '/og';
 export const codeThemes = {
   light: 'github-light-high-contrast',
   dark: 'github-dark-high-contrast',
@@ -15,10 +15,10 @@ export const gitConfig = {
   branch: 'main',
 };
 
-const getImageUrl = createGetUrl(docsImageRoute);
+const getImageUrl = createGetUrl(imageRoute);
 
-export function getPageImageUrl(page: { slugs: string[]; locale?: string }) {
-  const segments = [...page.slugs, 'image.png'];
+export function getPageImageUrl(page: { url: string }) {
+  const segments = [...page.url.split('/').filter(Boolean), 'image.png'];
 
-  return { segments, url: getImageUrl(segments, page.locale) };
+  return { segments, url: getImageUrl(segments) };
 }

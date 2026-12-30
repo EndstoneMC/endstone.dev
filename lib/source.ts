@@ -1,11 +1,19 @@
 import { type InferPageType, llms, loader } from 'fumadocs-core/source';
 import { codeThemes, docsRoute } from './shared';
 import { applyMdxPreset } from 'fumadocs-mdx/config';
-import { defineDocs } from 'fumadocs-mdx/macro';
+import { defineCollections, defineDocs } from 'fumadocs-mdx/macro';
 import remarkGithub from 'remark-github';
 import { createApiSource } from './api-reference/source';
 import { metaSchema, pageSchema } from 'fumadocs-core/source/schema';
 import { z } from 'zod';
+import { type BlogAuthor, blogPageSchema } from './blog';
+
+const mdxOptions = applyMdxPreset({
+  remarkPlugins: [
+    [remarkGithub, { repository: 'EndstoneMC/endstone', mentionStrong: false }],
+  ],
+  rehypeCodeOptions: { themes: codeThemes },
+});
 
 const docs = defineDocs({
   dir: 'content/docs',
@@ -13,17 +21,29 @@ const docs = defineDocs({
     schema: pageSchema.extend({
       lastModified: z.coerce.date().optional(),
     }),
-    mdxOptions: applyMdxPreset({
-      remarkPlugins: [
-        [remarkGithub, { repository: 'EndstoneMC/endstone', mentionStrong: false }],
-      ],
-      rehypeCodeOptions: { themes: codeThemes },
-    }),
+    mdxOptions,
   },
   meta: {
     schema: metaSchema,
   },
 });
+
+const blog = defineCollections({
+  type: 'doc',
+  dir: 'content/blog',
+  schema: blogPageSchema.extend({
+    description: z.string(),
+    date: z.iso.date().or(z.date()),
+    authors: z.array(z.string()).nonempty(),
+  }),
+  mdxOptions,
+});
+
+export const blogSource = loader(blog.toFumadocsSource(), { baseUrl: '/blog' });
+
+export const blogAuthors: Record<string, BlogAuthor> = {
+  vincent: { name: 'Vincent', url: 'https://github.com/wu-vincent' },
+};
 
 // See https://fumadocs.dev/docs/headless/source-api for more info
 const loaderOptions = {
