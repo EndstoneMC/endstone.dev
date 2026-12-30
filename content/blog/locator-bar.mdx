@@ -25,7 +25,7 @@ The bar's missing-dot search checks whether a viewer already has a dot for each 
 
 ## Making each visit cheaper
 
-Nearly all those visits produced no packet. Most movement sends nothing until a player's direction from the viewer turns by more than four degrees, so a cheap check helps even when everyone moves.
+Nearly all pair visits produced no packet. Most movement sends nothing until a player's direction from the viewer turns by more than four degrees, so a cheap check helps even when everyone moves.
 
 We wanted to keep gameplay unchanged, so we kept most of Mojang's decisions and wrapped its player-location code with an O(1) conservative filter. We skipped the call only when we knew it wouldn't send a packet; otherwise, we called Mojang's code.
 
@@ -33,9 +33,9 @@ A dense matrix made pair-record lookup O(1). Sorting each viewer's dot IDs and u
 
 ## A Linux hash collision
 
-In October, before shipping, we ran Mojang's code beside ours for every pair and compared packets. Windows showed no differences. On Linux, about a quarter of the checks disagreed. Each check compared one pair on one tick. We assumed our code had the bug until we compared table sizes: with 23 players, we expected 506 ordered pairs. Our table had 506 entries; BDS's had 504.
+In October, before shipping, we ran Mojang's code beside ours for every pair and compared packets. Windows showed no differences. On Linux, about a quarter of the checks disagreed. We assumed our code had the bug until we compared table sizes: with only 23 players online, we expected 506 ordered pairs. Our table had 506 entries; BDS's had 504.
 
-On Linux, BDS keyed records by a weak hash of the two player IDs. With 100 players, between 46% and 66% of pairs shared a hash with another pair. Colliding pairs overwrote each other's records. Depending on the order, either both pairs resent their location every tick or one dot never appeared. Our records don't collide.
+On Linux, BDS keyed records by a weak hash of the two player IDs. Colliding pairs overwrote each other's records. Depending on the order, either both pairs resent their location every tick or one dot never appeared. Collisions rose quickly with the crowd: with 100 players, between 46% and 66% of pairs shared a hash with another pair, explaining how the packet checks could disagree so often. Our records don't collide because they're indexed by each player's own slot.
 
 The first fix went into [Endstone](https://endstone.dev) 0.11.14, as our [October notes](https://github.com/EndstoneMC/autobench/blob/main/docs/blog/opt-locator.md) describe. By December, we measured about 48 ms per tick at 200 bots on 0.11.17.
 
@@ -45,7 +45,7 @@ On 0.11.17, doubling the players from 100 to 200 bots raised the time from 12.3 
 
 One evening in December, we asked, "Is there any specific reason Bedrock doesn't use Java's design?"
 
-We knew of no reason. Minecraft Java Edition's `ServerWaypointManager` owns the connections between players: when a player moves, it tells the manager, which handles the affected connections. We could start with changed players and follow their connections too.
+We knew of no reason. Minecraft Java Edition's `ServerWaypointManager` owns the connections between players: when a player moves, it tells the manager, which handles the affected connections. We could do the same: start with changed players and follow their connections.
 
 That meant taking over the sending decisions we still left to Mojang's code. We wrote down what it decided: distance, the four-degree turn, a large position jump, texture, visibility and hiding. The list was short enough to implement and test ourselves.
 
