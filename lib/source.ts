@@ -82,6 +82,6 @@ const guideSource = docs.toFumadocsSource();
 // the other versions have only a link to their guides here
 const released = {
   ...guideSource,
-  files: guideSource.files.filter((file) => !/^(dev|(cpp|python)\/(?!v0\.11\/).+)\//.test(file.path)),
+  files: guideSource.files.filter((file) => !/^(cpp|python)\/(?!v0\.11\/).+\//.test(file.path)),
 };
 export const releasedLlms = llms(loader({ docs: released, cppV011, pythonV011 }, loaderOptions), llmsOptions);

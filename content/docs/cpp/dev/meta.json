@@ -1,5 +1,9 @@
 {
   "title": "dev",
   "root": "version",
-  "pages": ["external:[Guides](/latest/)", "---Reference---", "...reference"]
+  "pages": [
+    "[Guides](/docs/v0.11/getting-started/installation/)",
+    "---Reference---",
+    "...reference"
+  ]
 }
