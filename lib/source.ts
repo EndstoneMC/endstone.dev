@@ -13,7 +13,6 @@ const docs = defineDocs({
   docs: {
     schema: pageSchema.extend({
       authors: gitChangelogSchema.shape.authors,
-      comments: z.boolean().optional(),
       lastModified: z.coerce.date().optional(),
     }),
     mdxOptions: applyMdxPreset({

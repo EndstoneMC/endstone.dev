@@ -9,7 +9,6 @@ import {
   ViewOptionsPopover,
 } from 'fumadocs-ui/layouts/docs/page';
 import { notFound } from 'next/navigation';
-import { Comments } from '@/components/comments';
 import { getMDXComponents } from '@/components/mdx';
 import type { Metadata } from 'next';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
@@ -67,9 +66,6 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
           <GitContributors commits={commits} authors={getAuthors(page.data.authors ?? [])} />
           <PageLastUpdate date={new Date(lastModified)} />
         </>
-      )}
-      {page.data.comments && (
-        <Comments term={`${page.url.slice(1)}/`.replace('docs/v0.11/', 'stable/')} />
       )}
     </DocsPage>
   );
