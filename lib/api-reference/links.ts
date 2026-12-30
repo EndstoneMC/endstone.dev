@@ -2,5 +2,5 @@
 export function qualifiedName(url: string) {
   const anchor = url.split('#')[1];
   if (!anchor) return undefined;
-  return url.startsWith('/docs/cpp/') ? `endstone::${decodeURIComponent(anchor)}` : decodeURIComponent(anchor);
+  return url.includes('/cpp/') ? `endstone::${decodeURIComponent(anchor)}` : decodeURIComponent(anchor);
 }

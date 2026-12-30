@@ -1,5 +1,9 @@
 {
   "title": "v0.9",
   "root": "version",
-  "pages": ["[Docs](/docs/v0.9/)"]
+  "pages": [
+    "[Docs](/docs/v0.9/)",
+    "---Reference---",
+    "...reference"
+  ]
 }

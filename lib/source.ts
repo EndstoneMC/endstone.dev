@@ -1,11 +1,21 @@
 import { type InferPageType, llms, loader } from 'fumadocs-core/source';
 import { codeThemes, docsRoute } from './shared';
 import { applyMdxPreset } from 'fumadocs-mdx/config';
-import { defineDocs } from 'fumadocs-mdx/macro';
+import { defineCollections, defineDocs } from 'fumadocs-mdx/macro';
 import remarkGithub from 'remark-github';
 import { createApiSource } from './api-reference/source';
+import type { Language } from './api-reference/types';
 import { metaSchema, pageSchema } from 'fumadocs-core/source/schema';
 import { z } from 'zod';
+import { type BlogAuthor, blogPageSchema } from './blog';
+import { latestVersion, referenceVersions } from './version';
+
+const mdxOptions = applyMdxPreset({
+  remarkPlugins: [
+    [remarkGithub, { repository: 'EndstoneMC/endstone', mentionStrong: false }],
+  ],
+  rehypeCodeOptions: { themes: codeThemes },
+});
 
 const docs = defineDocs({
   dir: 'content/docs',
@@ -13,17 +23,29 @@ const docs = defineDocs({
     schema: pageSchema.extend({
       lastModified: z.coerce.date().optional(),
     }),
-    mdxOptions: applyMdxPreset({
-      remarkPlugins: [
-        [remarkGithub, { repository: 'EndstoneMC/endstone', mentionStrong: false }],
-      ],
-      rehypeCodeOptions: { themes: codeThemes },
-    }),
+    mdxOptions,
   },
   meta: {
     schema: metaSchema,
   },
 });
+
+const blog = defineCollections({
+  type: 'doc',
+  dir: 'content/blog',
+  schema: blogPageSchema.extend({
+    description: z.string(),
+    date: z.iso.date().or(z.date()),
+    authors: z.array(z.string()).nonempty(),
+  }),
+  mdxOptions,
+});
+
+export const blogSource = loader(blog.toFumadocsSource(), { baseUrl: '/blog' });
+
+export const blogAuthors: Record<string, BlogAuthor> = {
+  vincent: { name: 'Vincent', url: 'https://github.com/wu-vincent' },
+};
 
 // See https://fumadocs.dev/docs/headless/source-api for more info
 const loaderOptions = {
@@ -32,18 +54,17 @@ const loaderOptions = {
   plugins: [],
 };
 
-const cppV011 = await createApiSource({
-  file: 'content/generated/cpp/v0.11.json',
-  baseDir: 'cpp/v0.11/reference',
-  baseSlugs: ['v0.11', 'reference', 'cpp'],
-  lang: 'cpp',
-});
-const pythonV011 = await createApiSource({
-  file: 'content/generated/python/v0.11.json',
-  baseDir: 'python/v0.11/reference',
-  baseSlugs: ['v0.11', 'reference', 'python'],
-  lang: 'python',
-});
+const references: Record<`${Language}-${string}`, Awaited<ReturnType<typeof createApiSource>>> = {};
+for (const version of referenceVersions) {
+  for (const lang of ['cpp', 'python'] as const) {
+    references[`${lang}-${version}`] = await createApiSource({
+      file: `content/generated/${lang}/${version}.json`,
+      baseDir: `${lang}/${version}/reference`,
+      baseSlugs: [version, 'reference', lang],
+      lang,
+    });
+  }
+}
 
 export const source = loader(
   {
@@ -54,8 +75,7 @@ export const source = loader(
       baseDir: 'python/dev/reference',
       lang: 'python',
     }),
-    cppV011,
-    pythonV011,
+    ...references,
   },
   loaderOptions,
 );
@@ -76,9 +96,19 @@ export const docsLlms = llms(source, llmsOptions);
 
 // `/llms.txt` and `/llms-full.txt` leave out the development pages
 const guideSource = docs.toFumadocsSource();
-// the other versions have only a link to their guides here
+// the references of the other versions are left out
 const released = {
   ...guideSource,
   files: guideSource.files.filter((file) => !/^(cpp|python)\/(?!v0\.11\/).+\//.test(file.path)),
 };
-export const releasedLlms = llms(loader({ docs: released, cppV011, pythonV011 }, loaderOptions), llmsOptions);
+export const releasedLlms = llms(
+  loader(
+    {
+      docs: released,
+      cpp: references[`cpp-${latestVersion}`],
+      python: references[`python-${latestVersion}`],
+    },
+    loaderOptions,
+  ),
+  llmsOptions,
+);

@@ -13,6 +13,7 @@
   "dependencies": {
     "@fumadocs/mdx-remote": "1.5.6",
     "cn": "^0.5.2",
+    "feed": "^6.0.0",
     "fumadocs-core": "17.0.7",
     "fumadocs-mdx": "16.1.7",
     "fumadocs-page-history": "^0.5.4",

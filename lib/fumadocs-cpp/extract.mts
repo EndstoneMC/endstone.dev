@@ -380,6 +380,7 @@ export function extract(include: string, doxygen: string): Api {
     'MACRO_EXPANSION = YES',
     // it declares the same two members in every event class
     'PREDEFINED = "ENDSTONE_EVENT(type)="',
+    'EXCLUDE_PATTERNS = */detail/*',
     'EXCLUDE_SYMBOLS = endstone::ItemStack::Impl',
     'EXTRACT_ALL = YES',
     'AUTOLINK_SUPPORT = NO',
@@ -441,13 +442,13 @@ export function extract(include: string, doxygen: string): Api {
     }
   }
 
-  // a std::formatter or std::hash specialization is a line on the class it serves
+  // a formatter or std::hash specialization is a line on the class it serves
   const supports = new Map<string, Set<string>>();
   for (const compound of listed) {
-    const match = /^std::(formatter|hash)< (endstone::[\w:]+)/.exec(compound.qualified);
+    const match = /^(fmt|std)::(formatter|hash)< (endstone::[\w:]+)/.exec(compound.qualified);
     if (!match) continue;
-    const specializations = supports.get(match[2]) ?? new Set();
-    supports.set(match[2], specializations.add(match[1] === 'formatter' ? 'std::format' : 'std::hash'));
+    const specializations = supports.get(match[3]) ?? new Set();
+    supports.set(match[3], specializations.add(`${match[1]}::${match[2] === 'formatter' ? 'format' : 'hash'}`));
   }
 
   const folders: Record<string, Page> = {};

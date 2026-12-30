@@ -7,7 +7,11 @@ export function SiteHomeLayout({ children }: { children: ReactNode }) {
   return (
     <HomeLayout
       {...baseOptions()}
-      links={[{ text: 'Docs', url: `/docs/${latestVersion}/getting-started/installation` }, ...linkItems]}
+      links={[
+        { text: 'Docs', url: `/docs/${latestVersion}/getting-started/installation` },
+        { text: 'Blog', url: '/blog', active: 'nested-url' },
+        ...linkItems,
+      ]}
     >
       {children}
     </HomeLayout>
