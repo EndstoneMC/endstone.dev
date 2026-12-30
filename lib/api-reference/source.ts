@@ -102,8 +102,7 @@ export async function createApiSource({
     files: [
       ...folderMetas(pages.map((page) => page.path)),
       ...pages.map((page) => {
-        let compiled: ReturnType<typeof compile> | undefined;
-        const load = () => (compiled ??= compile(page));
+        const load = () => compile(page);
         return {
           type: 'page' as const,
           path: page.path,
