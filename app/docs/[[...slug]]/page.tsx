@@ -5,16 +5,14 @@ import {
   DocsPage,
   DocsTitle,
   MarkdownCopyButton,
-  PageLastUpdate,
   ViewOptionsPopover,
 } from 'fumadocs-ui/layouts/docs/page';
 import { notFound } from 'next/navigation';
 import { getMDXComponents } from '@/components/mdx';
 import type { Metadata } from 'next';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
-import { getAuthors, getCommits } from '@/lib/history';
+import { getLastModified } from '@/lib/history';
 import { apiComponents } from '@/lib/api-reference/components';
-import { GitContributors } from 'fumadocs-page-history/ui';
 import { getPageImageUrl, gitConfig } from '@/lib/shared';
 
 export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
@@ -39,19 +37,29 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   }
 
   const { body: MDX, toc } = await page.data.load();
-  const commits = page.data.lastModified ? [] : await getCommits(`content/docs/${page.path}`);
-  const lastModified = page.data.lastModified ?? commits[0]?.date;
+  const lastModified =
+    page.data.lastModified ?? (await getLastModified(`content/docs/${page.path}`));
 
   return (
     <DocsPage toc={toc} full={page.data.full}>
       <DocsTitle>{page.data.title}</DocsTitle>
       <DocsDescription className="mb-0">{page.data.description}</DocsDescription>
-      <div className="flex flex-row gap-2 items-center border-b pb-6">
-        <MarkdownCopyButton markdownUrl={markdownUrl} />
-        <ViewOptionsPopover
-          markdownUrl={markdownUrl}
-          githubUrl={`https://github.com/${gitConfig.user}/${gitConfig.repo}/blob/${gitConfig.branch}/content/docs/${encodeURI(page.path)}`}
-        />
+      <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-3 border-b pb-6">
+        {lastModified && (
+          <p className="text-sm text-fd-muted-foreground">
+            Last updated{' '}
+            <time dateTime={lastModified.toISOString()}>
+              {lastModified.toLocaleDateString('en-GB', { dateStyle: 'medium', timeZone: 'UTC' })}
+            </time>
+          </p>
+        )}
+        <div className="flex flex-row gap-2 items-center">
+          <MarkdownCopyButton markdownUrl={markdownUrl} />
+          <ViewOptionsPopover
+            markdownUrl={markdownUrl}
+            githubUrl={`https://github.com/${gitConfig.user}/${gitConfig.repo}/blob/${gitConfig.branch}/content/docs/${encodeURI(page.path)}`}
+          />
+        </div>
       </div>
       <DocsBody>
         <MDX
@@ -61,12 +69,6 @@ export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
           })}
         />
       </DocsBody>
-      {lastModified && (
-        <>
-          <GitContributors commits={commits} authors={getAuthors(page.data.authors ?? [])} />
-          <PageLastUpdate date={new Date(lastModified)} />
-        </>
-      )}
     </DocsPage>
   );
 }
