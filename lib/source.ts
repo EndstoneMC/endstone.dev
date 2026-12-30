@@ -35,6 +35,19 @@ const loaderOptions = {
   plugins: [],
 };
 
+const cpp11 = await createApiSource({
+  file: 'content/generated/cpp/v0.11.json',
+  baseDir: 'cpp/v0.11/reference',
+  baseSlugs: ['v0.11', 'reference', 'cpp'],
+  lang: 'cpp',
+});
+const python11 = await createApiSource({
+  file: 'content/generated/python/v0.11.json',
+  baseDir: 'python/v0.11/reference/endstone',
+  baseSlugs: ['v0.11', 'reference', 'python'],
+  lang: 'python',
+});
+
 export const source = loader(
   {
     docs: docs.toFumadocsSource(),
@@ -44,18 +57,8 @@ export const source = loader(
       baseDir: 'python/dev/reference',
       lang: 'python',
     }),
-    cpp11: await createApiSource({
-      file: 'content/generated/cpp/v0.11.json',
-      baseDir: 'cpp/v0.11/reference',
-      baseSlugs: ['v0.11', 'reference', 'cpp'],
-      lang: 'cpp',
-    }),
-    python11: await createApiSource({
-      file: 'content/generated/python/v0.11.json',
-      baseDir: 'python/v0.11/reference/endstone',
-      baseSlugs: ['v0.11', 'reference', 'python'],
-      lang: 'python',
-    }),
+    cpp11,
+    python11,
   },
   loaderOptions,
 );
@@ -74,8 +77,11 @@ ${await page.data.getText('processed')}`;
 
 export const docsLlms = llms(source, llmsOptions);
 
-// `/llms.txt` and `/llms-full.txt` leave out the API references
+// `/llms.txt` and `/llms-full.txt` leave out the development pages
 const guideSource = docs.toFumadocsSource();
-// without their meta files, the reference folders would be listed as empty ones
-const released = { ...guideSource, files: guideSource.files.filter((file) => !/^(cpp|python|dev)\//.test(file.path)) };
-export const releasedLlms = llms(loader({ docs: released }, loaderOptions), llmsOptions);
+// the other versions have only a link to their guides here
+const released = {
+  ...guideSource,
+  files: guideSource.files.filter((file) => !/^(dev|(cpp|python)\/(?!v0\.11\/).+)\//.test(file.path)),
+};
+export const releasedLlms = llms(loader({ docs: released, cpp11, python11 }, loaderOptions), llmsOptions);
