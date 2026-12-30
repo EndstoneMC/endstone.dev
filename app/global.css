@@ -8,6 +8,10 @@
   --font-mono: var(--font-geist-mono);
 }
 
+.prose {
+  @apply prose-a:decoration-1 prose-a:decoration-current;
+}
+
 html {
   scrollbar-gutter: stable;
 }
