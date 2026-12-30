@@ -38,8 +38,8 @@ export function buildPages(api: Api, lang: Language): BuiltPage[] {
     const folder = path.slice(0, path.lastIndexOf('/'));
     return folder in api ? folder : parentOf(folder);
   };
-  const parents = new Set(Object.keys(api).map(parentOf));
-  const fileOf = (path: string) => (parents.has(path) ? `${path}/index.mdx` : `${path}.mdx`);
+  // the menus match pages by file, and a module can be a folder in one language only
+  const fileOf = (path: string) => `${path}/index.mdx`;
 
   const classes = new Map<string, Class>();
   const targets = new Map<string, { folder: string; anchor: string }>();
