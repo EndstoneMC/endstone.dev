@@ -147,7 +147,7 @@ def attribute(attr, enum, description):
     return {
         "name": attr.name,
         "kind": "enumerator" if enum else "attribute",
-        "labels": [label for label in ("property", "writable") if label in attr.labels],
+        "labels": ["read-only"] if "property" in attr.labels and "writable" not in attr.labels else [],
         "isProtected": False,
         "declaration": declaration(attr),
         "annotation": brief(attr.annotation),

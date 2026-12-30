@@ -15,7 +15,7 @@ export interface Parameter {
 
 export interface Attribute extends Parameter {
   kind: 'alias' | 'variable' | 'enumerator' | 'attribute';
-  // shown after the name, as "property" and "writable"
+  // shown after the name, as "read-only"
   labels?: string[];
   // the code block of its entry, with its type and value
   declaration: string;
