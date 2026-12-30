@@ -1,5 +1,5 @@
 import { type InferPageType, llms, loader } from 'fumadocs-core/source';
-import { docsRoute } from './shared';
+import { codeThemes, docsRoute } from './shared';
 import { applyMdxPreset } from 'fumadocs-mdx/config';
 import { defineDocs } from 'fumadocs-mdx/macro';
 import { gitChangelogSchema } from 'fumadocs-page-history/schema';
@@ -20,6 +20,7 @@ const docs = defineDocs({
       remarkPlugins: [
         [remarkGithub, { repository: 'EndstoneMC/endstone', mentionStrong: false }],
       ],
+      rehypeCodeOptions: { themes: codeThemes },
     }),
   },
   meta: {
