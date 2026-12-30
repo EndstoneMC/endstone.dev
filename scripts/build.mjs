@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { siteUrl } from '../lib/shared.ts';
-import { latestVersion } from '../lib/version.ts';
+import { latestVersion, referenceVersions } from '../lib/version.ts';
 import { site } from './gh-pages.mjs';
 
 const root = path.join(import.meta.dirname, '..');
@@ -15,7 +15,7 @@ for (const name of ['latest', 'stable']) fs.rmSync(inSite(name), { recursive: tr
 const commit = execFileSync('git', ['-C', site, 'rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 fs.rmSync(inSite('.git'), { recursive: true, force: true });
 fs.rmSync(inSite('index.html'));
-const hidden = ['v0.4', 'v0.5', 'v0.6', 'v0.7', 'v0.8', 'v0.9', 'v0.10'].flatMap((version) => [
+const hidden = referenceVersions.filter((version) => version !== latestVersion).flatMap((version) => [
   `/${version}/*`,
   `/docs/${version}/*`,
   `/llms.mdx/docs/${version}*`,

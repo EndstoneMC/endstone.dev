@@ -4,7 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { extract as extractCpp } from '../lib/fumadocs-cpp/extract.mts';
 import { extract as extractPython } from '../lib/fumadocs-python/extract.mts';
-import { latestVersion } from '../lib/version.ts';
+import { latestVersion, referenceVersions } from '../lib/version.ts';
 import { doxygen } from './doxygen.mjs';
 import { repository, site } from './gh-pages.mjs';
 
@@ -32,11 +32,12 @@ const tags = execFileSync(
     '--refs',
     '--sort=-version:refname',
     repository,
-    'refs/tags/v0.11.*',
+    'refs/tags/v*',
   ],
   { encoding: 'utf8' },
 );
-const [, version] = tags.match(/refs\/tags\/v(.+)/);
+const lastTag = (version) => tags.match(new RegExp(`refs/tags/(${version}\\..+)`))[1];
+const version = lastTag(latestVersion).slice(1);
 const response = await fetch(
   `https://raw.githubusercontent.com/EndstoneMC/endstone/v${version}/CHANGELOG.md`,
 );
@@ -76,19 +77,22 @@ function extractReferences(branch) {
     ['clone', '--depth=1', '--filter=blob:none', '--sparse', `--branch=${branch}`, repository, checkout],
     { stdio: 'inherit' },
   );
-  execFileSync('git', ['-C', checkout, 'sparse-checkout', 'set', 'include', 'endstone'], { stdio: 'inherit' });
+  execFileSync(
+    'git',
+    ['-C', checkout, 'sparse-checkout', 'set', 'include', 'endstone', 'python/src'],
+    { stdio: 'inherit' },
+  );
+  const python = path.join(checkout, 'python/src');
   const references = {
     cpp: extractCpp(path.join(checkout, 'include'), doxygenPath),
-    python: extractPython(checkout, 'endstone'),
+    python: extractPython(fs.existsSync(python) ? python : checkout, 'endstone'),
   };
   fs.rmSync(checkout, { recursive: true, force: true });
   return references;
 }
 
-for (const [name, references] of Object.entries({
-  dev: extractReferences('develop'),
-  [latestVersion]: extractReferences(`v${version}`),
-})) {
+for (const name of ['dev', ...referenceVersions]) {
+  const references = extractReferences(name === 'dev' ? 'develop' : lastTag(name));
   for (const [language, api] of Object.entries(references)) {
     fs.mkdirSync(path.join(generated, language), { recursive: true });
     fs.writeFileSync(path.join(generated, language, `${name}.json`), JSON.stringify(api));
