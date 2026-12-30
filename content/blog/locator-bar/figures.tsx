@@ -109,7 +109,7 @@ export function Design() {
       <ol className="mt-2 list-decimal ps-5">
         <li>Read each player every tick.</li>
         <li>Player C moved: work out the pairs with C.</li>
-        <li>One connection per pair sends both kinds of packet.</li>
+        <li>One connection per pair holds the state for both packet kinds.</li>
       </ol>
       <div className="mt-3 flex justify-center">
         <Pairs title="Both packets" changed="C" />
