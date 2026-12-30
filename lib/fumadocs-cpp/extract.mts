@@ -380,6 +380,7 @@ export function extract(include: string, doxygen: string): Api {
     'MACRO_EXPANSION = YES',
     // it declares the same two members in every event class
     'PREDEFINED = "ENDSTONE_EVENT(type)="',
+    'EXCLUDE_PATTERNS = */detail/*',
     'EXCLUDE_SYMBOLS = endstone::ItemStack::Impl',
     'EXTRACT_ALL = YES',
     'AUTOLINK_SUPPORT = NO',
