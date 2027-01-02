@@ -30,6 +30,9 @@ fs.writeFileSync(
 /:version/objects.inv
   Content-Type: application/octet-stream
 
+/api/v1/plugins/*
+  Content-Type: application/json
+
 ${hidden.map((address) => `${address}
   X-Robots-Tag: noindex
 `).join('\n')}

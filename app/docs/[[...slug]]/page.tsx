@@ -1,4 +1,5 @@
 import { source } from '@/lib/source';
+import { Markdown } from 'fumadocs-core/content/md';
 import {
   DocsBody,
   DocsDescription,
@@ -8,17 +9,31 @@ import {
   ViewOptionsPopover,
 } from 'fumadocs-ui/layouts/docs/page';
 import { notFound } from 'next/navigation';
+import { OpenAPIPage } from '@/components/api-page';
 import { getMDXComponents } from '@/components/mdx';
 import type { Metadata } from 'next';
 import { createRelativeLink } from 'fumadocs-ui/mdx';
 import { getLastModified } from '@/lib/history';
 import { apiComponents } from '@/lib/api-reference/components';
+import { openapiDocument } from '@/lib/plugins/openapi';
 import { getPageImageUrl, gitConfig } from '@/lib/shared';
 
 export default async function Page(props: PageProps<'/docs/[[...slug]]'>) {
   const params = await props.params;
   const page = source.getPage(params.slug);
   if (!page) notFound();
+
+  if (page.type === 'openapi') {
+    return (
+      <DocsPage full>
+        <DocsTitle>{page.data.title}</DocsTitle>
+        <DocsBody>
+          <Markdown>{openapiDocument.info.description}</Markdown>
+          <OpenAPIPage {...page.data.getOpenAPIPageProps()} />
+        </DocsBody>
+      </DocsPage>
+    );
+  }
 
   const markdownUrl = `/llms.mdx${page.url}.md`;
   if (page.type !== 'docs') {

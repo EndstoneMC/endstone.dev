@@ -5,6 +5,7 @@ import { defineCollections, defineDocs } from 'fumadocs-mdx/macro';
 import remarkGithub from 'remark-github';
 import { createApiSource } from './api-reference/source';
 import type { Language } from './api-reference/types';
+import { openapi } from './plugins/openapi';
 import { metaSchema, pageSchema } from 'fumadocs-core/source/schema';
 import { z } from 'zod';
 import { type BlogAuthor, blogPageSchema } from './blog';
@@ -76,6 +77,7 @@ export const source = loader(
       lang: 'python',
     }),
     ...references,
+    openapi: await openapi.staticSource({ baseDir: 'plugins', per: 'file' }),
   },
   loaderOptions,
 );
@@ -84,6 +86,7 @@ export const guides = source.getPages().filter((page) => page.type === 'docs');
 
 const llmsOptions = {
   renderPage: async (page: InferPageType<typeof source>) => {
+    if (page.type === 'openapi') return JSON.stringify(page.data.getSchema().bundled, null, 2);
     return `# ${page.data.title} (${page.url})
 
 ${await page.data.getText('processed')}`;

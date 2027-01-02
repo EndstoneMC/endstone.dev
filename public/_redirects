@@ -1,3 +1,4 @@
+/api/v1/plugins /api/v1/plugins/index.json 200
 /docs /docs/v0.11/getting-started/installation/ 302
 /docs/ /docs/v0.11/getting-started/installation/ 302
 /docs/v0.11 /docs/v0.11/getting-started/installation/ 302

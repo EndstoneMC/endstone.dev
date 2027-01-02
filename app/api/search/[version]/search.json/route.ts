@@ -16,14 +16,15 @@ export async function GET(
     { ...source, getPages },
     {
       async buildIndex(page) {
-        const { headings, contents } = await page.data.structuredData();
+        const { headings, contents } =
+          page.type === 'openapi' ? page.data.structuredData : await page.data.structuredData();
         return {
           title: page.data.title,
           description: page.data.description,
           url: page.url,
           id: page.url,
           structuredData: { headings, contents },
-          tag: page.type === 'docs' ? 'docs' : page.data.lang,
+          tag: 'lang' in page.data ? page.data.lang : 'docs',
         };
       },
       // https://docs.orama.com/docs/orama-js/supported-languages

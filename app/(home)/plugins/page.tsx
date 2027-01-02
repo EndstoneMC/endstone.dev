@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'fumadocs-core/link';
 import { BlogBody, BlogDescription, BlogHeader, BlogTitle } from '@/components/blog';
 import { PluginDirectory } from '@/components/plugins/directory';
 import { checked, plugins, toItem } from '@/lib/plugins';
@@ -26,7 +27,8 @@ export default function Page() {
       />
       <BlogBody>
         <p>
-          Data from PyPI and GitHub, {formatDate(checked)}.
+          Data from PyPI and GitHub, {formatDate(checked)}.{' '}
+          <Link href="/docs/plugins/api">Plugin API</Link>
         </p>
       </BlogBody>
     </div>
