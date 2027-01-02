@@ -1,0 +1,323 @@
+{
+  "plugin": "antigrief",
+  "repositoryId": 1319621521,
+  "repository": "TheNINJALLO/endstone-antigrief",
+  "listedRepository": "TheNINJALLO/endstone-antigrief",
+  "status": "active",
+  "stars": 4,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/TheNINJALLO/endstone-antigrief/v1.5.27/README.md",
+  "authors": [
+    "TheN1NJ4LL0"
+  ],
+  "versions": [
+    {
+      "version": "1.5.27",
+      "published": "2026-12-17T01:57:19.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.27",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.18",
+      "requiresPython": ">=3.11",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.27-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.27/endstone_antigrief-1.5.27-py3-none-any.whl",
+          "size": 90444,
+          "sha256": "0db370ca0576e532b19fa2e11d636d3e1bdb56607bcca55efe141288db02e375",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.26",
+      "published": "2026-12-13T23:48:54.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.26",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.17",
+      "requiresPython": ">=3.11",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.26-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.26/endstone_antigrief-1.5.26-py3-none-any.whl",
+          "size": 90532,
+          "sha256": "822f131cda77fc33e7471f071219d81f09ee2ca5a10dd09dff7d7702955d1b16",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.25",
+      "published": "2026-11-17T00:30:04.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.25",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.16",
+      "requiresPython": ">=3.11",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.25-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.25/endstone_antigrief-1.5.25-py3-none-any.whl",
+          "size": 90537,
+          "sha256": "3d7f0f065892f52465d3db4c8765449da73a864551422050bc75e3af582a541a",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.24",
+      "published": "2026-11-03T03:04:35.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.24",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.15",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.24-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.24/endstone_antigrief-1.5.24-py3-none-any.whl",
+          "size": 90438,
+          "sha256": "65ba7521db3a3b3171520bfa0adb23122addbed54f2466ade360835a39184860",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.23",
+      "published": "2026-10-28T18:24:15.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.23",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.15",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.23-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.23/endstone_antigrief-1.5.23-py3-none-any.whl",
+          "size": 90314,
+          "sha256": "95bb0ba6fa6148ec94d8ab14b0ed688f4d79dcdaeb1b39b368484f7b64b7d4b0",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.22",
+      "published": "2026-10-28T18:11:59.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.22",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.15",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.22-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.22/endstone_antigrief-1.5.22-py3-none-any.whl",
+          "size": 89737,
+          "sha256": "771061cc5fed257fca83173ba4390aa4aafa1d061ff96bd7113c6b4204040b9b",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.20",
+      "published": "2026-10-15T15:58:46.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.20",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.11",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.20-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.20/endstone_antigrief-1.5.20-py3-none-any.whl",
+          "size": 88634,
+          "sha256": "c7b41725e3e724c932e6bf680c89d950d494de6394f3e0491ecf39656ddeeb2c",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.19",
+      "published": "2026-10-01T20:17:42.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.19",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.11",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.19-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.19/endstone_antigrief-1.5.19-py3-none-any.whl",
+          "size": 86112,
+          "sha256": "c07d912edde054767aa619f592848f0ae1b0615ec401c5384c25d914a99b476f",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.18",
+      "published": "2026-09-27T23:31:27.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.18",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.11",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.18-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.18/endstone_antigrief-1.5.18-py3-none-any.whl",
+          "size": 84635,
+          "sha256": "5faff3dbc9c70580e1be985093f93d96310d2196fc9cc1153e2357089b77b438",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.17",
+      "published": "2026-09-27T23:00:06.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.17",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.11",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.17-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.17/endstone_antigrief-1.5.17-py3-none-any.whl",
+          "size": 84617,
+          "sha256": "887484a5cc8a496dcd6b0cfa598217e23107881a8b0a76a824fcd826db0846d5",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.16",
+      "published": "2026-09-09T13:36:50.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.16",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.9",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.16-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.16/endstone_antigrief-1.5.16-py3-none-any.whl",
+          "size": 84113,
+          "sha256": "a8011b810b0f6956c388c069ef8ed63f001901feb9b1244b48891ab39bf39cba",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.15",
+      "published": "2026-08-17T21:39:27.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.15",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.9",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.15-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.15/endstone_antigrief-1.5.15-py3-none-any.whl",
+          "size": 83781,
+          "sha256": "a8bb5e8c6076d9400019e0713e0b94f3559446ee2721a0a2942eed73497588bb",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.14",
+      "published": "2026-08-07T21:36:36.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.14",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.8",
+      "requiresPython": ">=3.10",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.14-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.14/endstone_antigrief-1.5.14-py3-none-any.whl",
+          "size": 83023,
+          "sha256": "5a60f0f5499c93390ef83f7a2dd68368ed3d4e7ac0f06f4c8f3a05fbe647c4f6",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.5.13",
+      "published": "2026-08-01T21:58:40.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/tag/v1.5.13",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.6",
+      "requiresPython": "<3.15,>=3.14",
+      "depends": [
+        "blockdata_api"
+      ],
+      "files": [
+        {
+          "filename": "endstone_antigrief-1.5.13-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-antigrief/releases/download/v1.5.13/endstone_antigrief-1.5.13-py3-none-any.whl",
+          "size": 82425,
+          "sha256": "e72b3ed499ee45cbbebad3e33b14ec47585b158648dbf527db1250b68baaeea5",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

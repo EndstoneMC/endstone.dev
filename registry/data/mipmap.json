@@ -1,0 +1,95 @@
+{
+  "plugin": "mipmap",
+  "repositoryId": 1083708959,
+  "repository": "MipaSenpai/MipMap",
+  "listedRepository": "MipaSenpai/MipMap",
+  "status": "active",
+  "stars": 41,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/MipaSenpai/MipMap/v1.0.3/README.md",
+  "authors": [
+    "Mipa, Bebrowskiy"
+  ],
+  "versions": [
+    {
+      "version": "1.0.3",
+      "published": "2025-11-20T01:37:40.000Z",
+      "url": "https://github.com/MipaSenpai/MipMap/releases/tag/v1.0.3",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mipmap-1.0.3-py2.py3-none-any.whl",
+          "url": "https://github.com/MipaSenpai/MipMap/releases/download/v1.0.3/endstone_mipmap-1.0.3-py2.py3-none-any.whl",
+          "size": 14329,
+          "sha256": "6366d44e61e59ab9b7a8bd84b7e770b445af4d16d64433f1bf6aae7ad17db373",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "published": "2025-11-17T20:40:14.000Z",
+      "url": "https://github.com/MipaSenpai/MipMap/releases/tag/v1.0.2",
+      "apiVersion": "0.10",
+      "requiresEndstone": ">=0.10.8",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mipmap-1.0.2-py2.py3-none-any.whl",
+          "url": "https://github.com/MipaSenpai/MipMap/releases/download/v1.0.2/endstone_mipmap-1.0.2-py2.py3-none-any.whl",
+          "size": 14331,
+          "sha256": "082df8f47a5ae276ba8a1f4c8fc370c45a342d4f582554c32af993f668585dc2",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "published": "2025-11-16T06:40:09.000Z",
+      "url": "https://github.com/MipaSenpai/MipMap/releases/tag/v.1.0.1",
+      "apiVersion": "0.10",
+      "requiresEndstone": ">=0.10.8",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mipmap-1.0.1-py2.py3-none-any.whl",
+          "url": "https://github.com/MipaSenpai/MipMap/releases/download/v.1.0.1/endstone_mipmap-1.0.1-py2.py3-none-any.whl",
+          "size": 14177,
+          "sha256": "6f365bd0f18b3dcc0f2844e5b46ffc27904e5978cbe4babc581eb30af44a4af1",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "published": "2025-11-15T23:09:12.000Z",
+      "url": "https://github.com/MipaSenpai/MipMap/releases/tag/v1.0.0-stable",
+      "apiVersion": "0.10",
+      "requiresEndstone": ">=0.10.8",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mipmap-1.0.0-py2.py3-none-any.whl",
+          "url": "https://github.com/MipaSenpai/MipMap/releases/download/v1.0.0-stable/endstone_mipmap-1.0.0-py2.py3-none-any.whl",
+          "size": 14227,
+          "sha256": "0a02685671f41d276c60869498e57e1dc22f64ecadb9401b67f619a51ebf1fe7",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

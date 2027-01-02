@@ -1,0 +1,12 @@
+{
+  "id": "54750c6f-6884-43fa-8884-eae5e53cd6f0",
+  "name": "PlaceholderAPI",
+  "description": "Lets server owners show information from other plugins through one placeholder format.",
+  "categories": [
+    "developer",
+    "chat"
+  ],
+  "repository": "EndstoneMC/papi",
+  "package": "endstone-papi",
+  "owner": "EndstoneMC"
+}

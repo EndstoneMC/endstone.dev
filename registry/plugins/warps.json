@@ -1,0 +1,10 @@
+{
+  "id": "67e52e98-265d-4407-b357-a4a5ec5d779f",
+  "name": "Warps",
+  "description": "Adds warp points that players set, list and teleport to with commands.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "Rezn1r/endstone-warps",
+  "package": "endstone-warps"
+}

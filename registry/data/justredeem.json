@@ -1,0 +1,35 @@
+{
+  "plugin": "just_redeem",
+  "repositoryId": 1149850460,
+  "repository": "flxzor/JustRedeem",
+  "listedRepository": "flxzor/JustRedeem",
+  "status": "active",
+  "stars": 1,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/flxzor/JustRedeem/v1.0.0/README.md",
+  "authors": [
+    "flxzor"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "published": "2026-02-05T07:59:06.000Z",
+      "url": "https://github.com/flxzor/JustRedeem/releases/tag/v1.0.0",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_just_redeem-1.0.0-py2.py3-none-any.whl",
+          "url": "https://github.com/flxzor/JustRedeem/releases/download/v1.0.0/endstone_just_redeem-1.0.0-py2.py3-none-any.whl",
+          "size": 30521,
+          "sha256": "08c473e8526c2b6aa17553e29f62549f0169b74d0bfe6e848795bb23f677fa49",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

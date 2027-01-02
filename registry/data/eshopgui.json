@@ -1,0 +1,35 @@
+{
+  "plugin": "shopgui",
+  "repositoryId": 1259556148,
+  "repository": "ClickedTran/eShopGUI",
+  "listedRepository": "ClickedTran/eShopGUI",
+  "status": "active",
+  "stars": 2,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ClickedTran/eShopGUI/ShopGUI/README.md",
+  "authors": [
+    "ClickedTran"
+  ],
+  "versions": [
+    {
+      "version": "0.1.2",
+      "published": "2026-06-22T11:44:45.000Z",
+      "url": "https://github.com/ClickedTran/eShopGUI/releases/tag/ShopGUI",
+      "apiVersion": "0.5",
+      "requiresEndstone": ">=0.11.3",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_shopgui-0.1.2-py3-none-any.whl",
+          "url": "https://github.com/ClickedTran/eShopGUI/releases/download/ShopGUI/endstone_shopgui-0.1.2-py3-none-any.whl",
+          "size": 24754,
+          "sha256": "294d46913be5afc1cf39c7784a734f3190a0571b8657f05e4f652f810f6ce5d0",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

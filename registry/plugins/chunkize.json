@@ -1,0 +1,10 @@
+{
+  "id": "d0ade4eb-8afd-47b5-971f-df3a87791de3",
+  "name": "Chunkize",
+  "description": "Chunkize is essentially 'Chunky' but for MCBE-Endstone Servers.",
+  "categories": [
+    "world",
+    "performance"
+  ],
+  "repository": "ozorical/Chunkize"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "7798e18b-4230-4571-abcd-f7711e228078",
+  "name": "Chat Triggers",
+  "description": "Runs server commands when Twitch events such as follows, subscriptions and bits arrive.",
+  "categories": [
+    "integration"
+  ],
+  "repository": "nikole-at-chalupa/endstone-chat-triggers",
+  "package": "endstone-chat-triggers"
+}

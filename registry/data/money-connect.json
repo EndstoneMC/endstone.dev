@@ -1,0 +1,116 @@
+{
+  "plugin": "money_connect",
+  "repositoryId": 1268386197,
+  "repository": "yuhangle/endstone-money-connect",
+  "listedRepository": "yuhangle/endstone-money-connect",
+  "status": "active",
+  "stars": 2,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/yuhangle/endstone-money-connect/v0.1.0/README.md",
+  "authors": [
+    "yuhang2006"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "published": "2026-06-13T14:32:41.000Z",
+      "url": "https://github.com/yuhangle/endstone-money-connect/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11.2",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_money_connect-0.1.0-cp310-cp310-linux_x86_64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp310-cp310-linux_x86_64.whl",
+          "size": 855161,
+          "sha256": "e69de33a6accff67536f773943732cd7c071b2d5ceef8a7b048ec073cfde41f4",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp310-cp310-linux_x86_64"
+        },
+        {
+          "filename": "endstone_money_connect-0.1.0-cp310-cp310-win_amd64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp310-cp310-win_amd64.whl",
+          "size": 229928,
+          "sha256": "19ac653718a5f8ee2c25080336964bd629e573e396f644b55d494a97c5f9c723",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp310-cp310-win_amd64"
+        },
+        {
+          "filename": "endstone_money_connect-0.1.0-cp311-cp311-linux_x86_64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp311-cp311-linux_x86_64.whl",
+          "size": 859759,
+          "sha256": "ede786eac2de8f637742f937cd62c3e2faf21cefef096f1cb557d19f9dc70e9d",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-linux_x86_64"
+        },
+        {
+          "filename": "endstone_money_connect-0.1.0-cp311-cp311-win_amd64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp311-cp311-win_amd64.whl",
+          "size": 231180,
+          "sha256": "b3c7921746b7f9286b9ff11707d7ac52333c3a77e701bbfb2770dc90e74a01ff",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_money_connect-0.1.0-cp312-cp312-linux_x86_64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp312-cp312-linux_x86_64.whl",
+          "size": 872008,
+          "sha256": "1ce501f31c5fe4ad25c97d17d7e45f5ca0d35c58c19cb42b981acb0ff7bf5b60",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-cp312-linux_x86_64"
+        },
+        {
+          "filename": "endstone_money_connect-0.1.0-cp312-cp312-win_amd64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp312-cp312-win_amd64.whl",
+          "size": 231175,
+          "sha256": "cc1648ba09e08972db519ee3a756bd839198112b125578a94f2969c0049b0bf6",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-cp312-win_amd64"
+        },
+        {
+          "filename": "endstone_money_connect-0.1.0-cp313-cp313-linux_x86_64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp313-cp313-linux_x86_64.whl",
+          "size": 871994,
+          "sha256": "e50c194f811dd72da64dd7c97d2085922f2533c1e008f3f67100969710e1918b",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp313-cp313-linux_x86_64"
+        },
+        {
+          "filename": "endstone_money_connect-0.1.0-cp313-cp313-win_amd64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp313-cp313-win_amd64.whl",
+          "size": 231250,
+          "sha256": "c716321fc3ffbb00bc3a4a2545dacb2e6e76c0620c035792816e74a24bafd098",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp313-cp313-win_amd64"
+        },
+        {
+          "filename": "endstone_money_connect-0.1.0-cp314-cp314-linux_x86_64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp314-cp314-linux_x86_64.whl",
+          "size": 871028,
+          "sha256": "538a6e9b76e75aa02ef7422b7eff3ad4fd1124acb09f366a5d314d66d5330bfc",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp314-cp314-linux_x86_64"
+        },
+        {
+          "filename": "endstone_money_connect-0.1.0-cp314-cp314-win_amd64.whl",
+          "url": "https://github.com/yuhangle/endstone-money-connect/releases/download/v0.1.0/endstone_money_connect-0.1.0-cp314-cp314-win_amd64.whl",
+          "size": 239265,
+          "sha256": "0f9b018fe9afdfde7eb1fa77424f65bc7128f1b635cca910db5bdd60ece1d621",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp314-cp314-win_amd64"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "eca0b236-d488-450a-8f9d-25867ca4d455",
+  "name": "AntiGrief",
+  "description": "BlockData-powered anti-grief logging, exact container NBT snapshots, rollback, and WebUI for Endstone.",
+  "categories": [
+    "admin",
+    "world"
+  ],
+  "repository": "TheNINJALLO/endstone-antigrief"
+}

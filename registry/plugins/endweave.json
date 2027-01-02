@@ -1,0 +1,11 @@
+{
+  "id": "3c2df7b6-85a4-4bb3-888d-c4a9e0de946a",
+  "name": "Endweave",
+  "description": "Translates packets so clients on a different Bedrock protocol version can join the server.",
+  "categories": [
+    "networking"
+  ],
+  "repository": "EndstoneMC/endweave",
+  "package": "endstone-endweave",
+  "owner": "EndstoneMC"
+}

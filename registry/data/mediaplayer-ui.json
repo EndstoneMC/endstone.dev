@@ -1,0 +1,57 @@
+{
+  "plugin": "mediaplayer_ui",
+  "repositoryId": 1288493309,
+  "repository": "ReallocAll/endstone-mediaplayer-ui",
+  "listedRepository": "ReallocAll/endstone-mediaplayer-ui",
+  "status": "active",
+  "stars": 2,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-mediaplayer-ui/v0.1.1/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "published": "2026-07-13T02:31:13.000Z",
+      "url": "https://github.com/ReallocAll/endstone-mediaplayer-ui/releases/tag/v0.1.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": [
+        "mediaplayer"
+      ],
+      "files": [
+        {
+          "filename": "endstone_mediaplayer_ui-0.1.1-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-mediaplayer-ui/releases/download/v0.1.1/endstone_mediaplayer_ui-0.1.1-py3-none-any.whl",
+          "size": 15303,
+          "sha256": "c4bdcb61d0c9f903988177a805980f69f2fb040713244330cd7dcc4d251cebf3",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-07-04T02:15:02.000Z",
+      "url": "https://github.com/ReallocAll/endstone-mediaplayer-ui/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": [
+        "mediaplayer"
+      ],
+      "files": [
+        {
+          "filename": "endstone_mediaplayer_ui-0.1.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-mediaplayer-ui/releases/download/v0.1.0/endstone_mediaplayer_ui-0.1.0-py3-none-any.whl",
+          "size": 14999,
+          "sha256": "e7848d8f4ac004de72a962fb7d9650311b6188b16361fd4337bf03422e19e7cd",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

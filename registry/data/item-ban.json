@@ -1,0 +1,33 @@
+{
+  "plugin": "item_ban",
+  "repositoryId": 1278807590,
+  "repository": "Kanelucky/endstone-item-ban",
+  "listedRepository": "Kanelucky/endstone-item-ban",
+  "status": "active",
+  "stars": 2,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/Kanelucky/endstone-item-ban/0.1.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "published": "2026-06-24T05:46:41.000Z",
+      "url": "https://github.com/Kanelucky/endstone-item-ban/releases/tag/0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_item_ban-0.1.0-py2.py3-none-any.whl",
+          "url": "https://github.com/Kanelucky/endstone-item-ban/releases/download/0.1.0/endstone_item_ban-0.1.0-py2.py3-none-any.whl",
+          "size": 4345,
+          "sha256": "8987ac6e67f4371bdcd5bc69a7087ad5aa62fd4dd183ce1b2113cbc1f9256031",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "f12da329-7ba2-4412-9893-f50df7d83013",
+  "name": "Item Ban",
+  "description": "An item banning plugin for Endstone.",
+  "categories": [
+    "admin"
+  ],
+  "repository": "Kanelucky/endstone-item-ban"
+}

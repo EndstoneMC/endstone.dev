@@ -1,0 +1,9 @@
+{
+  "id": "787bd887-3865-4c04-b0b8-6aa4c61b8c47",
+  "name": "Maintenance",
+  "description": "Puts the server in maintenance mode, where players must enter a password before they can play.",
+  "categories": [
+    "admin"
+  ],
+  "repository": "sphereto/endstone_maintenance"
+}

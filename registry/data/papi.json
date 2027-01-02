@@ -1,0 +1,219 @@
+{
+  "plugin": "papi",
+  "repositoryId": 947254652,
+  "repository": "EndstoneMC/papi",
+  "listedRepository": "EndstoneMC/papi",
+  "status": "active",
+  "stars": 10,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/EndstoneMC/papi/main/README.md",
+  "authors": [
+    "Vincent Wu",
+    "daoge_cmd",
+    "ReallocAll"
+  ],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "published": "2026-10-12T12:52:56.532Z",
+      "url": "https://pypi.org/project/endstone-papi/0.2.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_papi-0.2.0-cp311-cp311-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/ff/50/623b0536743b78854042d49955b394ed4346ec483fbb5b396d91149991ab/endstone_papi-0.2.0-cp311-cp311-manylinux_2_31_x86_64.whl",
+          "size": 2143593,
+          "sha256": "24979e33c10c084bbfbcfa8b031d47c30e3fe0aa217c26ad78f679b934640d06",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.2.0-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/9d/d0/342910cfc30287b4ee4560a83ca5a11820a8160f5b4d6b7ff39925f3f8e9/endstone_papi-0.2.0-cp311-cp311-win_amd64.whl",
+          "size": 502443,
+          "sha256": "dc4259c90d59982a36af061ae00aa4782fd233bf675ffeae1830781a0366bc19",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_papi-0.2.0-cp312-cp312-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/25/76/51646d0323a59c9e444a390100246db42d828353f937005821f7ddd113e9/endstone_papi-0.2.0-cp312-cp312-manylinux_2_31_x86_64.whl",
+          "size": 2172355,
+          "sha256": "66cf0c93454932541296ce7a2c994884550a6fd82e332c606e0b443e4235b513",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-cp312-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.2.0-cp312-cp312-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/34/34/d577361bddc936f59178e2e4a01e5c4872c78e9b3fe43c15a01570165d9c/endstone_papi-0.2.0-cp312-cp312-win_amd64.whl",
+          "size": 503280,
+          "sha256": "2edb4be23dee15fd36e382c01f54fa08dd41d89816fe0b7e87160b8a4048fa6b",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-cp312-win_amd64"
+        },
+        {
+          "filename": "endstone_papi-0.2.0-cp313-cp313-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/8d/41/b7fb670b7eeaa92732a9a9071877425ee5d2232e3f7aeadc99148bf5231c/endstone_papi-0.2.0-cp313-cp313-manylinux_2_31_x86_64.whl",
+          "size": 2172006,
+          "sha256": "5c9ee90a0d84c0da3a3cb9ce19d9c313fe180d55111e076549b05a804f3469b6",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp313-cp313-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.2.0-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/0d/9b/07cf5f8929b6866c381ad0649e75b77360dce0e2b7e2d2221a28dc16432c/endstone_papi-0.2.0-cp313-cp313-win_amd64.whl",
+          "size": 503262,
+          "sha256": "3988387dcc8fc91c8a0db5724f08b7375e6b0cc416319d2e862295c3fdef0dff",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp313-cp313-win_amd64"
+        },
+        {
+          "filename": "endstone_papi-0.2.0-cp314-cp314-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/88/5b/6291bea01dba3705b4a1c3f38a98aa66a6b61d95dfe420f06fe43b5a28d6/endstone_papi-0.2.0-cp314-cp314-manylinux_2_31_x86_64.whl",
+          "size": 2171165,
+          "sha256": "bbf22e622f8caa08714e81228c3528e8704c21c61647ff9b473c274d32ac612a",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp314-cp314-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.2.0-cp314-cp314-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/b0/b7/ef995f6b4a57d5bfe74689237d348b296c168db694ba03ad9557dbd02d03/endstone_papi-0.2.0-cp314-cp314-win_amd64.whl",
+          "size": 521423,
+          "sha256": "7b7bf9d43206e1eec111ceea3c9224221fd24be0b2f21c644464db32166279bc",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp314-cp314-win_amd64"
+        },
+        {
+          "filename": "endstone_papi-0.2.0-cp315-cp315-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/f1/ee/b835b2f1e6e2d12f9a88b4b942e3bbb4e085135433d7ba9c452e9b51ea2b/endstone_papi-0.2.0-cp315-cp315-manylinux_2_31_x86_64.whl",
+          "size": 2171702,
+          "sha256": "6e98882c26ba289f8edf3abcc85892cd3453fa9f6a6c59ed69a5f8562a6f65b6",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp315-cp315-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.2.0-cp315-cp315-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/29/fc/b40cafa5556bdd15062c361dbe45b1a819c789cd4ea580ff40c07fe24b16/endstone_papi-0.2.0-cp315-cp315-win_amd64.whl",
+          "size": 521418,
+          "sha256": "6b2ff47e9bccf0a6f7a447e794b083973a4324e4f2550a9745201241e29ee711",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp315-cp315-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-09-17T14:15:47.634Z",
+      "url": "https://pypi.org/project/endstone-papi/0.1.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.8",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_papi-0.1.0-cp310-cp310-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/b5/51/41a2e0c159a8a9297800917c79f5b815db4fa053fff54893f05d2c7f2930/endstone_papi-0.1.0-cp310-cp310-manylinux_2_31_x86_64.whl",
+          "size": 2123561,
+          "sha256": "852285cc72491da305ac0424f5631d81d3ac538cb0d22885a8dce5abd3c2f0d3",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp310-cp310-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.1.0-cp310-cp310-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/ee/66/76287cb843c702a53a33f2232628bdc1aa8d6f4b30e2f58088e1ac3ec8df/endstone_papi-0.1.0-cp310-cp310-win_amd64.whl",
+          "size": 295652,
+          "sha256": "6b0ac89ff1a8bb23b53fc6e6d384cd39dcbaf3f1d573bb332ee53af04ebf82bd",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp310-cp310-win_amd64"
+        },
+        {
+          "filename": "endstone_papi-0.1.0-cp311-cp311-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/1c/f2/b77d02ad9300810a00586e2d9708b8ffc86c3eb211af3dce24a48395bbb4/endstone_papi-0.1.0-cp311-cp311-manylinux_2_31_x86_64.whl",
+          "size": 2143596,
+          "sha256": "4d21feebaeb09ae5935596604ec6835b82f16d19f4bd8a0a43375c32aad7b953",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.1.0-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/ae/ff/5668c29908b8ebb1dc48cbfdaf607baebc4876950df2ae35ffabf990d3a6/endstone_papi-0.1.0-cp311-cp311-win_amd64.whl",
+          "size": 297964,
+          "sha256": "1139ea45905cac8788ac484185ee7d1eaa9a224a886be141534fc81a39823de4",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_papi-0.1.0-cp312-cp312-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/a0/45/4c6c929d794b0bc8d007dc0019bff73fc0e4a37295ed81601d4f620dc591/endstone_papi-0.1.0-cp312-cp312-manylinux_2_31_x86_64.whl",
+          "size": 2172359,
+          "sha256": "8b6cebb24195d644369f8a62ea5d26eaeb667d7239c83b0e6aaef6d268f41f7c",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-cp312-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.1.0-cp312-cp312-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/ad/8a/0f14a2842b10f751017916d2f75ba90857afa7a4136f4da8162bc97ebfaa/endstone_papi-0.1.0-cp312-cp312-win_amd64.whl",
+          "size": 298806,
+          "sha256": "bd2d2d85f23dd1ee22350886b7ac81210ba29ea85ad86564c014279657b121fd",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-cp312-win_amd64"
+        },
+        {
+          "filename": "endstone_papi-0.1.0-cp313-cp313-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/dd/e9/94be145f099befad9b0c098403642e9dd449cf23d96a2ce49e2a2239cb1c/endstone_papi-0.1.0-cp313-cp313-manylinux_2_31_x86_64.whl",
+          "size": 2172010,
+          "sha256": "f692489f766776f0a5cf6014b98a19f1c221c8d93164874c37d11942f225af2c",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp313-cp313-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.1.0-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/80/0e/9311496949266bb397f8c58ee1780708c9e42757633b0959083ad0d87626/endstone_papi-0.1.0-cp313-cp313-win_amd64.whl",
+          "size": 298786,
+          "sha256": "fa846a9f0513913f33a089302a8b1dd7fd250b90c6e5356dc3cf8badbb5605e2",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp313-cp313-win_amd64"
+        },
+        {
+          "filename": "endstone_papi-0.1.0-cp314-cp314-manylinux_2_31_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/0c/bf/d4d20f5d81aaf8a72313dad5a39de476a4cb99056dee2d4a4ea891b3034c/endstone_papi-0.1.0-cp314-cp314-manylinux_2_31_x86_64.whl",
+          "size": 2171169,
+          "sha256": "35150189b5a42810159ad0bb068e4a541dbe4342214c5ccb37edbac5d4dc4f9d",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp314-cp314-manylinux_2_31_x86_64"
+        },
+        {
+          "filename": "endstone_papi-0.1.0-cp314-cp314-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/33/51/1bc1915132deb00ee1621ef763cd666882edaa738277c65b9c30309ba24c/endstone_papi-0.1.0-cp314-cp314-win_amd64.whl",
+          "size": 310043,
+          "sha256": "e5e68357233308e12865747197820a73b372bc3c81d3a176f9c7f6954bb09b7f",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp314-cp314-win_amd64"
+        }
+      ]
+    }
+  ]
+}

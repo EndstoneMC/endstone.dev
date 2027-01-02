@@ -1,0 +1,9 @@
+{
+  "id": "dc54519c-908a-42b7-93aa-ea5ce7773f0d",
+  "name": "VeinMiner",
+  "description": "Breaks the whole connected vein when a player breaks one ore or log.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "sphereto/endstone_veinminer"
+}

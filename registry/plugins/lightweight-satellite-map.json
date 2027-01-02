@@ -1,0 +1,9 @@
+{
+  "id": "125efc55-0f8d-49ee-8f15-ebe068cf2b33",
+  "name": "Lightweight Satellite Map",
+  "description": "Renders satellite maps with unmined-cli on a schedule and serves them through a built-in web server.",
+  "categories": [
+    "world"
+  ],
+  "repository": "WMX20081122/Endstone-Lightweight-satellite-map"
+}

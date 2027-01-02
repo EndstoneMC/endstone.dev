@@ -1,0 +1,9 @@
+{
+  "id": "a56528e3-1599-4a20-85bb-8091d2483818",
+  "name": "VeinMiner (EuphoriaDevelopmentOrg)",
+  "description": "An easy to configure vein mining plugin, enable log or ore vein mining with ease.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "EuphoriaDevelopmentOrg/VeinMiner-Endstone"
+}

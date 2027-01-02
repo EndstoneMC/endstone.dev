@@ -1,0 +1,9 @@
+{
+  "id": "e2a8bd66-c4cb-4624-8b0a-1fd1db8d76f0",
+  "name": "U-DynamicLight",
+  "description": "A dynamic light plugin with 40+ glowing items for EndstoneMC.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "U-Blocks/U_DynamicLight"
+}

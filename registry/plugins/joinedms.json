@@ -1,0 +1,9 @@
+{
+  "id": "7f161845-b1a2-433e-b023-9eb0e2b282d1",
+  "name": "JoinedMS",
+  "description": "Replaces the default join and quit messages with your custom messages.",
+  "categories": [
+    "chat"
+  ],
+  "repository": "Kanelucky/endstone-joinedms"
+}

@@ -1,0 +1,53 @@
+{
+  "plugin": "joinedms",
+  "repositoryId": 1107336038,
+  "repository": "Kanelucky/endstone-joinedms",
+  "listedRepository": "Kanelucky/endstone-joinedms",
+  "status": "active",
+  "stars": 3,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/Kanelucky/endstone-joinedms/v1.0.1/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "0.1.1",
+      "published": "2025-12-06T03:13:29.000Z",
+      "url": "https://github.com/Kanelucky/endstone-joinedms/releases/tag/v1.0.1",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_joinedms-0.1.1-py2.py3-none-any.whl",
+          "url": "https://github.com/Kanelucky/endstone-joinedms/releases/download/v1.0.1/endstone_joinedms-0.1.1-py2.py3-none-any.whl",
+          "size": 2176,
+          "sha256": "6b2eb540558272d561c13a9fbcb9d82d7d872703db53f4d93bf5ea774041ec8c",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2025-12-01T02:04:19.000Z",
+      "url": "https://github.com/Kanelucky/endstone-joinedms/releases/tag/v1.0.0",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_joinedms-0.1.0-py2.py3-none-any.whl",
+          "url": "https://github.com/Kanelucky/endstone-joinedms/releases/download/v1.0.0/endstone_joinedms-0.1.0-py2.py3-none-any.whl",
+          "size": 1875,
+          "sha256": "3317facbbbb12bd4b43bda37dcbda25b214a35ca6c3bf971ce38744c314af6a6",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

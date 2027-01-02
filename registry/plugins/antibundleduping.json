@@ -1,0 +1,9 @@
+{
+  "id": "f106e18f-3af9-4726-a0ef-87c87631b156",
+  "name": "AntiBundleDuping",
+  "description": "Plugin for Endstone that fixes Bundle duping.",
+  "categories": [
+    "admin"
+  ],
+  "repository": "MakiTazo/AntiBundleDuping"
+}

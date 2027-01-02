@@ -1,0 +1,35 @@
+{
+  "plugin": "bdslm",
+  "repositoryId": 1256151541,
+  "repository": "WMX20081122/Endstone-Lightweight-satellite-map",
+  "listedRepository": "WMX20081122/Endstone-Lightweight-satellite-map",
+  "status": "active",
+  "stars": 1,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/WMX20081122/Endstone-Lightweight-satellite-map/v1.0.0/README.md",
+  "authors": [
+    "WMX20081122"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "published": "2026-06-04T01:23:34.000Z",
+      "url": "https://github.com/WMX20081122/Endstone-Lightweight-satellite-map/releases/tag/v1.0.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_bdslm-1.0.0-py2.py3-none-any.whl",
+          "url": "https://github.com/WMX20081122/Endstone-Lightweight-satellite-map/releases/download/v1.0.0/endstone_bdslm-1.0.0-py2.py3-none-any.whl",
+          "size": 8903,
+          "sha256": "6e3eac524f829998645825a36a38fd8456a22757b6f04085970be1384a1cf75f",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

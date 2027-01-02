@@ -1,0 +1,100 @@
+{
+  "plugin": null,
+  "repositoryId": 1132099517,
+  "repository": "sphereto/endstone_maintenance",
+  "listedRepository": "sphereto/endstone_maintenance",
+  "status": "active",
+  "stars": 20,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/sphereto/endstone_maintenance/v3.0.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "3.0.0",
+      "published": "2026-10-13T14:53:31.000Z",
+      "url": "https://github.com/sphereto/endstone_maintenance/releases/tag/v3.0.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_Maintenance.dll",
+          "url": "https://github.com/sphereto/endstone_maintenance/releases/download/v3.0.0/endstone_Maintenance.dll",
+          "size": 641536,
+          "sha256": "77f9d7f689442b953c850ab069f96f23810152ae0667b5273ad66d126eecf9f8",
+          "language": "cpp",
+          "os": "windows",
+          "tag": null
+        },
+        {
+          "filename": "endstone_Maintenance.so",
+          "url": "https://github.com/sphereto/endstone_maintenance/releases/download/v3.0.0/endstone_Maintenance.so",
+          "size": 5399224,
+          "sha256": "95203a28fa93b0b377e8a466c92c5503d0c4db2b88e147e05262e99baf7f8577",
+          "language": "cpp",
+          "os": "linux",
+          "tag": null
+        }
+      ]
+    },
+    {
+      "version": "2.1",
+      "published": "2026-01-12T11:34:20.000Z",
+      "url": "https://github.com/sphereto/endstone_maintenance/releases/tag/v2.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_Maintenance.dll",
+          "url": "https://github.com/sphereto/endstone_maintenance/releases/download/v2.1/endstone_Maintenance.dll",
+          "size": 824320,
+          "sha256": "cfd3bba287f17a46f8ce6a797d265a561bdcb687ae5a798f3186f8192b68c3ff",
+          "language": "cpp",
+          "os": "windows",
+          "tag": null
+        },
+        {
+          "filename": "endstone_Maintenance.so",
+          "url": "https://github.com/sphereto/endstone_maintenance/releases/download/v2.1/endstone_Maintenance.so",
+          "size": 4059936,
+          "sha256": "7967225566b78f1488d7f0e43054a9ceca4a268d68bb88314e319418fa05d870",
+          "language": "cpp",
+          "os": "linux",
+          "tag": null
+        }
+      ]
+    },
+    {
+      "version": "2.0",
+      "published": "2026-01-12T10:51:12.000Z",
+      "url": "https://github.com/sphereto/endstone_maintenance/releases/tag/v2.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_Maintenance.dll",
+          "url": "https://github.com/sphereto/endstone_maintenance/releases/download/v2.0/endstone_Maintenance.dll",
+          "size": 820736,
+          "sha256": "fde21fc747ee333b296ccc7bd5f9ffbffb073043988856dd2cbee36618fc8f4b",
+          "language": "cpp",
+          "os": "windows",
+          "tag": null
+        },
+        {
+          "filename": "endstone_Maintenance.so",
+          "url": "https://github.com/sphereto/endstone_maintenance/releases/download/v2.0/endstone_Maintenance.so",
+          "size": 4035184,
+          "sha256": "4c84324bcb708ea50577978e0cf29aecfb85ddc221b26440aec867204130736d",
+          "language": "cpp",
+          "os": "linux",
+          "tag": null
+        }
+      ]
+    }
+  ]
+}

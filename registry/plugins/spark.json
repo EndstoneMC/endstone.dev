@@ -1,0 +1,10 @@
+{
+  "id": "1f5e7446-8455-4740-af28-21a2ee48ca74",
+  "name": "Spark",
+  "description": "Samples what uses server tick time and shows the call stacks in the spark web viewer.",
+  "categories": [
+    "performance"
+  ],
+  "repository": "EndstoneMC/spark",
+  "owner": "EndstoneMC"
+}

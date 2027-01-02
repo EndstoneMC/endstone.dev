@@ -1,0 +1,11 @@
+{
+  "id": "4ce82c87-c27e-4dc6-8104-9e1d0cf0c456",
+  "name": "InventoryUI",
+  "description": "Gives plugins chest, hopper and dispenser menus that players click like an inventory.",
+  "categories": [
+    "ui",
+    "developer"
+  ],
+  "repository": "Shock95/endstone-inventoryui",
+  "package": "endstone-inventoryui"
+}

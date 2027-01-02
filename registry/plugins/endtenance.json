@@ -1,0 +1,9 @@
+{
+  "id": "aa7a38a3-6fdf-40e9-91c3-df0effda56f2",
+  "name": "Endtenance",
+  "description": "Adds maintenance mode that kicks non-staff players with a custom message and changes the server list MOTD.",
+  "categories": [
+    "admin"
+  ],
+  "repository": "ducklingwhoo/Endtenance"
+}

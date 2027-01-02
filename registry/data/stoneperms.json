@@ -1,0 +1,95 @@
+{
+  "plugin": "stoneperms",
+  "repositoryId": 1352308420,
+  "repository": "Daniel-Ric/StonePerms",
+  "listedRepository": "Daniel-Ric/StonePerms",
+  "status": "active",
+  "stars": 1,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/Daniel-Ric/StonePerms/v0.9.1/README.md",
+  "authors": [
+    "StonePerms contributors"
+  ],
+  "versions": [
+    {
+      "version": "0.9.1",
+      "published": "2026-11-04T05:44:34.000Z",
+      "url": "https://github.com/Daniel-Ric/StonePerms/releases/tag/v0.9.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.15",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_stoneperms-0.9.1-py3-none-any.whl",
+          "url": "https://github.com/Daniel-Ric/StonePerms/releases/download/v0.9.1/endstone_stoneperms-0.9.1-py3-none-any.whl",
+          "size": 97393,
+          "sha256": "b8094919a02fe8c1959f1c55b2af5893eafa8af36dc194f8f2c3b954c3324a02",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.9.0",
+      "published": "2026-09-08T14:24:11.000Z",
+      "url": "https://github.com/Daniel-Ric/StonePerms/releases/tag/v0.9.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_stoneperms-0.9.0-py3-none-any.whl",
+          "url": "https://github.com/Daniel-Ric/StonePerms/releases/download/v0.9.0/endstone_stoneperms-0.9.0-py3-none-any.whl",
+          "size": 95992,
+          "sha256": "450a6d7a515999ae1c57d45fd53ca7dedf39b68d76f4393d5a485216b478cd50",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.8.12",
+      "published": "2026-09-01T16:09:56.000Z",
+      "url": "https://github.com/Daniel-Ric/StonePerms/releases/tag/v0.8.12",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_stoneperms-0.8.12-py3-none-any.whl",
+          "url": "https://github.com/Daniel-Ric/StonePerms/releases/download/v0.8.12/endstone_stoneperms-0.8.12-py3-none-any.whl",
+          "size": 87206,
+          "sha256": "8967430c0840f573c8bf99572e0000c53c6b13f4cf3177935e3a253493b9008e",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.8.11",
+      "published": "2026-09-01T12:52:14.000Z",
+      "url": "https://github.com/Daniel-Ric/StonePerms/releases/tag/v0.8.11",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_stoneperms-0.8.11-py3-none-any.whl",
+          "url": "https://github.com/Daniel-Ric/StonePerms/releases/download/v0.8.11/endstone_stoneperms-0.8.11-py3-none-any.whl",
+          "size": 86624,
+          "sha256": "e0458d99b846c1119ffcd0b80cb8ec4157a0ec0ed35881c7ac86ded07b3ae3aa",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

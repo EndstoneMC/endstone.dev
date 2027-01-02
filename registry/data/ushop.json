@@ -1,0 +1,113 @@
+{
+  "plugin": "ushop",
+  "repositoryId": 925301704,
+  "repository": "U-Blocks/UShop",
+  "listedRepository": "U-Blocks/UShop",
+  "status": "active",
+  "stars": 9,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/U-Blocks/UShop/250816/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "250816",
+      "published": "2025-08-16T18:11:07.000Z",
+      "url": "https://github.com/U-Blocks/UShop/releases/tag/250816",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ushop-250816-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UShop/releases/download/250816/endstone_ushop-250816-py2.py3-none-any.whl",
+          "size": 24727,
+          "sha256": "9849f435309802c42e70d109e94671ce3188e1c164768de176565ad054304608",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250511",
+      "published": "2025-05-11T15:17:05.000Z",
+      "url": "https://github.com/U-Blocks/UShop/releases/tag/250511",
+      "apiVersion": "0.7",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ushop-250511-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UShop/releases/download/250511/endstone_ushop-250511-py2.py3-none-any.whl",
+          "size": 14864,
+          "sha256": "6dc5d8b3ab36651c220af24c83ac4c8a56ee1bb4bda168e498688ba2444d574c",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250309",
+      "published": "2025-03-17T10:30:29.000Z",
+      "url": "https://github.com/U-Blocks/UShop/releases/tag/250309",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ushop-250309-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UShop/releases/download/250309/endstone_ushop-250309-py2.py3-none-any.whl",
+          "size": 11271,
+          "sha256": "755d32bb61a1df34fb043bc55c577d70badc7648c840f7d318faec35ccf427e8",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250227",
+      "published": "2025-02-27T16:21:08.000Z",
+      "url": "https://github.com/U-Blocks/UShop/releases/tag/250227",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ushop-250227-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UShop/releases/download/250227/endstone_ushop-250227-py2.py3-none-any.whl",
+          "size": 11265,
+          "sha256": "5f521cb8ca446c457d4ad57264d7a71cd3e90f68c4578de7420db7aaaed950c3",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250120",
+      "published": "2025-01-31T16:27:33.000Z",
+      "url": "https://github.com/U-Blocks/UShop/releases/tag/250120",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ushop-250120-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UShop/releases/download/250120/endstone_ushop-250120-py2.py3-none-any.whl",
+          "size": 6167,
+          "sha256": "46eee272668590febbe7cba4ebbf52ba3a0a4efd492512834a594c13a57f3b07",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

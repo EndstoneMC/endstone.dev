@@ -1,0 +1,10 @@
+{
+  "id": "9489bbfb-080d-428e-af87-13a189947699",
+  "name": "EasyBackuper",
+  "description": "Backs up the world while the server keeps running.",
+  "categories": [
+    "world"
+  ],
+  "repository": "MengHanLOVE1027/endstone-easybackuper",
+  "package": "endstone-easybackuper"
+}

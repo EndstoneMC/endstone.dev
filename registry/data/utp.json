@@ -1,0 +1,213 @@
+{
+  "plugin": "utp",
+  "repositoryId": 915754317,
+  "repository": "U-Blocks/UTP",
+  "listedRepository": "U-Blocks/UTP",
+  "status": "active",
+  "stars": 5,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/U-Blocks/UTP/260123/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "260123",
+      "published": "2026-01-23T15:29:36.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/260123",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-260123-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/260123/endstone_utp-260123-py2.py3-none-any.whl",
+          "size": 22424,
+          "sha256": "f5dee1c8b6156b0568698942ded1e878d8b7e024fa67039e09b9c532c9781f58",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250613",
+      "published": "2025-06-13T09:03:38.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/250613",
+      "apiVersion": "0.7",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-250613-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/250613/endstone_utp-250613-py2.py3-none-any.whl",
+          "size": 18746,
+          "sha256": "b7a6902fecc4ea0a86c1510de6be861a26870a75a4b0b69ec508b71c5661932d",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250511",
+      "published": "2025-05-11T14:43:41.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/250511",
+      "apiVersion": "0.7",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-250511-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/250511/endstone_utp-250511-py2.py3-none-any.whl",
+          "size": 18253,
+          "sha256": "a55659519a6e9d5433839298191dc61d3f1feaf687e69c17a357d1b4242d0a5c",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250508",
+      "published": "2025-05-08T13:52:07.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/250508",
+      "apiVersion": "0.7",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-250508-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/250508/endstone_utp-250508-py2.py3-none-any.whl",
+          "size": 16486,
+          "sha256": "cb2d0bf2812458631ba5581377bcae553ceebe1d0601190c8dba28acf88ff8a5",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250411",
+      "published": "2025-04-11T12:43:26.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/250411",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-250411-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/250411/endstone_utp-250411-py2.py3-none-any.whl",
+          "size": 16444,
+          "sha256": "12e0e27faf2f8b08d85333f036e8d132ee8edae2dbc5fe3c86c9fa2801fd3dc0",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250406",
+      "published": "2025-04-06T13:04:19.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/250406",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-250406-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/250406/endstone_utp-250406-py2.py3-none-any.whl",
+          "size": 16454,
+          "sha256": "c6f1a70a6945ead95cb59dbcf60f054f2675894ee6ea4b6c3ebf1c44a0c499ea",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250401",
+      "published": "2025-04-01T08:29:03.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/250401",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-250401-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/250401/endstone_utp-250401-py2.py3-none-any.whl",
+          "size": 16871,
+          "sha256": "46901b6ba95aa9a3b00c80f6fc555026096309ac03aa563b2b05cef1cf82706a",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250326",
+      "published": "2025-03-26T09:33:21.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/250326",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-250326-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/250326/endstone_utp-250326-py2.py3-none-any.whl",
+          "size": 12794,
+          "sha256": "666f27641a876e33a547e0234347a6e913003ec72a0ccdccfa02c5cfd30278ff",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250221",
+      "published": "2025-02-27T16:11:31.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/250221",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-250221-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/250221/endstone_utp-250221-py2.py3-none-any.whl",
+          "size": 12241,
+          "sha256": "7945be566f6eb04822e43f3ca7bdec2d7cffeda41b2bef701ce184693994d7dc",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250204.post1",
+      "published": "2025-02-15T17:22:48.000Z",
+      "url": "https://github.com/U-Blocks/UTP/releases/tag/250204-1",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_utp-250204.post1-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UTP/releases/download/250204-1/endstone_utp-250204.post1-py2.py3-none-any.whl",
+          "size": 8096,
+          "sha256": "5880ea26f255b018bdf8c92748cbce637eafc7e4beb50f4f13184fef039be52c",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "plugin": "easyluckypillar",
+  "repositoryId": 1169272552,
+  "repository": "MengHanLOVE1027/endstone-easyluckypillar",
+  "listedRepository": "MengHanLOVE1027/endstone-easyluckypillar",
+  "status": "active",
+  "stars": 0,
+  "license": "AGPL-3.0",
+  "readme": "https://raw.githubusercontent.com/MengHanLOVE1027/endstone-easyluckypillar/main/README.md",
+  "authors": [
+    "MengHanLOVE"
+  ],
+  "versions": [
+    {
+      "version": "0.1.4",
+      "published": "2026-03-01T03:37:40.643Z",
+      "url": "https://pypi.org/project/endstone-easyluckypillar/0.1.4/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easyluckypillar-0.1.4-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/00/a1/8f1507367b8a4407b78232245f996e3f79d1d0c46871ff4b38322082e146/endstone_easyluckypillar-0.1.4-py3-none-any.whl",
+          "size": 38708,
+          "sha256": "ea19c6a44822295032485cb07f0f30115360925b281bae3c88dc4c823ec10e2c",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.3",
+      "published": "2026-02-28T17:20:09.268Z",
+      "url": "https://pypi.org/project/endstone-easyluckypillar/0.1.3/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easyluckypillar-0.1.3-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/47/d6/e1c0fd1d6e8a7eef4fe1cbd01aa6c5c77f9a3c450fd22e1fbcd23a4e3bd8/endstone_easyluckypillar-0.1.3-py3-none-any.whl",
+          "size": 38703,
+          "sha256": "c74b967483a3fd430f694c8c9d3faa8b6f881e0b0219d0dd7ae24ef8704e8ebd",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.2",
+      "published": "2026-02-28T14:00:32.392Z",
+      "url": "https://pypi.org/project/endstone-easyluckypillar/0.1.2/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easyluckypillar-0.1.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/84/c7/97452801a350975b0d1adaf1f051e2d3b0aced8ad0ce77d215d80718ee5e/endstone_easyluckypillar-0.1.2-py3-none-any.whl",
+          "size": 38645,
+          "sha256": "a93eef431bf038e10b429235130919a9b8e11dfd35e1c025d02703fa108ea487",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "published": "2026-02-28T13:16:04.830Z",
+      "url": "https://pypi.org/project/endstone-easyluckypillar/0.1.1/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easyluckypillar-0.1.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/41/81/69c1dd18e05299e65166aa2ce76a2dfddd0af3ecb2d52ef9e6b6f6de6d4d/endstone_easyluckypillar-0.1.1-py3-none-any.whl",
+          "size": 38632,
+          "sha256": "63cb550e729974b6bd12888ee028c48221706c2cdd776e861bc0f17b9a65c471",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-02-28T12:45:58.277Z",
+      "url": "https://pypi.org/project/endstone-easyluckypillar/0.1.0/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easyluckypillar-0.1.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/59/58/5ab22677fbacf1e0693696aaafa8f3b58e29620750a7cd16fb4456fd9085/endstone_easyluckypillar-0.1.0-py3-none-any.whl",
+          "size": 26336,
+          "sha256": "bb389bf20b64c86a75e6f729140e8a760c576bffe8ff8e42302634caf7d4a05b",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

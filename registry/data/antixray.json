@@ -1,0 +1,91 @@
+{
+  "plugin": null,
+  "repositoryId": 1280887005,
+  "repository": "MisledWater79/EndstoneAntiXray",
+  "listedRepository": "MisledWater79/EndstoneAntiXray",
+  "status": "active",
+  "stars": 3,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/MisledWater79/EndstoneAntiXray/v0.1.2/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "0.1.2",
+      "published": "2026-11-18T01:09:27.000Z",
+      "url": "https://github.com/MisledWater79/EndstoneAntiXray/releases/tag/v0.1.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_anti-xray.dll",
+          "url": "https://github.com/MisledWater79/EndstoneAntiXray/releases/download/v0.1.2/endstone_anti-xray.dll",
+          "size": 723968,
+          "sha256": "5ef8a2bd9f166c4a5049947b988f1ce7b40fae593f5953e94c6a7c5d79d34e86",
+          "language": "cpp",
+          "os": "windows",
+          "tag": null
+        },
+        {
+          "filename": "endstone_anti-xray.so",
+          "url": "https://github.com/MisledWater79/EndstoneAntiXray/releases/download/v0.1.2/endstone_anti-xray.so",
+          "size": 5479416,
+          "sha256": "13b1cfda728ce636ebb127bf965b2c32e143040d6e4b8719bbaab39719f608fb",
+          "language": "cpp",
+          "os": "linux",
+          "tag": null
+        }
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "published": "2026-06-28T21:23:18.000Z",
+      "url": "https://github.com/MisledWater79/EndstoneAntiXray/releases/tag/v0.1.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_anti-xray.dll",
+          "url": "https://github.com/MisledWater79/EndstoneAntiXray/releases/download/v0.1.1/endstone_anti-xray.dll",
+          "size": 599040,
+          "sha256": "b94ba751036a2a05e1441e1d35f6159dabd5c8041f1ce484380fc5c038033da9",
+          "language": "cpp",
+          "os": "windows",
+          "tag": null
+        },
+        {
+          "filename": "endstone_anti-xray.so",
+          "url": "https://github.com/MisledWater79/EndstoneAntiXray/releases/download/v0.1.1/endstone_anti-xray.so",
+          "size": 5070744,
+          "sha256": "3b7edad9ea43e976acb0ae951dc57bce2a3f8ae8202c98b20ed1ebb8e0ecbff2",
+          "language": "cpp",
+          "os": "linux",
+          "tag": null
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-06-26T08:34:57.000Z",
+      "url": "https://github.com/MisledWater79/EndstoneAntiXray/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_anti-xray.so",
+          "url": "https://github.com/MisledWater79/EndstoneAntiXray/releases/download/v0.1.0/endstone_anti-xray.so",
+          "size": 5063520,
+          "sha256": "4ee9ea3bec6deff4caf7596d5e3719658c19110bce674a6182f8351e680da21b",
+          "language": "cpp",
+          "os": "linux",
+          "tag": null
+        }
+      ]
+    }
+  ]
+}

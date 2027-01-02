@@ -1,0 +1,55 @@
+{
+  "plugin": "polygons",
+  "repositoryId": 1097860205,
+  "repository": "MipaSenpai/Polygons",
+  "listedRepository": "MipaSenpai/Polygons",
+  "status": "active",
+  "stars": 3,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/MipaSenpai/Polygons/v1.0.1/README.md",
+  "authors": [
+    "Mipa"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "published": "2025-11-22T08:11:38.000Z",
+      "url": "https://github.com/MipaSenpai/Polygons/releases/tag/v1.0.1",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_polygons-1.0.1-py2.py3-none-any.whl",
+          "url": "https://github.com/MipaSenpai/Polygons/releases/download/v1.0.1/endstone_polygons-1.0.1-py2.py3-none-any.whl",
+          "size": 25320,
+          "sha256": "b313951a916f5858acf5d1383baa458a5f2d7d9dba8fcdb2cc9d07c67aeaa2b4",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "published": "2025-11-21T11:41:51.000Z",
+      "url": "https://github.com/MipaSenpai/Polygons/releases/tag/v1.0.0-stable",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_polygons-1.0.0-py2.py3-none-any.whl",
+          "url": "https://github.com/MipaSenpai/Polygons/releases/download/v1.0.0-stable/endstone_polygons-1.0.0-py2.py3-none-any.whl",
+          "size": 24827,
+          "sha256": "43bf9a4bbcbf4af7605bb4dbd09457b3cc3bdf4b2b9f38b46cf5bba158b2fcad",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

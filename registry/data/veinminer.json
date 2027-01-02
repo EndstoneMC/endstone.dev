@@ -1,0 +1,42 @@
+{
+  "plugin": null,
+  "repositoryId": 1366311242,
+  "repository": "sphereto/endstone_veinminer",
+  "listedRepository": "sphereto/endstone_veinminer",
+  "status": "active",
+  "stars": 3,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/sphereto/endstone_veinminer/v1.0.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "published": "2026-09-15T05:50:05.000Z",
+      "url": "https://github.com/sphereto/endstone_veinminer/releases/tag/v1.0.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_veinminer-v1.0.0.dll",
+          "url": "https://github.com/sphereto/endstone_veinminer/releases/download/v1.0.0/endstone_veinminer-v1.0.0.dll",
+          "size": 609280,
+          "sha256": "6417097788943b554cf099abba8f33e034e677704412b67e4df8dbb7a51e34d8",
+          "language": "cpp",
+          "os": "windows",
+          "tag": null
+        },
+        {
+          "filename": "endstone_veinminer-v1.0.0.so",
+          "url": "https://github.com/sphereto/endstone_veinminer/releases/download/v1.0.0/endstone_veinminer-v1.0.0.so",
+          "size": 4530032,
+          "sha256": "d6821a86b9edbae2abd4fa4580e0afae8260cf045dc3b236c64172ad83603dfa",
+          "language": "cpp",
+          "os": "linux",
+          "tag": null
+        }
+      ]
+    }
+  ]
+}

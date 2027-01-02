@@ -1,0 +1,10 @@
+{
+  "id": "8e277aba-35a2-4030-88a1-07ea679f0963",
+  "name": "VoteUs",
+  "description": "A simple plugin to reward players for voting on multiple Minecraft server listing sites.",
+  "categories": [
+    "gameplay",
+    "integration"
+  ],
+  "repository": "flxzor/VoteUs"
+}

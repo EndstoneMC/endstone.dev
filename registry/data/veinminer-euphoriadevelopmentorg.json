@@ -1,0 +1,115 @@
+{
+  "plugin": "vein_miner",
+  "repositoryId": 1147217131,
+  "repository": "EuphoriaDevelopmentOrg/VeinMiner-Endstone",
+  "listedRepository": "EuphoriaDevelopmentOrg/VeinMiner-Endstone",
+  "status": "active",
+  "stars": 2,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/v2.0.3/README.md",
+  "authors": [
+    "Euphoria Development"
+  ],
+  "versions": [
+    {
+      "version": "2.0.3",
+      "published": "2026-03-01T11:50:40.000Z",
+      "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/tag/v2.0.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11.0",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vein_miner-2.0.3-py2.py3-none-any.whl",
+          "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/download/v2.0.3/endstone_vein_miner-2.0.3-py2.py3-none-any.whl",
+          "size": 33149,
+          "sha256": "64138754f10279916302a9241ff6421deef5a86b06512193dc91180059f295a7",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "2.0.2",
+      "published": "2026-02-16T22:28:03.000Z",
+      "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/tag/v2.0.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11.0",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vein_miner-2.0.2-py2.py3-none-any.whl",
+          "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/download/v2.0.2/endstone_vein_miner-2.0.2-py2.py3-none-any.whl",
+          "size": 33424,
+          "sha256": "fe386120a5a07bcb0ddec991f5b4c2d9552142dd334024f3e566abc1e08ee2f8",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "2.0.1",
+      "published": "2026-02-06T12:57:02.000Z",
+      "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/tag/v2.0.1",
+      "apiVersion": "0.10",
+      "requiresEndstone": ">=0.10.0",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vein_miner-2.0.1-py2.py3-none-any.whl",
+          "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/download/v2.0.1/endstone_vein_miner-2.0.1-py2.py3-none-any.whl",
+          "size": 33421,
+          "sha256": "45613aeccec529a1afe4ebe8e22f17b9a380ac0096d1954581eb194eb6c651df",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "published": "2026-02-05T12:32:10.000Z",
+      "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/tag/v2.0.0",
+      "apiVersion": "0.10",
+      "requiresEndstone": ">=0.10.0",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vein_miner-2.0.0-py2.py3-none-any.whl",
+          "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/download/v2.0.0/endstone_vein_miner-2.0.0-py2.py3-none-any.whl",
+          "size": 30567,
+          "sha256": "53be2d68fbe4d911a641f23dd2984f4a05903fc41886e682060e8fa6a42a259f",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "published": "2026-02-01T12:14:51.000Z",
+      "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/tag/v1.0.0",
+      "apiVersion": "0.10",
+      "requiresEndstone": ">=0.10.0",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vein_miner-1.0.0-py2.py3-none-any.whl",
+          "url": "https://github.com/EuphoriaDevelopmentOrg/VeinMiner-Endstone/releases/download/v1.0.0/endstone_vein_miner-1.0.0-py2.py3-none-any.whl",
+          "size": 15191,
+          "sha256": "e82e4e01cccf922bdf432577c150957a27ae9c5c5b0cce8e43bf21186ae27c53",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

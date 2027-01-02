@@ -1,0 +1,75 @@
+{
+  "plugin": "easyhotpotato",
+  "repositoryId": 1160959927,
+  "repository": "MengHanLOVE1027/endstone-easyhotpotato",
+  "listedRepository": "MengHanLOVE1027/endstone-easyhotpotato",
+  "status": "active",
+  "stars": 1,
+  "license": "AGPL-3.0",
+  "readme": "https://raw.githubusercontent.com/MengHanLOVE1027/endstone-easyhotpotato/main/README.md",
+  "authors": [
+    "MengHanLOVE"
+  ],
+  "versions": [
+    {
+      "version": "0.1.2",
+      "published": "2026-03-01T03:49:40.629Z",
+      "url": "https://pypi.org/project/endstone-easyhotpotato/0.1.2/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easyhotpotato-0.1.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/d1/b1/92526b6c360be72a1c9dc29d49786a816eb2798b3964d638925852cf05d4/endstone_easyhotpotato-0.1.2-py3-none-any.whl",
+          "size": 40686,
+          "sha256": "d08d507cd6a6fc84a82a445bca536d4852ec05331e256a1e7273e6eb95bdee88",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "published": "2026-02-28T13:53:36.753Z",
+      "url": "https://pypi.org/project/endstone-easyhotpotato/0.1.1/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easyhotpotato-0.1.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/f4/d0/5228237b83e31b184a053aa0c091efeb58337585fd0f867d5e323b5e94ff/endstone_easyhotpotato-0.1.1-py3-none-any.whl",
+          "size": 40619,
+          "sha256": "367c4ee0a703a1de80d7e62a721e04d0f273348e16d51196382ee9969cabcdc5",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-02-19T03:35:44.792Z",
+      "url": "https://pypi.org/project/endstone-easyhotpotato/0.1.0/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easyhotpotato-0.1.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/13/38/ec75fef69bfee21ac3f331f4d126d85af33c03167aeaba36d3d6ba0c46f2/endstone_easyhotpotato-0.1.0-py3-none-any.whl",
+          "size": 35948,
+          "sha256": "5fbfaef32b64394f1846839ec6e27e1390fe2c539ab7525332571d1754949d89",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

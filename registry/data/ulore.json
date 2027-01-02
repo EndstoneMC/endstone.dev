@@ -1,0 +1,33 @@
+{
+  "plugin": "ulore",
+  "repositoryId": 1039195571,
+  "repository": "U-Blocks/ULore",
+  "listedRepository": "U-Blocks/ULore",
+  "status": "active",
+  "stars": 1,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/U-Blocks/ULore/250816/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "250816",
+      "published": "2025-08-16T18:17:20.000Z",
+      "url": "https://github.com/U-Blocks/ULore/releases/tag/250816",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ulore-250816-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/ULore/releases/download/250816/endstone_ulore-250816-py2.py3-none-any.whl",
+          "size": 4989,
+          "sha256": "35a0bbca7024b4b2613b91a71cc2c47ed9b127743efc3440cc2fb6de3df77971",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

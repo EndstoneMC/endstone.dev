@@ -1,0 +1,9 @@
+{
+  "id": "3fe186fc-0a5f-4fad-8410-2d8f57b03577",
+  "name": "UMoney",
+  "description": "A simple economy plugin with rich features for EndstoneMC.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "U-Blocks/UMoney"
+}

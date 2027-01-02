@@ -1,0 +1,35 @@
+{
+  "plugin": "endtenance",
+  "repositoryId": 1412232231,
+  "repository": "ducklingwhoo/Endtenance",
+  "listedRepository": "ducklingwhoo/Endtenance",
+  "status": "active",
+  "stars": 4,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/ducklingwhoo/Endtenance/v0.1.0/README.md",
+  "authors": [
+    "Duckyy"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "published": "2026-10-09T18:21:55.000Z",
+      "url": "https://github.com/ducklingwhoo/Endtenance/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endtenance-0.1.0-py3-none-any.whl",
+          "url": "https://github.com/ducklingwhoo/Endtenance/releases/download/v0.1.0/endstone_endtenance-0.1.0-py3-none-any.whl",
+          "size": 11686,
+          "sha256": "1b7130fc8e9dd9cbfd58a07befae18cfda4fadec641021b0ee118aa45f0f9acc",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

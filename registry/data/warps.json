@@ -1,0 +1,35 @@
+{
+  "plugin": "warps",
+  "repositoryId": 1208569647,
+  "repository": "Rezn1r/endstone-warps",
+  "listedRepository": "Rezn1r/endstone-warps",
+  "status": "active",
+  "stars": 3,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/Rezn1r/endstone-warps/main/README.md",
+  "authors": [
+    "Rezn1r"
+  ],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "published": "2026-04-12T15:30:02.454Z",
+      "url": "https://pypi.org/project/endstone-warps/1.0.1/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11.3",
+      "requiresPython": ">=3.13",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_warps-1.0.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/e9/80/31a497d14c99d14557b8d1ff8b7f01756ce1a5cdcafce25c6457fc5113fd/endstone_warps-1.0.1-py3-none-any.whl",
+          "size": 7792,
+          "sha256": "c7d2f037bb9806f5f49aae844a6306f04123c84333cc31477ff2081a3ff49047",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "6c9a0a1d-4ea7-4373-b579-d5fd29ec4d0f",
+  "name": "ULore",
+  "description": "A DLC of UShop that allows you to add or edit lore for any items.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "U-Blocks/ULore"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "a8ba5afb-c1b2-499d-a33e-89a1d65b5349",
+  "name": "ChatRelay",
+  "description": "Relays Minecraft chat to Discord with Endstone.",
+  "categories": [
+    "chat",
+    "integration"
+  ],
+  "repository": "nikole-at-chalupa/endstone-chatrelay"
+}

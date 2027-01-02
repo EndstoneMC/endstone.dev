@@ -1,0 +1,55 @@
+{
+  "plugin": "inventoryui",
+  "repositoryId": 1102083127,
+  "repository": "Shock95/endstone-inventoryui",
+  "listedRepository": "Shock95/endstone-inventoryui",
+  "status": "active",
+  "stars": 14,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/Shock95/endstone-inventoryui/main/README.md",
+  "authors": [
+    "Shock95"
+  ],
+  "versions": [
+    {
+      "version": "1.0.2",
+      "published": "2025-11-23T20:40:54.957Z",
+      "url": "https://pypi.org/project/endstone-inventoryui/1.0.2/",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_inventoryui-1.0.2-py2.py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/14/f4/8a05bcf0d5b8bb9e45cb900ac7dc7dee10b8eda0a0952a252960904a801f/endstone_inventoryui-1.0.2-py2.py3-none-any.whl",
+          "size": 19589,
+          "sha256": "8c77adababc863b5bcba94345870ff2f50f48775da23b29bb7e120fb527ce7ca",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "published": "2025-11-22T19:34:26.637Z",
+      "url": "https://pypi.org/project/endstone-inventoryui/1.0.1/",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_inventoryui-1.0.1-py2.py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/b8/b3/a2411f666cbec151de7b9438da2cbcbbfe20901b4b5785e726cab57389f0/endstone_inventoryui-1.0.1-py2.py3-none-any.whl",
+          "size": 19548,
+          "sha256": "91208fb08a7af12759370774f7fa9eec5cf7ef2272662cf674a2c7fbb8473f61",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

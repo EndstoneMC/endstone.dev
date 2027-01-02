@@ -1,0 +1,440 @@
+{
+  "plugin": "endkeep",
+  "repositoryId": 1406489749,
+  "repository": "ReallocAll/endkeep",
+  "listedRepository": "ReallocAll/endkeep",
+  "status": "active",
+  "stars": 4,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endkeep/v0.7.0/README.md",
+  "authors": [
+    "ReallocAll"
+  ],
+  "versions": [
+    {
+      "version": "0.7.0",
+      "published": "2026-12-20T15:35:25.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.7.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": "<3.16,>=3.12",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.7.0-py3-none-manylinux_2_28_x86_64.manylinux_2_34_x86_64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.7.0/endstone_endkeep-0.7.0-py3-none-manylinux_2_28_x86_64.manylinux_2_34_x86_64.whl",
+          "size": 1381375,
+          "sha256": "5b498f244bfacc5346c11b842322daad9d0c9e7d7682f7336abb381775b9d3f4",
+          "language": "python",
+          "os": "linux",
+          "tag": "py3-none-manylinux_2_28_x86_64.manylinux_2_34_x86_64"
+        },
+        {
+          "filename": "endstone_endkeep-0.7.0-py3-none-win_amd64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.7.0/endstone_endkeep-0.7.0-py3-none-win_amd64.whl",
+          "size": 1463802,
+          "sha256": "603e150e41cdbbe829b9c4b98e1ab94dbbf7cd778c183f1e64146dfe2b39b82a",
+          "language": "python",
+          "os": "windows",
+          "tag": "py3-none-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "published": "2026-12-19T22:33:47.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.6.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": "<3.16,>=3.12",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.6.0-py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.6.0/endstone_endkeep-0.6.0-py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64.whl",
+          "size": 888000,
+          "sha256": "814aa0af991da7f57f1800ceb0cb0ab00d5e67bd7d18d2fce9a6027358261b7e",
+          "language": "python",
+          "os": "linux",
+          "tag": "py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64"
+        },
+        {
+          "filename": "endstone_endkeep-0.6.0-py3-none-win_amd64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.6.0/endstone_endkeep-0.6.0-py3-none-win_amd64.whl",
+          "size": 562584,
+          "sha256": "3331e9decfd291afce2ccb586c2f737a09c505c89e05203d0f6549cac4c616da",
+          "language": "python",
+          "os": "windows",
+          "tag": "py3-none-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "published": "2026-12-19T06:25:59.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.5.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": "<3.16,>=3.12",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.5.0-py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.5.0/endstone_endkeep-0.5.0-py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64.whl",
+          "size": 873451,
+          "sha256": "e6367318482b5438e7d513c8a5c4374795f556fd1c4a5b184f247a6fecdd1bcd",
+          "language": "python",
+          "os": "linux",
+          "tag": "py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64"
+        },
+        {
+          "filename": "endstone_endkeep-0.5.0-py3-none-win_amd64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.5.0/endstone_endkeep-0.5.0-py3-none-win_amd64.whl",
+          "size": 547825,
+          "sha256": "51276cda2261e904aa45ebed2dc105c1333bbcf1603cf0ef4bae4cffb6d80065",
+          "language": "python",
+          "os": "windows",
+          "tag": "py3-none-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.4.1",
+      "published": "2026-12-18T01:52:22.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.4.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": "<3.16,>=3.12",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.4.1-py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.4.1/endstone_endkeep-0.4.1-py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64.whl",
+          "size": 877387,
+          "sha256": "5cee01bf14b83ea79502a1871924af35f56e610089b5a8adffb6460da148ebc6",
+          "language": "python",
+          "os": "linux",
+          "tag": "py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64"
+        },
+        {
+          "filename": "endstone_endkeep-0.4.1-py3-none-win_amd64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.4.1/endstone_endkeep-0.4.1-py3-none-win_amd64.whl",
+          "size": 536512,
+          "sha256": "aad73b5b951219404339af5394e9d461ed213e720e605ac9931723347b465aec",
+          "language": "python",
+          "os": "windows",
+          "tag": "py3-none-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "published": "2026-12-09T02:05:45.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.4.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": "<3.16,>=3.12",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.4.0-py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.4.0/endstone_endkeep-0.4.0-py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64.whl",
+          "size": 877074,
+          "sha256": "91dbcc9fbbda0a2229758c330f7aa4370b59577f3a617e98619735437f4e60eb",
+          "language": "python",
+          "os": "linux",
+          "tag": "py3-none-manylinux_2_24_x86_64.manylinux_2_34_x86_64"
+        },
+        {
+          "filename": "endstone_endkeep-0.4.0-py3-none-win_amd64.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.4.0/endstone_endkeep-0.4.0-py3-none-win_amd64.whl",
+          "size": 535586,
+          "sha256": "55d1bd857bbffa8750262c5acaeab934a0822d4ad7b35cbeca5a77c952a84bff",
+          "language": "python",
+          "os": "windows",
+          "tag": "py3-none-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.3.2",
+      "published": "2026-10-15T02:32:03.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.3.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": "<3.16,>=3.12",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.3.2-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.3.2/endstone_endkeep-0.3.2-py3-none-any.whl",
+          "size": 92502,
+          "sha256": "039d4d963327f696b270805e42b2b3a0bae2098fefc808cc932c59eed54a733b",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "published": "2026-10-10T16:15:32.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.3.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": "<3.16,>=3.12",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.3.1-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.3.1/endstone_endkeep-0.3.1-py3-none-any.whl",
+          "size": 87588,
+          "sha256": "2c4045fb071ca7b10e50db2e87fe59cf7b0910ab38798d087e60b7319770714b",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "published": "2026-10-09T19:13:43.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.3.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": "<3.15,>=3.12",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.3.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.3.0/endstone_endkeep-0.3.0-py3-none-any.whl",
+          "size": 87688,
+          "sha256": "e319d1038f352caf3f919fb37f130c704c438e8fcff1478147b1a895f4c4af03",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "published": "2026-10-09T08:09:46.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.2.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.2.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.2.0/endstone_endkeep-0.2.0-py3-none-any.whl",
+          "size": 85581,
+          "sha256": "49067fa5fb017da682ddcc9da3e51d11bab12f48ee04a94436ef31ab1fe3fcf0",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.9",
+      "published": "2026-10-09T05:49:10.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.9",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.9-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.9/endstone_endkeep-0.1.9-py3-none-any.whl",
+          "size": 83378,
+          "sha256": "113ef426e6c28f6b1a5d0e62a352c4bd3adae40429e617263fe9516c9f47c6d8",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.8",
+      "published": "2026-10-08T02:19:18.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.8",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.8-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.8/endstone_endkeep-0.1.8-py3-none-any.whl",
+          "size": 82475,
+          "sha256": "772712bf571394f50be5d33db64ecd01db9836e3c09fc3a3917c785c6c6cd7e9",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.7",
+      "published": "2026-10-07T17:13:54.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.7",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.7-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.7/endstone_endkeep-0.1.7-py3-none-any.whl",
+          "size": 78303,
+          "sha256": "f3d8ac1d4bcc2627ce8ba36d24b826a266482f027ec6daa917c04a44ffb101c1",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.6",
+      "published": "2026-10-07T16:51:50.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.6",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.6-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.6/endstone_endkeep-0.1.6-py3-none-any.whl",
+          "size": 77964,
+          "sha256": "ff4cb5876d6f02a9579562998cd459a273bb130acd1893124b7c1c8937d903fd",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.5",
+      "published": "2026-10-07T09:18:57.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.5",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.5-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.5/endstone_endkeep-0.1.5-py3-none-any.whl",
+          "size": 59409,
+          "sha256": "534056b7293f1c65466f7f952c9e3146fc58bb33da2edee8abd02cde03ce238f",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.4",
+      "published": "2026-10-06T13:13:36.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.4",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.4-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.4/endstone_endkeep-0.1.4-py3-none-any.whl",
+          "size": 57073,
+          "sha256": "84530376089e7d536d7f9028dea724410a1a6ef4d0dfd49c8b4b10f7cbd0979d",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.3",
+      "published": "2026-10-06T12:56:44.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.3-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.3/endstone_endkeep-0.1.3-py3-none-any.whl",
+          "size": 57251,
+          "sha256": "c274ed1576080f2141ae8d6d6276273a1949c7c9c5d5c48df236d7e1f9be644c",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.2",
+      "published": "2026-10-06T09:44:04.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.2-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.2/endstone_endkeep-0.1.2-py3-none-any.whl",
+          "size": 56855,
+          "sha256": "864997a4e0345ad07fdb945f11d71827c8a293c19db63003386a728d5a202003",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "published": "2026-10-06T09:14:58.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.1-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.1/endstone_endkeep-0.1.1-py3-none-any.whl",
+          "size": 56781,
+          "sha256": "96a0ce9471a60fee98d2a07087eeb0e3f8a49d8ec2c1e2aef14d6dedbfccb00d",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-10-06T06:20:08.000Z",
+      "url": "https://github.com/ReallocAll/endkeep/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.14",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endkeep-0.1.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endkeep/releases/download/v0.1.0/endstone_endkeep-0.1.0-py3-none-any.whl",
+          "size": 56779,
+          "sha256": "c46e8a674533b0d36a08007cbf8b1b28c4a6f7e4ff55bb65554009ff980350fb",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

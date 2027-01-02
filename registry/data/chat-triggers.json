@@ -1,0 +1,56 @@
+{
+  "plugin": "chat_triggers",
+  "repositoryId": 1282853884,
+  "repository": "nikole-at-chalupa/endstone-chat-triggers",
+  "listedRepository": "nikole-at-chalupa/endstone-chat-triggers",
+  "status": "active",
+  "stars": 0,
+  "license": "Unlicense",
+  "readme": "https://raw.githubusercontent.com/nikole-at-chalupa/endstone-chat-triggers/main/README.md",
+  "authors": [
+    "MakiTazo",
+    "niko-at-chalupa"
+  ],
+  "versions": [
+    {
+      "version": "1.1.0",
+      "published": "2026-07-23T14:37:10.246Z",
+      "url": "https://pypi.org/project/endstone-chat-triggers/1.1.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_chat_triggers-1.1.0-py2.py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/bd/24/0ad0f1dd7aa7038ffec79c628f38484eefbb4c6ebbe8974edf0796b697c4/endstone_chat_triggers-1.1.0-py2.py3-none-any.whl",
+          "size": 30681,
+          "sha256": "42e6a33df268a6fbdde98f039e8686e141dd1c0e92d091d7f31f6c383e4dc725",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "published": "2026-07-18T11:06:40.020Z",
+      "url": "https://pypi.org/project/endstone-chat-triggers/1.0.1/",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_chat_triggers-1.0.1-py2.py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/db/3a/c1d0e1e3dc95ca0a4a5a668adda3016a33886b1e95e1f0e4bf99fbfa51a6/endstone_chat_triggers-1.0.1-py2.py3-none-any.whl",
+          "size": 29314,
+          "sha256": "8de43dfcd18663c94961d76781d425fd4bba02166c1b627840c292011e93c427",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

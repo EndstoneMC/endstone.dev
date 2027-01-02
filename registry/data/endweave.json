@@ -1,0 +1,640 @@
+{
+  "plugin": "endweave",
+  "repositoryId": 1184332980,
+  "repository": "EndstoneMC/endweave",
+  "listedRepository": "EndstoneMC/endweave",
+  "status": "active",
+  "stars": 70,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/EndstoneMC/endweave/main/README.md",
+  "authors": [
+    "Vincent"
+  ],
+  "versions": [
+    {
+      "version": "0.7.0",
+      "published": "2026-12-08T17:09:45.241Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.7.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.7.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/a8/49/1b2425d8dfaeaf79b6fce747eef23438d8f08692b9fdb1c01150feee2794/endstone_endweave-0.7.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "size": 2630706,
+          "sha256": "353baa924abfd30e9ff49a6a0bac5b188bb088f210c0ef6a0c04603e41ec1f3d",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.7.0-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/ee/cd/7b09e82d229984408a288e928c99a1e4563ad054d6e9b32452d11eabf2b9/endstone_endweave-0.7.0-cp311-cp311-win_amd64.whl",
+          "size": 1084062,
+          "sha256": "7fe1c725789a99684da28c587e714db2684f3884a72e7f426fe48989fe0fea19",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_endweave-0.7.0-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/5b/15/95f702f627be30449077919637f8dae3ebd8f12eb4da5c821c75c7dfe793/endstone_endweave-0.7.0-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "size": 2626363,
+          "sha256": "b53951180925bd28ac665f0af6b1460d8c554885b8c84a785678e5bb05c91bc4",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-abi3-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.7.0-cp312-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/e9/8a/062d3bd42d0671017e5a853936c07f472f2333fe05dd9f338e8f077761fb/endstone_endweave-0.7.0-cp312-abi3-win_amd64.whl",
+          "size": 1082070,
+          "sha256": "217a3807da9d1fb42085b964aa83c17abcdb0fee6db9f02dcbd697a7aed81829",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-abi3-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.6.3",
+      "published": "2026-10-25T19:13:29.442Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.6.3/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.6.3-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/12/79/a47ed986b5fd291b6dd522b86daeaf7ecc9e4638ed24b89829afb4ec730b/endstone_endweave-0.6.3-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "size": 1604577,
+          "sha256": "7348d59afbb3d5bc9f1c5ce5400f2071515f9f72c43e4c6eec87a65aed393e47",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.3-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/0c/c0/aac20ee9b9049abc93bba978c6dd3751bd7f5f3ef2d62d9d5f3a4f967749/endstone_endweave-0.6.3-cp311-cp311-win_amd64.whl",
+          "size": 857831,
+          "sha256": "a75b1c9510d028733ca6c94d0a647d48a521e3f6852c380d5302b51f7a109b2d",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.3-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/06/04/6b8b1bfd5257a22f390b3aa9df4aae2cb8d3014ae4a25f7f4f3d0df9f527/endstone_endweave-0.6.3-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "size": 1600342,
+          "sha256": "9fa55f2cf8d0e4e5b1c9b356b4ce4ce6c3e782522dc03445942d6bc524bc2bc5",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-abi3-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.3-cp312-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/d1/61/ea6983780bb85303b2d37d76ab2cef42658dee64bff2d061d30175dc5a02/endstone_endweave-0.6.3-cp312-abi3-win_amd64.whl",
+          "size": 856111,
+          "sha256": "fb4a3919f4e521d4baea077130e6d5a1ba48135086180e558e3d47cd129377ec",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-abi3-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.6.2",
+      "published": "2026-10-20T23:42:51.560Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.6.2/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.6.2-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/b6/64/b8d2467b061b97fa6c66fb7211cb8974d3729ea9c0771b5bea2543526692/endstone_endweave-0.6.2-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "size": 1583635,
+          "sha256": "d664e4fc253eb475581549c354fa5d903e515f1cdf41c8744a5c850a2733982b",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.2-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/f2/24/c2995c9e67161577cb21b13cb7693b19c2bf844af0f2f35611d35e370373/endstone_endweave-0.6.2-cp311-cp311-win_amd64.whl",
+          "size": 836169,
+          "sha256": "0067c0773326d99c69fc6e398d856e6a7367cf3dba494b5e9a1dd4a61b4d8502",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.2-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/6b/61/b2f5304c50d5eaa5ac420164e1dde101a3a320a37a9391dcd93f52da3f05/endstone_endweave-0.6.2-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "size": 1578836,
+          "sha256": "18fa1a1438e8cb6f5f297b32f5d315c62c1740ab70f3c7e7eef1525e3b622eb5",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-abi3-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.2-cp312-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/97/8c/550387701f0e1676d55cc68a433d45646d6712696ece38c72eeef3301fb4/endstone_endweave-0.6.2-cp312-abi3-win_amd64.whl",
+          "size": 835135,
+          "sha256": "f88eaa03b066aabf743ab85461871d2e75c0d0d65eb56cfe86818fa6de1a07c3",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-abi3-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.6.1",
+      "published": "2026-10-20T16:18:27.392Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.6.1/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.6.1-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/a2/a7/82e9c2fa512ee875d528104674b22acf9915c7e1424ac066be223746857b/endstone_endweave-0.6.1-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "size": 1567325,
+          "sha256": "e15c5a235caab310a317dbe9d76e25eaf64dfffd8862ae35b2aa05f2d026e969",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.1-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/24/06/e8772006a294935c21ac28d3fb89a5705e36c077c38f064d49e0bc76ef32/endstone_endweave-0.6.1-cp311-cp311-win_amd64.whl",
+          "size": 819707,
+          "sha256": "06f4a4f55dd1105c4417fed944149e646cb0d20b63ae477ffb5ed3a2418dc8ea",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.1-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/86/e0/7817dfa09ce7df444fa90b0532bffad2a3b896c87753cfb360308caa49e6/endstone_endweave-0.6.1-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "size": 1562722,
+          "sha256": "d9bde9834f5510a8fd48274c089128a593a26ae93d3b2458b77944a122cf7681",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-abi3-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.1-cp312-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/7b/84/1d6d6556c24aa8bbded0bf6633673df7db65e3bff34fbd9770d079bf24aa/endstone_endweave-0.6.1-cp312-abi3-win_amd64.whl",
+          "size": 819169,
+          "sha256": "439a0a5a42aa26fd44e770e871684114f2e381bb6b064f18e217b50521b4e93f",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-abi3-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "published": "2026-10-18T19:17:15.944Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.6.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.6.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/8d/fb/30d904e505979169d103afce14a7a91b2bb1c5715412e31ff593c60763fb/endstone_endweave-0.6.0-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "size": 1328629,
+          "sha256": "e6b1da25f9e9d9f5bbd4cf8a20cdda575b2de1a2b5d2915a723954f2adb91be5",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.0-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/9c/08/b5c967458883d39653d873eb2ae10b919a17f74606d8364dda9beff8457d/endstone_endweave-0.6.0-cp311-cp311-win_amd64.whl",
+          "size": 651435,
+          "sha256": "703bab4174933b90eff581a640b9ef31b94e59928f2a576961f6292036ab8a9d",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.0-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/9f/a7/7024e7667e98912692c223d8383f17306f6aa395e0287e91b61e1846ead4/endstone_endweave-0.6.0-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "size": 1323584,
+          "sha256": "71fe827a836e77b33f11aac80b8cd00eafbd1988e09a1ab9cf4fd67fb6107517",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-abi3-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.6.0-cp312-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/d4/bf/9f32e3cf4724f56068cd0eaa5a6471284347093858f5ef3e6c8e6ca7b1a8/endstone_endweave-0.6.0-cp312-abi3-win_amd64.whl",
+          "size": 648627,
+          "sha256": "858227f64341f4347fd18ec5866c98e944536ee94e3887c58a86bc62b2ad4390",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-abi3-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.5.1",
+      "published": "2026-09-15T19:33:17.937Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.5.1/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.5.1-cp310-cp310-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/a0/c9/b2302c825d022b14c9d7419a4275eed0ed298fa3f7538a0d9348add6704c/endstone_endweave-0.5.1-cp310-cp310-manylinux_2_28_x86_64.whl",
+          "size": 997853,
+          "sha256": "8ee90296a782b94fce993bf54b97c5da5a891031bd307c3fe6b7acedf33e47d0",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp310-cp310-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.1-cp310-cp310-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/34/32/648e13a7ca93b573f06876d654543d13e0486157ab7d9379acab96324658/endstone_endweave-0.5.1-cp310-cp310-win_amd64.whl",
+          "size": 503376,
+          "sha256": "b8ad449e91a2e55733873d1de057d74e45aaa83024efaedd1607615a2968d581",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp310-cp310-win_amd64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.1-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/3d/29/59bb88b0449b2e2f7eed83d577bcfe8b635e886dbe5eb9aec758e4b93d89/endstone_endweave-0.5.1-cp311-cp311-manylinux_2_28_x86_64.whl",
+          "size": 998279,
+          "sha256": "bbe98c2e2e9d8e81bbe2738fb076036502812c749a1b3a3aee86a9b8c34137b7",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.1-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/ff/b1/4972abc2d3f4fb59805f4849b22ab1064d528730c8f7ed051cfc90e0c349/endstone_endweave-0.5.1-cp311-cp311-win_amd64.whl",
+          "size": 504086,
+          "sha256": "a72f132230e5b57db85961fbd28e45faf4f94fc63f5de4154a8347e4dc74441e",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.1-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/66/77/472724423fb4710abac1b01bfec25dec1458133f859f87c4de42b01d7578/endstone_endweave-0.5.1-cp312-abi3-manylinux_2_28_x86_64.whl",
+          "size": 993901,
+          "sha256": "3eac84543faaee7bc658a301b1a8ed8b4c147e4eb594065c6e278bbb47596a6c",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-abi3-manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.1-cp312-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/29/57/0925828ed94cae8ce28d05be16aeb9c22130f15709bd9b9e6568342735eb/endstone_endweave-0.5.1-cp312-abi3-win_amd64.whl",
+          "size": 502616,
+          "sha256": "f617dca84d4e624e118221a8eb9d77af73b4114e68dca16609c2652fed10142f",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-abi3-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "published": "2026-09-13T14:24:43.825Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.5.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.5.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/1e/09/40c6de53b17c2b0ff03ffca1ede21129136c2a6a1101f0729e9b86864ac4/endstone_endweave-0.5.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "size": 926634,
+          "sha256": "ec8fea83ba1b0ecd69cfc49c8248fd229ab6332f044ebf0e15e4533072f1e2aa",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.0-cp310-cp310-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/fc/60/8a21d169efae29973818d34f3f64cf9e3e45f7d06fa5517beed49e7514dc/endstone_endweave-0.5.0-cp310-cp310-win_amd64.whl",
+          "size": 502431,
+          "sha256": "45a4e2370dc187acae03c4b6c8418b2fcf87ca45f2b8ba2afe0e8900805abc9c",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp310-cp310-win_amd64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/fe/ec/7e76d796d971345d8a8dd1e2615874ba51fdfe3762c12477117d2b66f85e/endstone_endweave-0.5.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "size": 927251,
+          "sha256": "3d7dd5186f250d72c7e32cad0f1076384ed02f7a9d98bb9a9c9bb003d53f1d9e",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.0-cp311-cp311-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/c6/fc/820adb2b51f8d5ba1770992ffa7faaedde3490d021dcf5079a91b5fef26f/endstone_endweave-0.5.0-cp311-cp311-win_amd64.whl",
+          "size": 503114,
+          "sha256": "5191e100f2977cf349640d8e6f3115e3838afbb8ce3aca2348766b202320817d",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp311-cp311-win_amd64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.0-cp312-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "url": "https://files.pythonhosted.org/packages/90/7f/8b8ccabc6c5bba1f62c57fd8aaf8fcac1f7ffd7da98212af894283c7ba64/endstone_endweave-0.5.0-cp312-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+          "size": 922150,
+          "sha256": "c29bf547663c4d62149a1b8a22b8c84c6cb9b4be650718fe79b4c1735ba4eb0d",
+          "language": "python",
+          "os": "linux",
+          "tag": "cp312-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64"
+        },
+        {
+          "filename": "endstone_endweave-0.5.0-cp312-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/3c/d4/ac1de845c1601b11b728cafaa214271fbad905bdc28c59b87527164d35b4/endstone_endweave-0.5.0-cp312-abi3-win_amd64.whl",
+          "size": 501612,
+          "sha256": "c5adae3976b2231372a4adbdcd5a399cb61216f3799c782f6d282814e17b4369",
+          "language": "python",
+          "os": "windows",
+          "tag": "cp312-abi3-win_amd64"
+        }
+      ]
+    },
+    {
+      "version": "0.4.3",
+      "published": "2026-05-08T18:13:25.966Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.4.3/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.4.3-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/c2/58/4a1c901c9b34af744db3d132776b7bfc7d9fc7e582b79d236009a05c3621/endstone_endweave-0.4.3-py3-none-any.whl",
+          "size": 151059,
+          "sha256": "7866a1d5b83304bbc064e87509cb0622d588b6412e8b9c4ab330cffbce345973",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.2",
+      "published": "2026-05-07T23:13:59.619Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.4.2/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.4.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/aa/f4/621cbcde14f94b3e57226306f9034046227a4ff201aa621aebed44ff4d8f/endstone_endweave-0.4.2-py3-none-any.whl",
+          "size": 143496,
+          "sha256": "c4d0d2ab00c7903e0ca5a9561d8352e8e5f5171830ede76bb942f6c2a502343b",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.1",
+      "published": "2026-05-06T23:31:44.649Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.4.1/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.4.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/be/dd/a11d6a087c4c3641cb8c47261f3f768ff8470c14ba6ce56a5876c75fc636/endstone_endweave-0.4.1-py3-none-any.whl",
+          "size": 140841,
+          "sha256": "54f40ba9755a451072ebcb16885704862b0de03a838ca9a33e680df6ec03a254",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "published": "2026-05-06T22:13:57.179Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.4.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.4.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/8f/bc/db632f67c88bffed818f0dc5e75bfddfeda1d740433c84a830971e2b0839/endstone_endweave-0.4.0-py3-none-any.whl",
+          "size": 139546,
+          "sha256": "b07eb778e5e13b4f04b849eb63febd5eebfa0c5c066b162ef06e41bc8d7afae1",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.3.2",
+      "published": "2026-04-04T15:23:18.641Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.3.2/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.3.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/8b/2a/c10e406175318dbc0128c21913a0d683e1c2cb0e7df64505d5643a2204c3/endstone_endweave-0.3.2-py3-none-any.whl",
+          "size": 127072,
+          "sha256": "e2620b1cccd9bba56ab18724870160d75bde8537e6720d9646214d06bfecf70c",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "published": "2026-03-31T23:19:43.558Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.3.1/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.3.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/e0/7e/6b51d4527189f4bacfbe12a839acb93a54efb16a629797e875ec5e88badc/endstone_endweave-0.3.1-py3-none-any.whl",
+          "size": 123993,
+          "sha256": "895e250f908003bb9af7fc874aedb0e08182a1ffc2b6a0b96a708d94b7bef749",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "published": "2026-03-30T15:10:28.888Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.3.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.3.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/75/f0/4c0098845f789813178eea64451322f26eaf64ca0097b3e9dd415ff93ea3/endstone_endweave-0.3.0-py3-none-any.whl",
+          "size": 117898,
+          "sha256": "117fdf7c1a5181c8e3a04ad31280fc5e5ec365e13be7f3490309501f1528b1e7",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.4",
+      "published": "2026-03-25T16:38:47.456Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.2.4/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.2.4-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/61/48/4d6fee4784097ac9e402eda6e0ed5a0fb52e509bea3487ad9e930e2e4fe9/endstone_endweave-0.2.4-py3-none-any.whl",
+          "size": 53327,
+          "sha256": "d89a9d477d34fcb8b6bb18d7e6625c27791e6f9464df2588adfb07e98f54df7c",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.3",
+      "published": "2026-03-24T19:57:48.495Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.2.3/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.2.3-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/ad/c4/d0cbe03d9cedc0ea2b73f3647a2f2ead82586de6de9c60968fab93a93e15/endstone_endweave-0.2.3-py3-none-any.whl",
+          "size": 53393,
+          "sha256": "960e018fe1424ca13d4cb6d98ff0b400c53632828c025d8fad8d7f34de820a8c",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.2",
+      "published": "2026-03-23T15:06:54.133Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.2.2/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.2.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/51/ef/a996e1572f364b6588da2b1b5f1bfddff2f9517e561d05635445b3ac7723/endstone_endweave-0.2.2-py3-none-any.whl",
+          "size": 51850,
+          "sha256": "3d1456f1b6d23f4097222353e415be5af510ce39893abb4946be82e3a8da5544",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.1",
+      "published": "2026-03-21T20:11:10.518Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.2.1/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.2.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/ab/8c/d52bf797b7b08f58f7c5d2c7ee7f9cd3f37c4f96edc28eace1c176985b54/endstone_endweave-0.2.1-py3-none-any.whl",
+          "size": 51775,
+          "sha256": "801c26ceb9dc6a82989783fa7fb26dc360ceeab08a0406a362d244f905911701",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "published": "2026-03-21T16:01:01.300Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.2.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.2.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/9f/22/e03eea29df748ebf1bdce93de54f98ef7fc2b7ca84cc7faccaeae27667a0/endstone_endweave-0.2.0-py3-none-any.whl",
+          "size": 45093,
+          "sha256": "1b543f689c75a9cc7e4b097fa575813be705c6ea66a110b177036c42f41f10e3",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-03-20T17:12:37.189Z",
+      "url": "https://pypi.org/project/endstone-endweave/0.1.0/",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endweave-0.1.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/ac/83/6fb78dec18e47c396d8b3d99233ad7e2486987244bd3672a4e9eb05dae36/endstone_endweave-0.1.0-py3-none-any.whl",
+          "size": 37313,
+          "sha256": "9c7db1d1f6a8436b14cda1015cacda05b459ff8aaa5b81f62018509a2652223e",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

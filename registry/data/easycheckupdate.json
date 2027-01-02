@@ -1,0 +1,115 @@
+{
+  "plugin": "easycheckupdate",
+  "repositoryId": 1169670555,
+  "repository": "MengHanLOVE1027/endstone-easycheckupdate",
+  "listedRepository": "MengHanLOVE1027/endstone-easycheckupdate",
+  "status": "active",
+  "stars": 1,
+  "license": "AGPL-3.0",
+  "readme": "https://raw.githubusercontent.com/MengHanLOVE1027/endstone-easycheckupdate/main/README.md",
+  "authors": [
+    "MengHanLOVE"
+  ],
+  "versions": [
+    {
+      "version": "0.2.3",
+      "published": "2026-08-12T09:00:12.399Z",
+      "url": "https://pypi.org/project/endstone-easycheckupdate/0.2.3/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easycheckupdate-0.2.3-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/e5/da/9104c8dddde151e858cbf0daf81116d70ed2bf7016040c4e3754cfd2eea2/endstone_easycheckupdate-0.2.3-py3-none-any.whl",
+          "size": 38043,
+          "sha256": "cdabff867d04994b820e760f196978bb382f2653ad44c3c574b3ccd2a14a778a",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.3",
+      "published": "2026-03-01T04:23:27.939Z",
+      "url": "https://pypi.org/project/endstone-easycheckupdate/0.1.3/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easycheckupdate-0.1.3-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/2a/61/cfa6ee8bd085230f7c153b0850e73a71a588ac044e473d2e0d68b8bd8150/endstone_easycheckupdate-0.1.3-py3-none-any.whl",
+          "size": 17449,
+          "sha256": "bae622320c8f48a7252633e08d47e90f0ed90f8fb264548b45ea1af836ee364f",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.2",
+      "published": "2026-03-01T03:23:01.073Z",
+      "url": "https://pypi.org/project/endstone-easycheckupdate/0.1.2/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easycheckupdate-0.1.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/0a/4a/3aa01e8a7c2e0ef278fae1fa357167da55865e017c7a46320a8f64f9f45f/endstone_easycheckupdate-0.1.2-py3-none-any.whl",
+          "size": 17502,
+          "sha256": "4923daf049f3b05a7fc1737a88ab5300096717d74302c09d4527bfde9f61a7fe",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "published": "2026-03-01T03:18:06.693Z",
+      "url": "https://pypi.org/project/endstone-easycheckupdate/0.1.1/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easycheckupdate-0.1.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/e1/d8/4eb3d2309bc3850860ad675181e5634f36e168a22f7bb0bf54d3b758291c/endstone_easycheckupdate-0.1.1-py3-none-any.whl",
+          "size": 17461,
+          "sha256": "5a74d89f82b4f39f91b1c78cb39504cf65828b021efa6e3e975b4dc2126c7497",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-03-01T02:58:38.914Z",
+      "url": "https://pypi.org/project/endstone-easycheckupdate/0.1.0/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easycheckupdate-0.1.0-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/a8/56/a52633eef33db797b8915da85e46e55ad895c46e97835f20bc4096abfc7d/endstone_easycheckupdate-0.1.0-py3-none-any.whl",
+          "size": 16908,
+          "sha256": "dd8a94f848d783b62422cd3d389d2fddd1519fb4bf4c493c73f4916fc63d9ee7",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

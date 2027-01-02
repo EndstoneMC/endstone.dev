@@ -1,0 +1,133 @@
+{
+  "plugin": "uland",
+  "repositoryId": 914358253,
+  "repository": "U-Blocks/ULand_2D_Light",
+  "listedRepository": "U-Blocks/ULand_2D_Light",
+  "status": "active",
+  "stars": 4,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/U-Blocks/ULand_2D_Light/250827/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "250827",
+      "published": "2025-08-29T09:38:18.000Z",
+      "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/tag/250827",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_uland-250827-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/download/250827/endstone_uland-250827-py2.py3-none-any.whl",
+          "size": 19980,
+          "sha256": "f0a0d5f4147db663e37432499460b92f035239174f013e08f464c68f45dcaacc",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250406",
+      "published": "2025-04-07T13:13:51.000Z",
+      "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/tag/250406",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_uland-250406-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/download/250406/endstone_uland-250406-py2.py3-none-any.whl",
+          "size": 20881,
+          "sha256": "b3e0cb1b1447c81bf08209d65177a67e800a8851546d785271e3ab6af1e82561",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250221",
+      "published": "2025-02-28T05:44:17.000Z",
+      "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/tag/250221",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_uland-250221-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/download/250221/endstone_uland-250221-py2.py3-none-any.whl",
+          "size": 16842,
+          "sha256": "b5480c7a64fadb14d5ee223e363088a5dba919ed25536484cba8e8512e8e6c49",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250126",
+      "published": "2025-01-26T18:54:48.000Z",
+      "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/tag/250127",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_uland-250126-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/download/250127/endstone_uland-250126-py2.py3-none-any.whl",
+          "size": 16907,
+          "sha256": "a11a5ba8388e8832cb63f2a686a76c1d5009c2c38c18662fec485c08fc8d07fd",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250113",
+      "published": "2025-01-13T17:18:26.000Z",
+      "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/tag/250113",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_uland-250113-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/download/250113/endstone_uland-250113-py2.py3-none-any.whl",
+          "size": 16358,
+          "sha256": "e15f98fe562e05f7697f9bd0a55eca99fdc82a7a27a015fe2e9b49d0a58d4985",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250110",
+      "published": "2025-01-10T11:22:28.000Z",
+      "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/tag/250110",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_uland-250110-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/ULand_2D_Light/releases/download/250110/endstone_uland-250110-py2.py3-none-any.whl",
+          "size": 16358,
+          "sha256": "21e4aef2f29a63d28d78933c43c01d5fde3093f110627a807a7939c0edd3003a",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

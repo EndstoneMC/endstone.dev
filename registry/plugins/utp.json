@@ -1,0 +1,9 @@
+{
+  "id": "24d639f4-e759-4cc3-a29c-ad1c0686a85e",
+  "name": "UTP",
+  "description": "A de-commanded teleportation collection plugin for EndstoneMC.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "U-Blocks/UTP"
+}

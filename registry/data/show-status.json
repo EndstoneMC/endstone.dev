@@ -1,0 +1,193 @@
+{
+  "plugin": "show_status",
+  "repositoryId": 1370256320,
+  "repository": "ReallocAll/endstone-show-status",
+  "listedRepository": "ReallocAll/endstone-show-status",
+  "status": "active",
+  "stars": 1,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-show-status/v0.3.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "0.3.0",
+      "published": "2026-11-05T16:13:11.000Z",
+      "url": "https://github.com/ReallocAll/endstone-show-status/releases/tag/v0.3.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_show_status-0.3.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-show-status/releases/download/v0.3.0/endstone_show_status-0.3.0-py3-none-any.whl",
+          "size": 20137,
+          "sha256": "868d85a0791e571ec8e4244ca76d09d89f47190099136a5fdf73c0626fb0d2c5",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.7",
+      "published": "2026-10-22T05:26:57.000Z",
+      "url": "https://github.com/ReallocAll/endstone-show-status/releases/tag/v0.2.7",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_show_status-0.2.7-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-show-status/releases/download/v0.2.7/endstone_show_status-0.2.7-py3-none-any.whl",
+          "size": 49470,
+          "sha256": "317ef239afa700f1484ef05866e800166b44d0dac4fd3199167c9e439633e18d",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.6",
+      "published": "2026-10-14T05:00:24.000Z",
+      "url": "https://github.com/ReallocAll/endstone-show-status/releases/tag/v0.2.6",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_show_status-0.2.6-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-show-status/releases/download/v0.2.6/endstone_show_status-0.2.6-py3-none-any.whl",
+          "size": 48216,
+          "sha256": "9446fcb094b6ffddd6f86bf50be69b220581f5b74c5d178f4cb673ccfcefacc0",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.5",
+      "published": "2026-10-01T06:22:53.000Z",
+      "url": "https://github.com/ReallocAll/endstone-show-status/releases/tag/v0.2.5",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_show_status-0.2.5-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-show-status/releases/download/v0.2.5/endstone_show_status-0.2.5-py3-none-any.whl",
+          "size": 48041,
+          "sha256": "2330a69db0bbea607e4d5a2bba477f6bcd57aff362b156ac02116a4934106f50",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.4",
+      "published": "2026-09-29T18:18:57.000Z",
+      "url": "https://github.com/ReallocAll/endstone-show-status/releases/tag/v0.2.4",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_show_status-0.2.4-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-show-status/releases/download/v0.2.4/endstone_show_status-0.2.4-py3-none-any.whl",
+          "size": 48046,
+          "sha256": "90a3630aad8de7cd45099bc84778539cb3f5d51786612f7c2bf936879dbc1686",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.3",
+      "published": "2026-09-29T18:05:36.000Z",
+      "url": "https://github.com/ReallocAll/endstone-show-status/releases/tag/v0.2.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_show_status-0.2.3-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-show-status/releases/download/v0.2.3/endstone_show_status-0.2.3-py3-none-any.whl",
+          "size": 47813,
+          "sha256": "3f2f3b4498805e04c8721894f87323b1add78f11886eebdfac97ab2da09d6790",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.2",
+      "published": "2026-09-25T14:03:14.000Z",
+      "url": "https://github.com/ReallocAll/endstone-show-status/releases/tag/v0.2.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_show_status-0.2.2-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-show-status/releases/download/v0.2.2/endstone_show_status-0.2.2-py3-none-any.whl",
+          "size": 47811,
+          "sha256": "1318e20eb436bf383ffc3f5cb7b0774798079949607eb8c8a2e5466851fb08f4",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.1",
+      "published": "2026-09-17T08:41:05.000Z",
+      "url": "https://github.com/ReallocAll/endstone-show-status/releases/tag/v0.2.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": "==0.11.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_show_status-0.2.1-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-show-status/releases/download/v0.2.1/endstone_show_status-0.2.1-py3-none-any.whl",
+          "size": 44643,
+          "sha256": "d2b3d3477d6d8e477ee76fcdec9cdb5633b3130dd8b3926bdab7f2feb48343ca",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "published": "2026-09-14T17:00:14.000Z",
+      "url": "https://github.com/ReallocAll/endstone-show-status/releases/tag/v0.2.0",
+      "apiVersion": "0.12",
+      "requiresEndstone": "<0.13,>=0.12",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_show_status-0.2.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-show-status/releases/download/v0.2.0/endstone_show_status-0.2.0-py3-none-any.whl",
+          "size": 44640,
+          "sha256": "c241da92afd9c3c4026a960584579ab2a5d14e0bafc9fd906f55adf37d5f7208",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

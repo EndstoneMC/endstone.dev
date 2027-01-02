@@ -1,0 +1,10 @@
+{
+  "id": "2f89c715-1fd6-4e2f-98cb-8696f6b9bcdc",
+  "name": "EasyLuckyPillar",
+  "description": "Runs Lucky Pillar matches where players break pillars for random items inside a shrinking border.",
+  "categories": [
+    "minigames"
+  ],
+  "repository": "MengHanLOVE1027/endstone-easyluckypillar",
+  "package": "endstone-easyluckypillar"
+}

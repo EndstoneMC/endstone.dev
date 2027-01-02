@@ -1,0 +1,9 @@
+{
+  "id": "362cbedc-f755-4376-a1e3-ffc303908ec0",
+  "name": "UStatistic",
+  "description": "A simple statistical plugin for EndstoneMC.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "U-Blocks/UStatistic"
+}

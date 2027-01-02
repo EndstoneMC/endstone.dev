@@ -1,0 +1,75 @@
+{
+  "plugin": "vote_us",
+  "repositoryId": 1045565662,
+  "repository": "flxzor/VoteUs",
+  "listedRepository": "flxzor/VoteUs",
+  "status": "active",
+  "stars": 2,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/flxzor/VoteUs/v1.0.0/README.md",
+  "authors": [
+    "flxzor"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "published": "2026-02-03T15:47:16.000Z",
+      "url": "https://github.com/flxzor/VoteUs/releases/tag/v1.0.0",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vote_us-1.0.0-py2.py3-none-any.whl",
+          "url": "https://github.com/flxzor/VoteUs/releases/download/v1.0.0/endstone_vote_us-1.0.0-py2.py3-none-any.whl",
+          "size": 32844,
+          "sha256": "5c5a7a76e5d5053bb34d9cbc74fca3e85ec6299299f8051f0b8a6b98e1d441b4",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "published": "2025-09-01T17:56:02.000Z",
+      "url": "https://github.com/flxzor/VoteUs/releases/tag/v0.2.0",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vote_us-0.2.0-py2.py3-none-any.whl",
+          "url": "https://github.com/flxzor/VoteUs/releases/download/v0.2.0/endstone_vote_us-0.2.0-py2.py3-none-any.whl",
+          "size": 8638,
+          "sha256": "7d1f369386c05653b63f38b4dbc812b2fefeea95842a592db6e798895a342742",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2025-09-01T08:13:54.000Z",
+      "url": "https://github.com/flxzor/VoteUs/releases/tag/v0.1.0",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vote_us-0.1.0-py2.py3-none-any.whl",
+          "url": "https://github.com/flxzor/VoteUs/releases/download/v0.1.0/endstone_vote_us-0.1.0-py2.py3-none-any.whl",
+          "size": 6657,
+          "sha256": "566840ac2e13386f60e9d641a9abb75a081dc22ea50ee9fdd05ca448f1d186ed",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

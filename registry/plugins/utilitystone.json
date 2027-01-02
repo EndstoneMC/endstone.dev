@@ -1,0 +1,11 @@
+{
+  "id": "085af380-a926-45bf-90dd-5388388d4f82",
+  "name": "UtilityStone",
+  "description": "A essentials mod for MCBE-Endstone servers, similar to Paoo's 'Minecraft essentials'.",
+  "categories": [
+    "gameplay",
+    "admin",
+    "chat"
+  ],
+  "repository": "ozorical/UtilityStone"
+}

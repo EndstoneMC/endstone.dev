@@ -1,0 +1,10 @@
+{
+  "id": "3fef024b-067b-4145-bb29-c14c7755c4bf",
+  "name": "StonePerms",
+  "description": "Permissions, groups, tracks, chat formatting, and a web editor for Endstone servers.",
+  "categories": [
+    "admin",
+    "chat"
+  ],
+  "repository": "Daniel-Ric/StonePerms"
+}

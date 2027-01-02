@@ -1,0 +1,193 @@
+{
+  "plugin": "xuidforward",
+  "repositoryId": 1386533973,
+  "repository": "ezchr/xuidforward",
+  "listedRepository": "ezchr/xuidforward",
+  "status": "active",
+  "stars": 5,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/ezchr/xuidforward/v1.3.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "1.3.0",
+      "published": "2026-12-19T08:12:00.000Z",
+      "url": "https://github.com/ezchr/xuidforward/releases/tag/v1.3.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_xuidforward-1.3.0-py3-none-any.whl",
+          "url": "https://github.com/ezchr/xuidforward/releases/download/v1.3.0/endstone_xuidforward-1.3.0-py3-none-any.whl",
+          "size": 132055,
+          "sha256": "412c92baf2b49b5014b9c07741a8bca223e2b8e831eaab565347248b6aed85eb",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "published": "2026-12-13T03:45:06.000Z",
+      "url": "https://github.com/ezchr/xuidforward/releases/tag/v1.2.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_xuidforward-1.2.0-py3-none-any.whl",
+          "url": "https://github.com/ezchr/xuidforward/releases/download/v1.2.0/endstone_xuidforward-1.2.0-py3-none-any.whl",
+          "size": 129876,
+          "sha256": "4fb03490ed587c1afcad305d9e3c60786962e5acd7c385493c3a9b842a21e17a",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "published": "2026-11-20T01:40:17.000Z",
+      "url": "https://github.com/ezchr/xuidforward/releases/tag/v1.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_xuidforward-1.1.0-py3-none-any.whl",
+          "url": "https://github.com/ezchr/xuidforward/releases/download/v1.1.0/endstone_xuidforward-1.1.0-py3-none-any.whl",
+          "size": 127535,
+          "sha256": "11bd08d340051bf344a28e35bf25eab48402b6bc5d03cb3cee710401af8f242e",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "published": "2026-11-06T05:12:01.000Z",
+      "url": "https://github.com/ezchr/xuidforward/releases/tag/v1.0.7",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_xuidforward-1.0.7-py3-none-any.whl",
+          "url": "https://github.com/ezchr/xuidforward/releases/download/v1.0.7/endstone_xuidforward-1.0.7-py3-none-any.whl",
+          "size": 15537,
+          "sha256": "2268e464bcddf8c668eda7e984bb5aab953ef93d3cb43e90fb9809f43afb244e",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "published": "2026-11-05T18:35:35.000Z",
+      "url": "https://github.com/ezchr/xuidforward/releases/tag/v1.0.6",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_xuidforward-1.0.6-py3-none-any.whl",
+          "url": "https://github.com/ezchr/xuidforward/releases/download/v1.0.6/endstone_xuidforward-1.0.6-py3-none-any.whl",
+          "size": 15486,
+          "sha256": "c0fc6acbeb773abc8015e55e75c4b491298c37a6c710da9a08635507814c36d5",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.5",
+      "published": "2026-11-05T10:08:48.000Z",
+      "url": "https://github.com/ezchr/xuidforward/releases/tag/v1.0.5",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_xuidforward-1.0.5-py3-none-any.whl",
+          "url": "https://github.com/ezchr/xuidforward/releases/download/v1.0.5/endstone_xuidforward-1.0.5-py3-none-any.whl",
+          "size": 15414,
+          "sha256": "b7bbec8fbb4a90f802e35c8e87239bec18cceeab759326407f684d76541e4bf5",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.4",
+      "published": "2026-11-05T06:53:30.000Z",
+      "url": "https://github.com/ezchr/xuidforward/releases/tag/v1.0.4",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_xuidforward-1.0.4-py3-none-any.whl",
+          "url": "https://github.com/ezchr/xuidforward/releases/download/v1.0.4/endstone_xuidforward-1.0.4-py3-none-any.whl",
+          "size": 13208,
+          "sha256": "4b50665376203bb048e17296cec46788ddfa5df7869641340423ce8ffd2dbbcd",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.2",
+      "published": "2026-09-25T01:23:20.000Z",
+      "url": "https://github.com/ezchr/xuidforward/releases/tag/v1.0.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_xuidforward-1.0.2-py3-none-any.whl",
+          "url": "https://github.com/ezchr/xuidforward/releases/download/v1.0.2/endstone_xuidforward-1.0.2-py3-none-any.whl",
+          "size": 10566,
+          "sha256": "dd1416a46f8eb88899ffdaaa42d8e19f5f289000ac3f77ed805090e6575d9164",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.1",
+      "published": "2026-09-25T01:03:21.000Z",
+      "url": "https://github.com/ezchr/xuidforward/releases/tag/v1.0.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_xuidforward-1.0.1-py3-none-any.whl",
+          "url": "https://github.com/ezchr/xuidforward/releases/download/v1.0.1/endstone_xuidforward-1.0.1-py3-none-any.whl",
+          "size": 10558,
+          "sha256": "3f17d603fba455cee4b101944a6fb6b11ca96c223b0aeb59e6a292a6cc627ff6",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

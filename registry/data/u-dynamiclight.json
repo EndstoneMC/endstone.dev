@@ -1,0 +1,133 @@
+{
+  "plugin": "u_dynamic_light",
+  "repositoryId": 966071116,
+  "repository": "U-Blocks/U_DynamicLight",
+  "listedRepository": "U-Blocks/U_DynamicLight",
+  "status": "active",
+  "stars": 10,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/U-Blocks/U_DynamicLight/260522/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "260522",
+      "published": "2026-05-22T09:16:39.000Z",
+      "url": "https://github.com/U-Blocks/U_DynamicLight/releases/tag/260522",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_u_dynamic_light-260522-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/U_DynamicLight/releases/download/260522/endstone_u_dynamic_light-260522-py2.py3-none-any.whl",
+          "size": 10556,
+          "sha256": "ea6cd60187a99ac6fcedfc710bc43d772e177dc483691bd6b558f3eebd7b603e",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "251221",
+      "published": "2025-12-21T12:41:54.000Z",
+      "url": "https://github.com/U-Blocks/U_DynamicLight/releases/tag/251221",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_u_dynamic_light-251221-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/U_DynamicLight/releases/download/251221/endstone_u_dynamic_light-251221-py2.py3-none-any.whl",
+          "size": 10694,
+          "sha256": "21e76fff1a2b8d5b5231825e0b5417eebae991ab573270599018dfe2608c9374",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250813",
+      "published": "2025-08-16T17:16:00.000Z",
+      "url": "https://github.com/U-Blocks/U_DynamicLight/releases/tag/250813",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_u_dynamic_light-250813-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/U_DynamicLight/releases/download/250813/endstone_u_dynamic_light-250813-py2.py3-none-any.whl",
+          "size": 10553,
+          "sha256": "7e0b158634766212ddf3860fbbcae98e8cdbd409c5e15291eb3afc87ebb0fe4f",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250619",
+      "published": "2025-06-19T08:54:46.000Z",
+      "url": "https://github.com/U-Blocks/U_DynamicLight/releases/tag/250619",
+      "apiVersion": "0.7",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_u_dynamic_light-250619-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/U_DynamicLight/releases/download/250619/endstone_u_dynamic_light-250619-py2.py3-none-any.whl",
+          "size": 9797,
+          "sha256": "ffd267c4cb5935911fc7f6c79cbde71499fe1de13c8d1f5a84e1906e2f611a00",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250415",
+      "published": "2025-04-15T10:43:27.000Z",
+      "url": "https://github.com/U-Blocks/U_DynamicLight/releases/tag/250415",
+      "apiVersion": "0.7",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_u_dynamic_light-250415-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/U_DynamicLight/releases/download/250415/endstone_u_dynamic_light-250415-py2.py3-none-any.whl",
+          "size": 9581,
+          "sha256": "83f70cc5e5beea2214fb1d6bd4d0ac512e57a041d8cc566e250760b7b130a939",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250414",
+      "published": "2025-04-14T14:06:40.000Z",
+      "url": "https://github.com/U-Blocks/U_DynamicLight/releases/tag/250414",
+      "apiVersion": "0.7",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_u_dynamic_light-250414-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/U_DynamicLight/releases/download/250414/endstone_u_dynamic_light-250414-py2.py3-none-any.whl",
+          "size": 4789,
+          "sha256": "28dddae7c40c4dc4fb705ae883c7d398cecc4bcec8900ff915fbace7e914d1e2",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

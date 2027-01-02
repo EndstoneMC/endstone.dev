@@ -1,0 +1,73 @@
+{
+  "plugin": "umoney",
+  "repositoryId": 942116085,
+  "repository": "U-Blocks/UMoney",
+  "listedRepository": "U-Blocks/UMoney",
+  "status": "active",
+  "stars": 7,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/U-Blocks/UMoney/251220/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "251220",
+      "published": "2025-12-28T14:27:20.000Z",
+      "url": "https://github.com/U-Blocks/UMoney/releases/tag/251220",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_umoney-251220-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UMoney/releases/download/251220/endstone_umoney-251220-py2.py3-none-any.whl",
+          "size": 11711,
+          "sha256": "6549358eddcd5c45cf8d07aa6e2876850032e7e34e69b94bc0ed408d765ddf75",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250408",
+      "published": "2025-04-08T13:13:40.000Z",
+      "url": "https://github.com/U-Blocks/UMoney/releases/tag/250408",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_umoney-250408-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UMoney/releases/download/250408/endstone_umoney-250408-py2.py3-none-any.whl",
+          "size": 11415,
+          "sha256": "c948571eb02b8d3b9b6378c2a9c3a20251da48145f7b276ca5d87f2b0567a2af",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "250321",
+      "published": "2025-03-23T15:57:01.000Z",
+      "url": "https://github.com/U-Blocks/UMoney/releases/tag/250321",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_umoney-250321-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UMoney/releases/download/250321/endstone_umoney-250321-py2.py3-none-any.whl",
+          "size": 5182,
+          "sha256": "a95fc68c5d6deafd14af6970a7983a54a9dd8e7a208440425774ef38b6ab8410",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

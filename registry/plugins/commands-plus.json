@@ -1,0 +1,9 @@
+{
+  "id": "b39c8013-cbe7-42cb-b1b1-7ace38c1b51b",
+  "name": "Commands Plus",
+  "description": "A simple endstone plugin for BDS that adds a few commands.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "RWRmrfrog/commands_plus"
+}

@@ -1,0 +1,215 @@
+{
+  "plugin": "broadcaster",
+  "repositoryId": 1241080601,
+  "repository": "TheNINJALLO/endstone-broadcaster",
+  "listedRepository": "TheNINJALLO/endstone-broadcaster",
+  "status": "active",
+  "stars": 3,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/TheNINJALLO/endstone-broadcaster/v1.1.4/README.md",
+  "authors": [
+    "TheN1NJ4LL0"
+  ],
+  "versions": [
+    {
+      "version": "1.1.4",
+      "published": "2026-12-13T23:45:35.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.1.4",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.17",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.1.4-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.1.4/endstone_broadcaster-1.1.4-py3-none-any.whl",
+          "size": 19279,
+          "sha256": "c1641fdd61a1a1320ff7f57fe4d77dfe5f0f5a5c94ecdbbdfad3e0b01e99a5b9",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.1.3",
+      "published": "2026-11-17T00:17:22.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.1.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.16",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.1.3-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.1.3/endstone_broadcaster-1.1.3-py3-none-any.whl",
+          "size": 18309,
+          "sha256": "3d9e77e8b81d6a112fd3e1d6fc51fef406ff9f3b5cb4659461221c42ab0b8e09",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.1.2",
+      "published": "2026-11-01T16:17:17.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.1.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.9",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.1.2-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.1.2/endstone_broadcaster-1.1.2-py3-none-any.whl",
+          "size": 18151,
+          "sha256": "0af61158f21c5219ffe55c93a664c740995b0f0432f29f97e9af8130f10c2b92",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.1.1",
+      "published": "2026-10-28T01:52:29.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.1.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.9",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.1.1-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.1.1/endstone_broadcaster-1.1.1-py3-none-any.whl",
+          "size": 16026,
+          "sha256": "664f979f624ae2f6c1a3b87a0fd919cef2b7ab8950c1f09e200c76c6f61b1564",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "published": "2026-10-28T01:18:52.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.9",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.1.0-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.1.0/endstone_broadcaster-1.1.0-py3-none-any.whl",
+          "size": 13143,
+          "sha256": "a1a03b88f51b4aea2c886a467f60c0f8f44dacf4eaae0b44487437336c77cdb8",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.9",
+      "published": "2026-08-17T21:39:34.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.0.9",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.9",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.0.9-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.0.9/endstone_broadcaster-1.0.9-py3-none-any.whl",
+          "size": 9630,
+          "sha256": "6b88291450d3d99083ddb151cd109f31da2eee14644ce74c697335478c958505",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.8",
+      "published": "2026-08-07T21:38:02.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.0.8",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.8",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.0.8-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.0.8/endstone_broadcaster-1.0.8-py3-none-any.whl",
+          "size": 9224,
+          "sha256": "9a05349dcd280e8a55df0e2d30d7619c7963c577b5831c8acae798a0fc45330a",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.7",
+      "published": "2026-07-20T01:39:21.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.0.7",
+      "apiVersion": "0.5",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.0.7-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.0.7/endstone_broadcaster-1.0.7-py3-none-any.whl",
+          "size": 8221,
+          "sha256": "7f7c056112cd83628f2c563766c90e1078c96c627aab27e8f9ade390e81b08b6",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.6",
+      "published": "2026-05-17T20:44:34.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.0.6",
+      "apiVersion": "0.5",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.0.6-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.0.6/endstone_broadcaster-1.0.6-py3-none-any.whl",
+          "size": 7714,
+          "sha256": "15d4f3ad59b5cb1ab8533d4129f0c7a7208c666057b9b5a766b569d73dfecd7e",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "published": "2026-05-16T23:52:34.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/tag/v1.0.3",
+      "apiVersion": "0.5",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_broadcaster-1.0.3-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-broadcaster/releases/download/v1.0.3/endstone_broadcaster-1.0.3-py3-none-any.whl",
+          "size": 4703,
+          "sha256": "d3e90a4ff3d1c78d6724ffe637b71bcf07d198dc56471109109800dceeb23705",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

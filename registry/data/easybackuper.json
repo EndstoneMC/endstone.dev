@@ -1,0 +1,195 @@
+{
+  "plugin": "easybackuper",
+  "repositoryId": 899567081,
+  "repository": "MengHanLOVE1027/endstone-easybackuper",
+  "listedRepository": "MengHanLOVE1027/endstone-easybackuper",
+  "status": "active",
+  "stars": 7,
+  "license": "AGPL-3.0",
+  "readme": "https://raw.githubusercontent.com/MengHanLOVE1027/endstone-easybackuper/main/README.md",
+  "authors": [
+    "MengHanLOVE"
+  ],
+  "versions": [
+    {
+      "version": "0.4.6",
+      "published": "2026-08-29T04:49:13.230Z",
+      "url": "https://pypi.org/project/endstone-easybackuper/0.4.6/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easybackuper-0.4.6-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/49/9c/076c203d702ebc124dab699872c53cca403612e2b47d39bbedea5580055f/endstone_easybackuper-0.4.6-py3-none-any.whl",
+          "size": 47873,
+          "sha256": "97c4d4037b2f16e55e985ca272e34a75e115c9797c9845ab2d2f6ab3e15b5dab",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.5",
+      "published": "2026-08-11T17:30:01.855Z",
+      "url": "https://pypi.org/project/endstone-easybackuper/0.4.5/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easybackuper-0.4.5-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/26/f8/91e6188320659420b86a6a843cdc3f6d80132af7f04277e6f465ae40e60c/endstone_easybackuper-0.4.5-py3-none-any.whl",
+          "size": 45359,
+          "sha256": "0a7dd5e1f2366a1c9a63a30dd8fea584abfc1586b112ac0fbb67984c0ceb4d3b",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.4",
+      "published": "2026-03-01T03:58:58.454Z",
+      "url": "https://pypi.org/project/endstone-easybackuper/0.4.4/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easybackuper-0.4.4-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/9a/45/bcc687481871c8c1d9ae8709526f4a1c1b48b6df1846ff4e172f84d968e1/endstone_easybackuper-0.4.4-py3-none-any.whl",
+          "size": 44881,
+          "sha256": "5bae464a11e4cc183fbb08e21593d044e2feec76198a47b4df8c633558b77613",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.3.4",
+      "published": "2026-02-28T14:53:58.443Z",
+      "url": "https://pypi.org/project/endstone-easybackuper/0.4.3.4/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easybackuper-0.4.3.4-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/ec/fb/a25d639de83d641e9aa3a32c86bcd29faffc53b05d1bb8311ed4fdc10358/endstone_easybackuper-0.4.3.4-py3-none-any.whl",
+          "size": 44789,
+          "sha256": "2d00ffaceb9032d170ae5ec7beed09a70475c0e9f73c640b066aadc940653e22",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.3.3",
+      "published": "2026-02-03T03:58:50.379Z",
+      "url": "https://pypi.org/project/endstone-easybackuper/0.4.3.3/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easybackuper-0.4.3.3-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/1d/82/1cfd40817a34c6eb53d7c52d6a05ea969d5d7df748705d00a9ba4f2d1e78/endstone_easybackuper-0.4.3.3-py3-none-any.whl",
+          "size": 40180,
+          "sha256": "21b41a08436d1cd3fe2668b2103b50f55dfd96ce9024826b565d6abdea95f003",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.3.2",
+      "published": "2026-02-03T03:52:28.291Z",
+      "url": "https://pypi.org/project/endstone-easybackuper/0.4.3.2/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easybackuper-0.4.3.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/73/22/b8f431e5da3730f9ffeeb6d8eb3dc7bfe14787d6ab860b777164770769e5/endstone_easybackuper-0.4.3.2-py3-none-any.whl",
+          "size": 40165,
+          "sha256": "e34fd9180b463b2b5a0a76ac9d538dbd22e28a55b94ea7239dfd9a09cc1c32e0",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.3.1",
+      "published": "2026-02-03T02:59:27.594Z",
+      "url": "https://pypi.org/project/endstone-easybackuper/0.4.3.1/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easybackuper-0.4.3.1-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/91/90/c18f33108e217adc0b8a8793758d5b95d6c2e17d3561493409f5f63e1254/endstone_easybackuper-0.4.3.1-py3-none-any.whl",
+          "size": 40145,
+          "sha256": "1c6a29b0b521679406519e7a13978224e872a872584f5bf4a318c91841c556c7",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.2",
+      "published": "2026-02-02T10:23:05.895Z",
+      "url": "https://pypi.org/project/endstone-easybackuper/0.4.2/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.8",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easybackuper-0.4.2-py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/2d/3e/cfac37fb4072fd7263e4d7df5b3a771a1a9e80395cc815e4062785d960b1/endstone_easybackuper-0.4.2-py3-none-any.whl",
+          "size": 51270,
+          "sha256": "ab0f5144de006e8e91915ccf2caa02d52866c2f81530f2d8038d7e0b7af91a73",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.1",
+      "published": "2026-01-25T14:43:29.971Z",
+      "url": "https://pypi.org/project/endstone-easybackuper/0.4.1/",
+      "apiVersion": "0.5",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_easybackuper-0.4.1-py2.py3-none-any.whl",
+          "url": "https://files.pythonhosted.org/packages/6f/b2/ed18072b45c46707075e595312cc7f2efd7ffe56a8fe8857baaea03eb5d9/endstone_easybackuper-0.4.1-py2.py3-none-any.whl",
+          "size": 46241,
+          "sha256": "39cfcbd364a12ac02b0446598c6dda83e122a38490216b971d5f3b85fccb89cf",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

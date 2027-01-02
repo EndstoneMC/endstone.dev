@@ -1,0 +1,35 @@
+{
+  "plugin": "commands_plus",
+  "repositoryId": 1320296981,
+  "repository": "RWRmrfrog/commands_plus",
+  "listedRepository": "RWRmrfrog/commands_plus",
+  "status": "active",
+  "stars": 2,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/RWRmrfrog/commands_plus/1.0.0/README.md",
+  "authors": [
+    "RWRmrfrog"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "published": "2026-08-02T15:25:46.000Z",
+      "url": "https://github.com/RWRmrfrog/commands_plus/releases/tag/1.0.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_commands_plus-1.0.0-py3-none-any.whl",
+          "url": "https://github.com/RWRmrfrog/commands_plus/releases/download/1.0.0/endstone_commands_plus-1.0.0-py3-none-any.whl",
+          "size": 7694,
+          "sha256": "2205741d0d242fcaa63e0259997586138f2c1cde171c0689aebe93c9fc8b4196",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

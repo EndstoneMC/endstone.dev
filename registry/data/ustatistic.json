@@ -1,0 +1,33 @@
+{
+  "plugin": "ustatistic",
+  "repositoryId": 1123609716,
+  "repository": "U-Blocks/UStatistic",
+  "listedRepository": "U-Blocks/UStatistic",
+  "status": "active",
+  "stars": 3,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/U-Blocks/UStatistic/251220/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "251220",
+      "published": "2025-12-27T08:51:49.000Z",
+      "url": "https://github.com/U-Blocks/UStatistic/releases/tag/251220",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ustatistic-251220-py2.py3-none-any.whl",
+          "url": "https://github.com/U-Blocks/UStatistic/releases/download/251220/endstone_ustatistic-251220-py2.py3-none-any.whl",
+          "size": 5816,
+          "sha256": "6d8173167284d93de3b713a7cda6e58608a3e7ebc93d8540ba163bf217946b77",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

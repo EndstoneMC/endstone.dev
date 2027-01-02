@@ -1,0 +1,10 @@
+{
+  "id": "081d8274-0210-4dd0-9257-5e360734c756",
+  "name": "EasyCheckUpdate",
+  "description": "Checks the installed plugins for updates and can download them.",
+  "categories": [
+    "admin"
+  ],
+  "repository": "MengHanLOVE1027/endstone-easycheckupdate",
+  "package": "endstone-easycheckupdate"
+}

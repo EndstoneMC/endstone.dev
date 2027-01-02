@@ -1,0 +1,55 @@
+{
+  "plugin": "chunkize",
+  "repositoryId": 1267879083,
+  "repository": "ozorical/Chunkize",
+  "listedRepository": "ozorical/Chunkize",
+  "status": "active",
+  "stars": 10,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/ozorical/Chunkize/v2.0.0/README.md",
+  "authors": [
+    "ozz"
+  ],
+  "versions": [
+    {
+      "version": "2.0.0",
+      "published": "2026-12-15T03:10:13.000Z",
+      "url": "https://github.com/ozorical/Chunkize/releases/tag/v2.0.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11.17",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_chunkize-2.0.0-py3-none-any.whl",
+          "url": "https://github.com/ozorical/Chunkize/releases/download/v2.0.0/endstone_chunkize-2.0.0-py3-none-any.whl",
+          "size": 25880,
+          "sha256": "7a99ce97d5b781f72091389f764da971adf73a54cddb6df348eca128eb5fb1a3",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "published": "2026-08-19T14:40:57.000Z",
+      "url": "https://github.com/ozorical/Chunkize/releases/tag/v1.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_chunkize-1.1.0-py3-none-any.whl",
+          "url": "https://github.com/ozorical/Chunkize/releases/download/v1.1.0/endstone_chunkize-1.1.0-py3-none-any.whl",
+          "size": 19110,
+          "sha256": "1c33740d5a1eb7aa3a463a9c732c614b32bcf5ef1aabdec2b69dc0e850c8822b",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}
