@@ -7,6 +7,7 @@
     "build": "pnpm build:pre && next build && node scripts/build.mjs",
     "build:pre": "node scripts/pre-build.mjs",
     "dev": "pnpm build:pre && next dev",
+    "plugins:sync": "node scripts/plugins/sync.mjs",
     "start": "serve out",
     "types:check": "next typegen && tsc --noEmit"
   },
@@ -28,6 +29,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@renovatebot/pep440": "6.0.1",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/hast": "^3.0.5",
     "@types/mdast": "^4.0.4",
@@ -36,6 +38,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "fast-xml-parser": "5.12.2",
+    "fflate": "0.8.4",
     "postcss": "^8.5.34",
     "serve": "^14.2.8",
     "tailwindcss": "^4.3.5",
