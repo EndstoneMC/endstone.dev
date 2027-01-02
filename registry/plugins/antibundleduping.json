@@ -3,7 +3,7 @@
   "name": "AntiBundleDuping",
   "description": "Plugin for Endstone that fixes Bundle duping.",
   "categories": [
-    "admin"
+    "protection"
   ],
   "repository": "MakiTazo/AntiBundleDuping"
 }

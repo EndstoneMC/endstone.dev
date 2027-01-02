@@ -3,7 +3,8 @@
   "name": "Spark",
   "description": "Samples what uses server tick time and shows the call stacks in the spark web viewer.",
   "categories": [
-    "performance"
+    "admin_tools",
+    "dev_tools"
   ],
   "repository": "EndstoneMC/spark",
   "owner": "EndstoneMC"

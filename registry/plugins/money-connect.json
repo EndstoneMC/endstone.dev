@@ -3,8 +3,8 @@
   "name": "Money Connect",
   "description": "Unify the interfaces of various economy plugins for Endstone, provide unified calls, and support C++.",
   "categories": [
-    "developer",
-    "integration"
+    "dev_tools",
+    "economy"
   ],
   "repository": "yuhangle/endstone-money-connect"
 }

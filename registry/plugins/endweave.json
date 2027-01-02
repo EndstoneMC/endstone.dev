@@ -3,7 +3,7 @@
   "name": "Endweave",
   "description": "Translates packets so clients on a different Bedrock protocol version can join the server.",
   "categories": [
-    "networking"
+    "misc"
   ],
   "repository": "EndstoneMC/endweave",
   "package": "endstone-endweave",

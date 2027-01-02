@@ -3,7 +3,8 @@
   "name": "Polygons",
   "description": "Polygons - a territory protection system for Endstone & LeviLamina.",
   "categories": [
-    "gameplay"
+    "protection",
+    "world_management"
   ],
   "repository": "MipaSenpai/Polygons"
 }

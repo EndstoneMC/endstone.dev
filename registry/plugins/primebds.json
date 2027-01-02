@@ -3,7 +3,7 @@
   "name": "PrimeBDS",
   "description": "Adds diagnostics, stability and quality-of-life features to a Bedrock server.",
   "categories": [
-    "admin"
+    "admin_tools"
   ],
   "repository": "PrimeStrat/primebds"
 }

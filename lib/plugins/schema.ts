@@ -14,8 +14,8 @@ export const slugSchema = z
 
 const common = {
   id: z.uuid().describe('Never changes, unlike the name'),
-  name: z.string().trim().min(1).max(40),
-  description: z.string().trim().min(10).max(160).describe('One sentence'),
+  name: z.string().trim().min(1).max(64),
+  description: z.string().trim().min(10).max(255).describe('One sentence'),
   categories: z.array(categorySchema).min(1, 'choose one to three categories').max(3),
 };
 

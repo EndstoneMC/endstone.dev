@@ -3,7 +3,7 @@
   "name": "Mediaplayer Ui",
   "description": "A Python Endstone plugin that provides a form-based GUI for the MediaPlayer C plugin.",
   "categories": [
-    "ui"
+    "misc"
   ],
   "repository": "ReallocAll/endstone-mediaplayer-ui"
 }

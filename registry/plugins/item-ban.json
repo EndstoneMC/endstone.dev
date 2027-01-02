@@ -3,7 +3,7 @@
   "name": "Item Ban",
   "description": "An item banning plugin for Endstone.",
   "categories": [
-    "admin"
+    "admin_tools"
   ],
   "repository": "Kanelucky/endstone-item-ban"
 }

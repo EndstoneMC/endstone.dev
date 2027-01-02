@@ -3,8 +3,8 @@
   "name": "EndKeep",
   "description": "Crash-safe incremental world backup plugin for Endstone.",
   "categories": [
-    "world",
-    "admin"
+    "world_management",
+    "admin_tools"
   ],
   "repository": "ReallocAll/endkeep"
 }

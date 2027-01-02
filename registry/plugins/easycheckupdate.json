@@ -3,7 +3,7 @@
   "name": "EasyCheckUpdate",
   "description": "Checks the installed plugins for updates and can download them.",
   "categories": [
-    "admin"
+    "admin_tools"
   ],
   "repository": "MengHanLOVE1027/endstone-easycheckupdate",
   "package": "endstone-easycheckupdate"

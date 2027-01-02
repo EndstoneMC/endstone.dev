@@ -3,7 +3,8 @@
   "name": "EasyBackuper",
   "description": "Backs up the world while the server keeps running.",
   "categories": [
-    "world"
+    "world_management",
+    "admin_tools"
   ],
   "repository": "MengHanLOVE1027/endstone-easybackuper",
   "package": "endstone-easybackuper"

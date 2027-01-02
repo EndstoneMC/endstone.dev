@@ -3,7 +3,7 @@
   "name": "UShop",
   "description": "A powerful shop system plugin for EndstoneMC.",
   "categories": [
-    "gameplay"
+    "economy"
   ],
   "repository": "U-Blocks/UShop"
 }

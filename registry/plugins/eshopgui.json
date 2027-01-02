@@ -3,8 +3,7 @@
   "name": "eShopGUI",
   "description": "Adds shop menus for players to buy and sell items, using the required JWInventoryAPI and JWEconomy plugins.",
   "categories": [
-    "gameplay",
-    "ui"
+    "economy"
   ],
   "repository": "ClickedTran/eShopGUI"
 }

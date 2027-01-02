@@ -3,8 +3,7 @@
   "name": "JustRedeem",
   "description": "A code redemption plugin for Endstone servers.",
   "categories": [
-    "gameplay",
-    "ui"
+    "gameplay"
   ],
   "repository": "flxzor/JustRedeem"
 }

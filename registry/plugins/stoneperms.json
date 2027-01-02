@@ -3,7 +3,7 @@
   "name": "StonePerms",
   "description": "Permissions, groups, tracks, chat formatting, and a web editor for Endstone servers.",
   "categories": [
-    "admin",
+    "admin_tools",
     "chat"
   ],
   "repository": "Daniel-Ric/StonePerms"

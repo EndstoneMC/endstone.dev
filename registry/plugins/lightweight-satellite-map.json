@@ -3,7 +3,7 @@
   "name": "Lightweight Satellite Map",
   "description": "Renders satellite maps with unmined-cli on a schedule and serves them through a built-in web server.",
   "categories": [
-    "world"
+    "misc"
   ],
   "repository": "WMX20081122/Endstone-Lightweight-satellite-map"
 }

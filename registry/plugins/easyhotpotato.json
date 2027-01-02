@@ -3,7 +3,7 @@
   "name": "EasyHotPotato",
   "description": "The Python hot potato plugin based on EndStone.",
   "categories": [
-    "minigames"
+    "games"
   ],
   "repository": "MengHanLOVE1027/endstone-easyhotpotato",
   "package": "endstone-easyhotpotato"

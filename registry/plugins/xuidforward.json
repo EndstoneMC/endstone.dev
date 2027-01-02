@@ -3,7 +3,7 @@
   "name": "xuidforward",
   "description": "Endstone plugin that forces BDS to register the XUID from self-signed logins.",
   "categories": [
-    "networking"
+    "misc"
   ],
   "repository": "ezchr/xuidforward"
 }

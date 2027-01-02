@@ -3,7 +3,8 @@
   "name": "ULand 2D Light",
   "description": "A light 2D land system plugin with rich features for EndstoneMC.",
   "categories": [
-    "gameplay"
+    "protection",
+    "world_management"
   ],
   "repository": "U-Blocks/ULand_2D_Light"
 }

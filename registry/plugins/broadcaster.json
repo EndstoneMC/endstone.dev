@@ -3,8 +3,7 @@
   "name": "Broadcaster",
   "description": "A wrapper plugin for MCXboxBroadcast to broadcast your server to Xbox Live.",
   "categories": [
-    "networking",
-    "integration"
+    "misc"
   ],
   "repository": "TheNINJALLO/endstone-broadcaster"
 }

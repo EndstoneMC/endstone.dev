@@ -3,8 +3,7 @@
   "name": "Show Status",
   "description": "Shows TPS, MSPT and ping on screen, with update intervals each player can set through /showstatus.",
   "categories": [
-    "performance",
-    "ui"
+    "admin_tools"
   ],
   "repository": "ReallocAll/endstone-show-status"
 }

@@ -3,7 +3,7 @@
   "name": "UMoney",
   "description": "A simple economy plugin with rich features for EndstoneMC.",
   "categories": [
-    "gameplay"
+    "economy"
   ],
   "repository": "U-Blocks/UMoney"
 }

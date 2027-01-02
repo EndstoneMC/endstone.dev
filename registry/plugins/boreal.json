@@ -3,8 +3,8 @@
   "name": "Boreal",
   "description": "An Endstone plugin for Technical Minecraft Bedrock Edition.",
   "categories": [
-    "gameplay",
-    "admin"
+    "admin_tools",
+    "gameplay"
   ],
   "repository": "ForestOfLight/Boreal"
 }

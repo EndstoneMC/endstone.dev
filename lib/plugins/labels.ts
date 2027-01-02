@@ -1,14 +1,14 @@
 export const categories = {
-  admin: 'Administration',
+  admin_tools: 'Admin Tools',
   chat: 'Chat',
-  developer: 'Developer tools',
+  dev_tools: 'Developer Tools',
+  economy: 'Economy',
   gameplay: 'Gameplay',
-  integration: 'Integrations',
-  minigames: 'Minigames',
-  networking: 'Networking',
-  performance: 'Performance',
-  ui: 'Menus',
-  world: 'Worlds',
+  games: 'Games',
+  protection: 'Protection',
+  role_playing: 'Role Playing',
+  world_management: 'World Management',
+  misc: 'Miscellaneous',
 } as const;
 
 export type Category = keyof typeof categories;

@@ -3,7 +3,7 @@
   "name": "AntiXray",
   "description": "Prevents X-ray use on servers.",
   "categories": [
-    "admin"
+    "protection"
   ],
   "repository": "MisledWater79/EndstoneAntiXray"
 }
