@@ -148,7 +148,7 @@ function readWheel(bytes, filename) {
     apiVersion: only(attribute('api_version', `["'](\\d+\\.\\d+)["']`)),
     requiresEndstone:
       header('Requires-Dist')
-        .find((line) => /^endstone(?![\w-])/i.test(line))
+        .find((line) => /^endstone(?![\w-])/i.test(line) && !/;.*\bextra\b/.test(line))
         ?.replace(/^endstone\s*|;.*$|[()\s]/gi, '') || null,
     requiresPython: header('Requires-Python')[0] ?? null,
     depends: depends.length > 0 ? [...new Set(depends.flatMap(strings))] : null,

@@ -16,7 +16,7 @@
       "published": "2026-11-04T05:44:34.000Z",
       "url": "https://github.com/Daniel-Ric/StonePerms/releases/tag/v0.9.1",
       "apiVersion": "0.11",
-      "requiresEndstone": "<0.12,>=0.11.15",
+      "requiresEndstone": null,
       "requiresPython": ">=3.11",
       "depends": null,
       "files": [
@@ -36,7 +36,7 @@
       "published": "2026-09-08T14:24:11.000Z",
       "url": "https://github.com/Daniel-Ric/StonePerms/releases/tag/v0.9.0",
       "apiVersion": "0.11",
-      "requiresEndstone": "<0.12,>=0.11",
+      "requiresEndstone": null,
       "requiresPython": ">=3.11",
       "depends": null,
       "files": [
@@ -56,7 +56,7 @@
       "published": "2026-09-01T16:09:56.000Z",
       "url": "https://github.com/Daniel-Ric/StonePerms/releases/tag/v0.8.12",
       "apiVersion": "0.11",
-      "requiresEndstone": "<0.12,>=0.11",
+      "requiresEndstone": null,
       "requiresPython": ">=3.11",
       "depends": null,
       "files": [
@@ -76,7 +76,7 @@
       "published": "2026-09-01T12:52:14.000Z",
       "url": "https://github.com/Daniel-Ric/StonePerms/releases/tag/v0.8.11",
       "apiVersion": "0.11",
-      "requiresEndstone": "<0.12,>=0.11",
+      "requiresEndstone": null,
       "requiresPython": ">=3.11",
       "depends": null,
       "files": [
