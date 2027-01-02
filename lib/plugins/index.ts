@@ -22,11 +22,12 @@ function loadPlugin(slug: string) {
   if (!record || versions.length === 0) return;
 
   const [latest] = versions;
+  const authors = record.authors.filter((author) => author !== entry.name);
   return {
     ...entry,
     ...record,
     slug,
-    authors: record.authors.length > 0 ? record.authors : [record.repository.split('/')[0]],
+    authors: authors.length > 0 ? authors : [record.repository.split('/')[0]],
     checked: status.failed[slug] ?? checked,
     languages: unique(latest.files.map((file) => file.language)),
     systems: (['windows', 'linux'] as const).filter((system) =>
