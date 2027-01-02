@@ -25,6 +25,7 @@ export function loadedBy({ apiVersion, requiresEndstone, files }: StoredVersion)
 
 export function formatEndstone(version: StoredVersion) {
   const versions = loadedBy(version);
-  if (!versions?.length) return null;
+  if (!versions) return null;
+  if (versions.length === 0) return version.apiVersion;
   return versions.length > 1 ? `${versions.at(-1)}–${versions[0]}` : versions[0];
 }
