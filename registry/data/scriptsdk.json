@@ -1,0 +1,175 @@
+{
+  "plugin": "scriptsdk",
+  "repositoryId": 1096347180,
+  "repository": "thedrewen/ScriptSDK",
+  "listedRepository": "thedrewen/ScriptSDK",
+  "status": "active",
+  "stars": 9,
+  "license": "GPL-2.0",
+  "readme": "https://raw.githubusercontent.com/thedrewen/ScriptSDK/v1.9.0/README.md",
+  "authors": [
+    "TheDreWen"
+  ],
+  "versions": [
+    {
+      "version": "1.9.0",
+      "published": "2026-11-25T14:10:01.000Z",
+      "url": "https://github.com/thedrewen/ScriptSDK/releases/tag/v1.9.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_scriptsdk-1.9.0-py2.py3-none-any.whl",
+          "url": "https://github.com/thedrewen/ScriptSDK/releases/download/v1.9.0/endstone_scriptsdk-1.9.0-py2.py3-none-any.whl",
+          "size": 15703,
+          "sha256": "9add6f5871189190e52e4674bca02df439d2fb8e773a830373cf65f512cb8bc9",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.7",
+      "published": "2025-11-17T14:22:59.000Z",
+      "url": "https://github.com/thedrewen/ScriptSDK/releases/tag/v0.0.7",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_scriptsdk-0.0.7-py2.py3-none-any.whl",
+          "url": "https://github.com/thedrewen/ScriptSDK/releases/download/v0.0.7/endstone_scriptsdk-0.0.7-py2.py3-none-any.whl",
+          "size": 12742,
+          "sha256": "dcc5e63b049af64c1023466e79ce77dba8de1f23586f1fe614f86aaffc8c2e71",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.6",
+      "published": "2025-11-17T13:45:14.000Z",
+      "url": "https://github.com/thedrewen/ScriptSDK/releases/tag/v0.0.6",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_scriptsdk-0.0.6-py2.py3-none-any.whl",
+          "url": "https://github.com/thedrewen/ScriptSDK/releases/download/v0.0.6/endstone_scriptsdk-0.0.6-py2.py3-none-any.whl",
+          "size": 12710,
+          "sha256": "abe6dcd9637f0d1a653955ad9b0afe1743dd7038a3e2098046fffe57af75b797",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.5",
+      "published": "2025-11-17T13:34:16.000Z",
+      "url": "https://github.com/thedrewen/ScriptSDK/releases/tag/v0.0.5",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_scriptsdk-0.0.5-py2.py3-none-any.whl",
+          "url": "https://github.com/thedrewen/ScriptSDK/releases/download/v0.0.5/endstone_scriptsdk-0.0.5-py2.py3-none-any.whl",
+          "size": 12690,
+          "sha256": "bb76c2949f37b7c60291e25e915f338ab65a1c2546641f044c3c28211186a258",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.4",
+      "published": "2025-11-17T13:14:07.000Z",
+      "url": "https://github.com/thedrewen/ScriptSDK/releases/tag/v0.0.4",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_scriptsdk-0.0.4-py2.py3-none-any.whl",
+          "url": "https://github.com/thedrewen/ScriptSDK/releases/download/v0.0.4/endstone_scriptsdk-0.0.4-py2.py3-none-any.whl",
+          "size": 12444,
+          "sha256": "c4a48d1df722f6548f41dae72e61c473e7dc5a32508f0e6b481d716d91b1bd95",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.3",
+      "published": "2025-11-17T10:34:28.000Z",
+      "url": "https://github.com/thedrewen/ScriptSDK/releases/tag/v0.0.3",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_scriptsdk-0.0.3-py2.py3-none-any.whl",
+          "url": "https://github.com/thedrewen/ScriptSDK/releases/download/v0.0.3/endstone_scriptsdk-0.0.3-py2.py3-none-any.whl",
+          "size": 12447,
+          "sha256": "dfbda30519c31081b16b6c60f1f07e0213903f1a88fd369e52160a6a7012f57e",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.2",
+      "published": "2025-11-17T09:38:57.000Z",
+      "url": "https://github.com/thedrewen/ScriptSDK/releases/tag/v0.0.2",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_scriptsdk-0.0.2-py2.py3-none-any.whl",
+          "url": "https://github.com/thedrewen/ScriptSDK/releases/download/v0.0.2/endstone_scriptsdk-0.0.2-py2.py3-none-any.whl",
+          "size": 10638,
+          "sha256": "a2384d0d84980ff4aba3a448ddd9518178a1c755e50a2e122c95a1806eeaccd2",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.1",
+      "published": "2025-11-17T09:02:28.000Z",
+      "url": "https://github.com/thedrewen/ScriptSDK/releases/tag/v0.0.1",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_scriptsdk-0.0.1-py2.py3-none-any.whl",
+          "url": "https://github.com/thedrewen/ScriptSDK/releases/download/v0.0.1/endstone_scriptsdk-0.0.1-py2.py3-none-any.whl",
+          "size": 10636,
+          "sha256": "a05cbc899d377cbc57d355dcf67766ca5d8daf8d543e454e1daf277c1f1d3478",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

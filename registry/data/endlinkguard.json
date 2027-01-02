@@ -1,0 +1,113 @@
+{
+  "plugin": "endlinkguard",
+  "repositoryId": 1329902110,
+  "repository": "luibara2/endlinkguard",
+  "listedRepository": "luibara2/endlinkguard",
+  "status": "active",
+  "stars": 0,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/luibara2/endlinkguard/v1.2.1/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "1.2.1",
+      "published": "2026-11-05T02:55:24.000Z",
+      "url": "https://github.com/luibara2/endlinkguard/releases/tag/v1.2.1",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endlinkguard-1.2.1-py3-none-any.whl",
+          "url": "https://github.com/luibara2/endlinkguard/releases/download/v1.2.1/endstone_endlinkguard-1.2.1-py3-none-any.whl",
+          "size": 10338,
+          "sha256": "90eb991cec45827edbd7ef8461a016a047aa3c892d4710b05e356f207134a401",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "published": "2026-10-28T06:32:51.000Z",
+      "url": "https://github.com/luibara2/endlinkguard/releases/tag/v1.2.0",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endlinkguard-1.2.0-py3-none-any.whl",
+          "url": "https://github.com/luibara2/endlinkguard/releases/download/v1.2.0/endstone_endlinkguard-1.2.0-py3-none-any.whl",
+          "size": 10183,
+          "sha256": "dc09fece071f984d8bc99d1bcbcb72c0cb9b8d6a033dd11c5831f7421137c2dd",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "published": "2026-08-19T20:46:02.000Z",
+      "url": "https://github.com/luibara2/endlinkguard/releases/tag/v1.1.0",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endlinkguard-1.1.0-py3-none-any.whl",
+          "url": "https://github.com/luibara2/endlinkguard/releases/download/v1.1.0/endstone_endlinkguard-1.1.0-py3-none-any.whl",
+          "size": 9393,
+          "sha256": "236a022b00ca06c499972e4f9a5c7b65feb566a11a1b709db1f938c1fdcdd717",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.7",
+      "published": "2026-08-17T12:52:59.000Z",
+      "url": "https://github.com/luibara2/endlinkguard/releases/tag/v0.2.0",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endlinkguard-0.1.7-py3-none-any.whl",
+          "url": "https://github.com/luibara2/endlinkguard/releases/download/v0.2.0/endstone_endlinkguard-0.1.7-py3-none-any.whl",
+          "size": 7149,
+          "sha256": "ab14d66e0533d5c624bd9a071e8e30351706cfcdb630ff3ead19fdd3440c0018",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.7",
+      "published": "2026-08-12T20:09:15.000Z",
+      "url": "https://github.com/luibara2/endlinkguard/releases/tag/v0.1.7",
+      "apiVersion": "0.10",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_endlinkguard-0.1.7-py3-none-any.whl",
+          "url": "https://github.com/luibara2/endlinkguard/releases/download/v0.1.7/endstone_endlinkguard-0.1.7-py3-none-any.whl",
+          "size": 7149,
+          "sha256": "ab14d66e0533d5c624bd9a071e8e30351706cfcdb630ff3ead19fdd3440c0018",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

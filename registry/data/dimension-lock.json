@@ -1,0 +1,35 @@
+{
+  "plugin": "dimension_lock",
+  "repositoryId": 1411921632,
+  "repository": "CptRohr/endstone-DimensionLock",
+  "listedRepository": "CptRohr/endstone-DimensionLock",
+  "status": "active",
+  "stars": 1,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/CptRohr/endstone-DimensionLock/Release/README.md",
+  "authors": [
+    "Endstone Dimension Lock"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "published": "2026-10-09T13:57:15.000Z",
+      "url": "https://github.com/CptRohr/endstone-DimensionLock/releases/tag/Release",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_dimension_lock-0.1.0-py3-none-any.whl",
+          "url": "https://github.com/CptRohr/endstone-DimensionLock/releases/download/Release/endstone_dimension_lock-0.1.0-py3-none-any.whl",
+          "size": 9627,
+          "sha256": "eadb79dd43814475cf684fad0694b0e0b0de686f9431a73197b631f6a85752a2",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

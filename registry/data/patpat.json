@@ -1,0 +1,55 @@
+{
+  "plugin": "patpat",
+  "repositoryId": 1425570471,
+  "repository": "fruit-jazz/PatPat-Bedrock",
+  "listedRepository": "fruit-jazz/PatPat-Bedrock",
+  "status": "active",
+  "stars": 2,
+  "license": "LGPL-3.0",
+  "readme": "https://raw.githubusercontent.com/fruit-jazz/PatPat-Bedrock/v1.1.1/README.md",
+  "authors": [
+    "fruit-jazz"
+  ],
+  "versions": [
+    {
+      "version": "1.0.3",
+      "published": "2026-12-20T13:52:22.000Z",
+      "url": "https://github.com/fruit-jazz/PatPat-Bedrock/releases/tag/v1.1.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_patpat-1.0.3-py3-none-any.whl",
+          "url": "https://github.com/fruit-jazz/PatPat-Bedrock/releases/download/v1.1.1/endstone_patpat-1.0.3-py3-none-any.whl",
+          "size": 13136,
+          "sha256": "c9c717fb3409883155ec3ebe9d18acc50c926fac46ce48101a17a2b2c5125a3d",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "published": "2026-12-20T12:10:56.000Z",
+      "url": "https://github.com/fruit-jazz/PatPat-Bedrock/releases/tag/v1.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_patpat-1.0.3-py3-none-any.whl",
+          "url": "https://github.com/fruit-jazz/PatPat-Bedrock/releases/download/v1.1.0/endstone_patpat-1.0.3-py3-none-any.whl",
+          "size": 13136,
+          "sha256": "c9c717fb3409883155ec3ebe9d18acc50c926fac46ce48101a17a2b2c5125a3d",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

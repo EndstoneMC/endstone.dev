@@ -1,0 +1,9 @@
+{
+  "id": "5d289fb4-3a32-4396-92f7-64f2c972f6e5",
+  "name": "Ninj-OS Schematic Cloud",
+  "description": "Shared Endstone schematic cloud library with bounded-memory streaming, MySQL storage, previews, undo, and WorldEdit export.",
+  "categories": [
+    "world_management"
+  ],
+  "repository": "TheNINJALLO/endstone-schematic-cloud"
+}

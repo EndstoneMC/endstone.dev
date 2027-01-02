@@ -1,0 +1,9 @@
+{
+  "id": "bf2c81a8-b4b1-4b35-adee-d921063af43e",
+  "name": "Endstone Status API",
+  "description": "Configurable public read-only HTTP API for Endstone Minecraft Bedrock servers.",
+  "categories": [
+    "dev_tools"
+  ],
+  "repository": "ReallocAll/endstone-status-api"
+}

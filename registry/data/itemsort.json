@@ -1,0 +1,35 @@
+{
+  "plugin": "item_sort",
+  "repositoryId": 1413053769,
+  "repository": "ReallocAll/endstone-item-sort",
+  "listedRepository": "ReallocAll/endstone-item-sort",
+  "status": "active",
+  "stars": 0,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-item-sort/v0.4.0/README.md",
+  "authors": [
+    "ReallocAll"
+  ],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "published": "2026-10-10T13:07:55.000Z",
+      "url": "https://github.com/ReallocAll/endstone-item-sort/releases/tag/v0.4.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_item_sort-0.4.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-item-sort/releases/download/v0.4.0/endstone_item_sort-0.4.0-py3-none-any.whl",
+          "size": 23474,
+          "sha256": "1979d20d40570c48a8502e52e267dc1971681c482a224aea45e0212d55d87ae5",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

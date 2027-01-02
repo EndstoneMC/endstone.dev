@@ -1,0 +1,56 @@
+{
+  "plugin": "sidebar",
+  "repositoryId": 1327147347,
+  "repository": "TheNINJALLO/endstone-sidebar",
+  "listedRepository": "TheNINJALLO/endstone-sidebar",
+  "status": "active",
+  "stars": 2,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/TheNINJALLO/endstone-sidebar/v0.4.4/README.md",
+  "authors": [
+    "daoge_cmd",
+    "Vincent"
+  ],
+  "versions": [
+    {
+      "version": "0.4.4",
+      "published": "2026-08-17T21:40:18.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-sidebar/releases/tag/v0.4.4",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.9",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_sidebar-0.4.4-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-sidebar/releases/download/v0.4.4/endstone_sidebar-0.4.4-py3-none-any.whl",
+          "size": 11758,
+          "sha256": "391310c0fdfe958718bb41b7cb426a06430d2b500ad7869308ca39de75605c68",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.3",
+      "published": "2026-08-07T21:38:18.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-sidebar/releases/tag/v0.4.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.8",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_sidebar-0.4.3-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-sidebar/releases/download/v0.4.3/endstone_sidebar-0.4.3-py3-none-any.whl",
+          "size": 11333,
+          "sha256": "0e7159129192f8bc90ec72372ae828e1d0e83cf6dc01be940fa15080acd5c052",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "d53988f0-b5d3-4800-a356-c16ac1c2e000",
+  "name": "EndstoneKDR",
+  "description": "A lightweight Kill/Death Ratio (KDR) plugin for Minecraft Bedrock Edition servers running Endstone.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "whittte169/EndstoneKDR"
+}

@@ -1,0 +1,115 @@
+{
+  "plugin": "antidupe",
+  "repositoryId": 1413053640,
+  "repository": "ReallocAll/endstone-antidupe",
+  "listedRepository": "ReallocAll/endstone-antidupe",
+  "status": "active",
+  "stars": 4,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-antidupe/v0.2.7/README.md",
+  "authors": [
+    "ReallocAll"
+  ],
+  "versions": [
+    {
+      "version": "0.2.7",
+      "published": "2026-10-28T16:25:42.000Z",
+      "url": "https://github.com/ReallocAll/endstone-antidupe/releases/tag/v0.2.7",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_antidupe-0.2.7-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-antidupe/releases/download/v0.2.7/endstone_antidupe-0.2.7-py3-none-any.whl",
+          "size": 32133,
+          "sha256": "9700957354eee0433780cca5baaee55c0d843a53342203ae9f70a78a00a9b40c",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.6",
+      "published": "2026-10-22T05:26:28.000Z",
+      "url": "https://github.com/ReallocAll/endstone-antidupe/releases/tag/v0.2.6",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_antidupe-0.2.6-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-antidupe/releases/download/v0.2.6/endstone_antidupe-0.2.6-py3-none-any.whl",
+          "size": 32106,
+          "sha256": "7c19b126d6c9356ab35627890f43b2933466e716d77ce4a59de10bb6e62e994e",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.5",
+      "published": "2026-10-18T04:55:16.000Z",
+      "url": "https://github.com/ReallocAll/endstone-antidupe/releases/tag/v0.2.5",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_antidupe-0.2.5-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-antidupe/releases/download/v0.2.5/endstone_antidupe-0.2.5-py3-none-any.whl",
+          "size": 33052,
+          "sha256": "2f02c2006d6a6554707f3c5b7aa0d1faf0e918d677c78dc60a49ff6491895e0d",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.4",
+      "published": "2026-10-17T18:28:58.000Z",
+      "url": "https://github.com/ReallocAll/endstone-antidupe/releases/tag/v0.2.4",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_antidupe-0.2.4-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-antidupe/releases/download/v0.2.4/endstone_antidupe-0.2.4-py3-none-any.whl",
+          "size": 32514,
+          "sha256": "77c4a32bbba5f8c08440bee9eda89ba0629bcf3d0ec4984de216d9f524503aa0",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.3",
+      "published": "2026-10-10T13:09:16.000Z",
+      "url": "https://github.com/ReallocAll/endstone-antidupe/releases/tag/v0.2.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_antidupe-0.2.3-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-antidupe/releases/download/v0.2.3/endstone_antidupe-0.2.3-py3-none-any.whl",
+          "size": 27868,
+          "sha256": "8c0fe947d51e69dd2969b4bd252c591dad331b45099a26d9a531aa804a40b120",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

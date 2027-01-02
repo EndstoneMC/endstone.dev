@@ -1,0 +1,10 @@
+{
+  "id": "8835a698-0cc6-48e3-8841-836b97e8457f",
+  "name": "MXBack",
+  "description": "Logs block changes and rolls back selected areas.",
+  "categories": [
+    "protection",
+    "admin_tools"
+  ],
+  "repository": "gxh6438/MXBack"
+}

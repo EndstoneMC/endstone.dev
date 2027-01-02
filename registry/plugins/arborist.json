@@ -1,0 +1,9 @@
+{
+  "id": "269d0ef3-197c-4bfa-9900-3e7bd0bd3d31",
+  "name": "Arborist",
+  "description": "Automatic crop sowing and tree planting for Endstone servers.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "ReallocAll/endstone-arborist"
+}

@@ -1,0 +1,255 @@
+{
+  "plugin": "ninjos_schematics",
+  "repositoryId": 1357782131,
+  "repository": "TheNINJALLO/endstone-schematic-cloud",
+  "listedRepository": "TheNINJALLO/endstone-schematic-cloud",
+  "status": "active",
+  "stars": 1,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/TheNINJALLO/endstone-schematic-cloud/v1.8.6/README.md",
+  "authors": [
+    "Ninj-OS"
+  ],
+  "versions": [
+    {
+      "version": "1.8.6",
+      "published": "2026-12-17T01:57:25.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.8.6",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.18",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.8.6-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.8.6/endstone_ninjos_schematics-1.8.6-py3-none-any.whl",
+          "size": 154696,
+          "sha256": "b1ad8530c0a878b0ab91ce16a522cf08e5bb9b83ff90a50a2bd346bae3f240d9",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.8.5",
+      "published": "2026-12-13T23:52:24.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.8.5",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.17",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.8.5-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.8.5/endstone_ninjos_schematics-1.8.5-py3-none-any.whl",
+          "size": 154679,
+          "sha256": "6739b9be014f549f3f05299ea75d98c555ef8999c15a81ea7a4cdc4b48e2b567",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.8.4",
+      "published": "2026-12-08T20:36:42.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.8.4",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.16",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.8.4-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.8.4/endstone_ninjos_schematics-1.8.4-py3-none-any.whl",
+          "size": 154557,
+          "sha256": "d5ce95ebeeb7645b6f0dfc51f8776454ed1cd87172ea201d67eefe3fa7177ed2",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.8.3",
+      "published": "2026-11-17T00:18:47.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.8.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11.16",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.8.3-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.8.3/endstone_ninjos_schematics-1.8.3-py3-none-any.whl",
+          "size": 96047,
+          "sha256": "603a9d3816ad1db7e1a5722c375b2ca976cf0929d5180745f9a73dfbe817e2fc",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.8.2",
+      "published": "2026-10-04T00:57:06.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.8.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.8.2-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.8.2/endstone_ninjos_schematics-1.8.2-py3-none-any.whl",
+          "size": 95914,
+          "sha256": "6b73ea24b387f57e7d25ad08040407322e978c0e66cae4d575989ea95e975dd7",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.8.1",
+      "published": "2026-09-20T12:11:27.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.8.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.8.1-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.8.1/endstone_ninjos_schematics-1.8.1-py3-none-any.whl",
+          "size": 95441,
+          "sha256": "dc0e52f87c42c1d7e160ca4b797ceff8fafc319a0244b08cdc709242eb59ac62",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.8.0",
+      "published": "2026-09-19T19:46:08.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.8.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.8.0-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.8.0/endstone_ninjos_schematics-1.8.0-py3-none-any.whl",
+          "size": 94697,
+          "sha256": "278cb723bcfe369a6e9bb361cf91ed993daf49aad666af306523e8b012afe509",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.7.3",
+      "published": "2026-09-13T23:32:51.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.7.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.7.3-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.7.3/endstone_ninjos_schematics-1.7.3-py3-none-any.whl",
+          "size": 91062,
+          "sha256": "01d1991443c761191e9542e4637344499a9826c30dd4820ade58569f0fbea09e",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.7.2",
+      "published": "2026-09-13T23:21:03.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.7.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.7.2-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.7.2/endstone_ninjos_schematics-1.7.2-py3-none-any.whl",
+          "size": 90023,
+          "sha256": "53d5c7fe17cc25a801c1dd05fb9bf2e5cbf63b368cdec2129e1f2489e462cb52",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.7.1",
+      "published": "2026-09-13T22:41:31.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.7.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.7.1-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.7.1/endstone_ninjos_schematics-1.7.1-py3-none-any.whl",
+          "size": 87885,
+          "sha256": "fa6e337c1ef76ade7884780abc94cca2a374e44e7c0c9b1526fd048068ba19e7",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.7.0",
+      "published": "2026-09-05T17:38:35.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.7.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.7.0-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.7.0/endstone_ninjos_schematics-1.7.0-py3-none-any.whl",
+          "size": 86446,
+          "sha256": "9ab3ddc88a8b930e52170a999b44f9a7039e29dbf7a867ba6dd9bd152f228475",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.6.1",
+      "published": "2026-09-05T03:10:20.000Z",
+      "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/tag/v1.6.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_ninjos_schematics-1.6.1-py3-none-any.whl",
+          "url": "https://github.com/TheNINJALLO/endstone-schematic-cloud/releases/download/v1.6.1/endstone_ninjos_schematics-1.6.1-py3-none-any.whl",
+          "size": 75680,
+          "sha256": "99e66c7e4c760c8abb606637e3d9180c593d9165ed5b057bb4322a36b63ca6a8",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

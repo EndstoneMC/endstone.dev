@@ -1,0 +1,9 @@
+{
+  "id": "55e6149c-962e-4f2a-b9ec-fba2a8626f95",
+  "name": "AntiDupe",
+  "description": "Bundle and high-risk container anti-dupe protection for Endstone.",
+  "categories": [
+    "protection"
+  ],
+  "repository": "ReallocAll/endstone-antidupe"
+}

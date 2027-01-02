@@ -1,0 +1,9 @@
+{
+  "id": "43a701fb-8188-47ac-b203-3edc1d7a6b7f",
+  "name": "Endstone Teleport",
+  "description": "Adds homes and teleport requests between players.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "WilliamBossard/Endstone_teleport"
+}

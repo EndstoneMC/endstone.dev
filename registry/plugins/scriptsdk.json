@@ -1,0 +1,9 @@
+{
+  "id": "95f3506c-d1c5-4c56-b859-9be46b605094",
+  "name": "ScriptSDK",
+  "description": "Use certain Endstone features directly in your Bedrock add-ons through a JavaScript API.",
+  "categories": [
+    "dev_tools"
+  ],
+  "repository": "thedrewen/ScriptSDK"
+}

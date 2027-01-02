@@ -1,0 +1,9 @@
+{
+  "id": "0d3785d6-aa88-4c48-af92-1f02385b3285",
+  "name": "Elyzium Local Chat",
+  "description": "Local chat within 50 blocks and global chat with !.",
+  "categories": [
+    "chat"
+  ],
+  "repository": "Maxim6321ua/elyzium-local-chat"
+}

@@ -1,0 +1,55 @@
+{
+  "plugin": "discordlink",
+  "repositoryId": 1375095068,
+  "repository": "GravityGDev/Endstone-DiscordLink",
+  "listedRepository": "GravityGDev/Endstone-DiscordLink",
+  "status": "active",
+  "stars": 0,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/GravityGDev/Endstone-DiscordLink/v2.2.3/README.md",
+  "authors": [
+    "KyroMC"
+  ],
+  "versions": [
+    {
+      "version": "2.2.3",
+      "published": "2026-09-17T22:58:13.000Z",
+      "url": "https://github.com/GravityGDev/Endstone-DiscordLink/releases/tag/v2.2.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_discordlink-2.2.3-py3-none-any.whl",
+          "url": "https://github.com/GravityGDev/Endstone-DiscordLink/releases/download/v2.2.3/endstone_discordlink-2.2.3-py3-none-any.whl",
+          "size": 31025,
+          "sha256": "5a67ea3b4307b5d715b77d6370e098a379a39ee5433debc319cf6a9ad3e77108",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "2.2.2",
+      "published": "2026-09-17T22:13:16.000Z",
+      "url": "https://github.com/GravityGDev/Endstone-DiscordLink/releases/tag/v2.2.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_discordlink-2.2.2-py3-none-any.whl",
+          "url": "https://github.com/GravityGDev/Endstone-DiscordLink/releases/download/v2.2.2/endstone_discordlink-2.2.2-py3-none-any.whl",
+          "size": 30237,
+          "sha256": "93190c5a917286566812c291c4ab0265f96a132a1cf35ebeee398bc584ca681e",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

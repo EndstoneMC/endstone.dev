@@ -1,0 +1,9 @@
+{
+  "id": "1e99d593-e4bc-498b-bb90-dde736d9ca67",
+  "name": "ArmorHide",
+  "description": "Per-player armor and elytra visibility for Endstone.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "ReallocAll/endstone-armorhide"
+}

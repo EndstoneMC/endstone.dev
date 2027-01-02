@@ -1,0 +1,9 @@
+{
+  "id": "d2310b8a-523a-4dfb-b8cd-1562cdae01dc",
+  "name": "PatPat",
+  "description": "Server side of PatPat for Bedrock: shares pats between players who have the PatPat mod.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "fruit-jazz/PatPat-Bedrock"
+}

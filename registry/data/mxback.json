@@ -1,0 +1,133 @@
+{
+  "plugin": "mxback",
+  "repositoryId": 1400946332,
+  "repository": "gxh6438/MXBack",
+  "listedRepository": "gxh6438/MXBack",
+  "status": "active",
+  "stars": 0,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/gxh6438/MXBack/v0.0.6/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "0.0.6",
+      "published": "2026-11-03T13:55:40.000Z",
+      "url": "https://github.com/gxh6438/MXBack/releases/tag/v0.0.6",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mxback-0.0.6-py3-none-any.whl",
+          "url": "https://github.com/gxh6438/MXBack/releases/download/v0.0.6/endstone_mxback-0.0.6-py3-none-any.whl",
+          "size": 92521,
+          "sha256": "76c8dd2b40db756225467fc9d3879fe8a4d6da7d546690b7b4deee9985d378a2",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.5",
+      "published": "2026-10-11T01:22:57.000Z",
+      "url": "https://github.com/gxh6438/MXBack/releases/tag/v0.0.5",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mxback-0.0.5-py3-none-any.whl",
+          "url": "https://github.com/gxh6438/MXBack/releases/download/v0.0.5/endstone_mxback-0.0.5-py3-none-any.whl",
+          "size": 91956,
+          "sha256": "d1200eb11c4c0db14e61eeaba830f6afc78fde64799a270d53050321c3f1af27",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.4",
+      "published": "2026-10-04T09:14:52.000Z",
+      "url": "https://github.com/gxh6438/MXBack/releases/tag/v0.0.4",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mxback-0.0.4-py3-none-any.whl",
+          "url": "https://github.com/gxh6438/MXBack/releases/download/v0.0.4/endstone_mxback-0.0.4-py3-none-any.whl",
+          "size": 91519,
+          "sha256": "800bc419fba9f5ba002b8657f0cdd29e07e67e0a73138ec47f1b6a35ca609379",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.3",
+      "published": "2026-10-04T06:11:34.000Z",
+      "url": "https://github.com/gxh6438/MXBack/releases/tag/v0.0.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mxback-0.0.3-py3-none-any.whl",
+          "url": "https://github.com/gxh6438/MXBack/releases/download/v0.0.3/endstone_mxback-0.0.3-py3-none-any.whl",
+          "size": 91078,
+          "sha256": "e43dd39876a9d272cc2d1fdc4b553e61fd5e871b416a47547b124abf60512f99",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.2",
+      "published": "2026-10-02T08:58:48.000Z",
+      "url": "https://github.com/gxh6438/MXBack/releases/tag/v0.0.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mxback-0.0.2-py3-none-any.whl",
+          "url": "https://github.com/gxh6438/MXBack/releases/download/v0.0.2/endstone_mxback-0.0.2-py3-none-any.whl",
+          "size": 90632,
+          "sha256": "96a1dfbb6c346dbfef7158df25e383823960196949579d9e8852a3596d56c1d1",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.0.1",
+      "published": "2026-10-02T02:37:00.000Z",
+      "url": "https://github.com/gxh6438/MXBack/releases/tag/v0.0.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_mxback-0.0.1-py3-none-any.whl",
+          "url": "https://github.com/gxh6438/MXBack/releases/download/v0.0.1/endstone_mxback-0.0.1-py3-none-any.whl",
+          "size": 85288,
+          "sha256": "e49242f5d332b0bc93927ab4655aef712c62e9b360db184de3d810292de9dae0",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

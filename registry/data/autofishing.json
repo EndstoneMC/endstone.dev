@@ -1,0 +1,35 @@
+{
+  "plugin": "autofishing",
+  "repositoryId": 1413053595,
+  "repository": "ReallocAll/endstone-autofishing",
+  "listedRepository": "ReallocAll/endstone-autofishing",
+  "status": "active",
+  "stars": 1,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-autofishing/v0.4.0/README.md",
+  "authors": [
+    "ReallocAll"
+  ],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "published": "2026-10-10T13:10:05.000Z",
+      "url": "https://github.com/ReallocAll/endstone-autofishing/releases/tag/v0.4.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_autofishing-0.4.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-autofishing/releases/download/v0.4.0/endstone_autofishing-0.4.0-py3-none-any.whl",
+          "size": 27761,
+          "sha256": "d1a9d03d929f06488122a8aa76f915d508aaaa954a168637998c384f050c3379",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

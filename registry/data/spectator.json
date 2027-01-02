@@ -1,0 +1,33 @@
+{
+  "plugin": "spectator",
+  "repositoryId": 1478810573,
+  "repository": "ReallocAll/endstone-spectator",
+  "listedRepository": "ReallocAll/endstone-spectator",
+  "status": "active",
+  "stars": 0,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-spectator/v0.1.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "published": "2026-12-01T05:20:47.000Z",
+      "url": "https://github.com/ReallocAll/endstone-spectator/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_spectator-0.1.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-spectator/releases/download/v0.1.0/endstone_spectator-0.1.0-py3-none-any.whl",
+          "size": 15677,
+          "sha256": "7ec95ab59329a7de531b908d423ff43fae39b861026cdbaa578c2cbb0d4c9364",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "8264bdfd-a079-4a5c-8de9-9a07512bf7a6",
+  "name": "ItemSort",
+  "description": "Inventory and Ender Chest sorting for Endstone servers.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "ReallocAll/endstone-item-sort"
+}

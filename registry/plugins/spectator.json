@@ -1,0 +1,9 @@
+{
+  "id": "04383834-2163-42fe-9c41-042fa3206407",
+  "name": "Endstone Spectator",
+  "description": "First-person player observation and private inventory snapshots for Endstone.",
+  "categories": [
+    "admin_tools"
+  ],
+  "repository": "ReallocAll/endstone-spectator"
+}

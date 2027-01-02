@@ -1,0 +1,9 @@
+{
+  "id": "d57ff1ab-fa01-46be-a591-a0fb02d1228e",
+  "name": "EndlinkGuard",
+  "description": "Endstone plugin that secures Minecraft Bedrock servers behind the Endlink proxy: verifies proxied joins, rejects direct ones, and restores the player's real XUID, IP and operator status.",
+  "categories": [
+    "protection"
+  ],
+  "repository": "luibara2/endlinkguard"
+}

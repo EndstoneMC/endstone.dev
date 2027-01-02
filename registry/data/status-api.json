@@ -1,0 +1,73 @@
+{
+  "plugin": "status_api",
+  "repositoryId": 1447187814,
+  "repository": "ReallocAll/endstone-status-api",
+  "listedRepository": "ReallocAll/endstone-status-api",
+  "status": "active",
+  "stars": 0,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-status-api/v0.1.2/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "0.1.2",
+      "published": "2026-11-14T06:16:07.000Z",
+      "url": "https://github.com/ReallocAll/endstone-status-api/releases/tag/v0.1.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_status_api-0.1.2-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-status-api/releases/download/v0.1.2/endstone_status_api-0.1.2-py3-none-any.whl",
+          "size": 31779,
+          "sha256": "026ea64879c2ec35b932573b368680831702833bdea64e20cb409c7fcba2a747",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "published": "2026-11-05T17:23:11.000Z",
+      "url": "https://github.com/ReallocAll/endstone-status-api/releases/tag/v0.1.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_status_api-0.1.1-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-status-api/releases/download/v0.1.1/endstone_status_api-0.1.1-py3-none-any.whl",
+          "size": 31761,
+          "sha256": "def07fea65c40d947716f332b68f9e712da10daccb960cc26dae85dc01f8a2e6",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-11-05T16:11:23.000Z",
+      "url": "https://github.com/ReallocAll/endstone-status-api/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_status_api-0.1.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-status-api/releases/download/v0.1.0/endstone_status_api-0.1.0-py3-none-any.whl",
+          "size": 31772,
+          "sha256": "9e3bcb299e2eef1c63fee8ac827f1a4aff0ace1d6e9df179aa4cb50128935df7",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

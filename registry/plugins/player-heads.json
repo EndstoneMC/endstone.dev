@@ -1,0 +1,9 @@
+{
+  "id": "d179bcdf-2f56-44c5-a229-2c6243a9d961",
+  "name": "Player Heads",
+  "description": "Drops the head of a player killed by another player, which can be placed or worn.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "HotTabGit/Player-Head-Endstone"
+}

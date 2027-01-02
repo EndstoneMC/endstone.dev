@@ -1,0 +1,33 @@
+{
+  "plugin": "join_messages",
+  "repositoryId": 1478437655,
+  "repository": "Maxim6321ua/elyzium-join-messages",
+  "listedRepository": "Maxim6321ua/elyzium-join-messages",
+  "status": "active",
+  "stars": 0,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/Maxim6321ua/elyzium-join-messages/v1.0.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "published": "2026-11-30T21:01:28.000Z",
+      "url": "https://github.com/Maxim6321ua/elyzium-join-messages/releases/tag/v1.0.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11.0",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_join_messages-1.0.0-py3-none-any.whl",
+          "url": "https://github.com/Maxim6321ua/elyzium-join-messages/releases/download/v1.0.0/endstone_join_messages-1.0.0-py3-none-any.whl",
+          "size": 52712,
+          "sha256": "fef9c5e7cb66f5eafede96a8172d6e04da9d087da410364c9d07a9df0dcfad0e",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

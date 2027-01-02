@@ -1,0 +1,9 @@
+{
+  "id": "44501ec3-28ed-4ac2-9767-52811f9ff9d5",
+  "name": "Elyzium Join Messages",
+  "description": "Custom join/leave messages with rank prefix and a random phrase, each player in their language.",
+  "categories": [
+    "chat"
+  ],
+  "repository": "Maxim6321ua/elyzium-join-messages"
+}

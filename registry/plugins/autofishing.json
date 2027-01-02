@@ -1,0 +1,9 @@
+{
+  "id": "2c560813-ad19-497c-a755-fa4f8125ebfe",
+  "name": "Endstone AutoFishing",
+  "description": "Event-driven low-overhead automatic fishing for Endstone.",
+  "categories": [
+    "gameplay"
+  ],
+  "repository": "ReallocAll/endstone-autofishing"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "c840de83-14e0-4736-b9e7-ed442b74b050",
+  "name": "Inari Connector",
+  "description": "A proximity voice chat plugin for Endstone, powered by Inari.",
+  "categories": [
+    "chat"
+  ],
+  "repository": "CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector"
+}

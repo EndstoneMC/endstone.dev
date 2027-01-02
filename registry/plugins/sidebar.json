@@ -1,0 +1,9 @@
+{
+  "id": "5af17476-2b73-433f-886f-f3214fdfa2ed",
+  "name": "Endstone Sidebar",
+  "description": "Custom sidebar plugin for Endstone.",
+  "categories": [
+    "misc"
+  ],
+  "repository": "TheNINJALLO/endstone-sidebar"
+}

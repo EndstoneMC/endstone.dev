@@ -1,0 +1,9 @@
+{
+  "id": "7e9090ac-176b-4853-adcf-d0b83622bc90",
+  "name": "Vanish",
+  "description": "Protocol-pinned, per-viewer vanish support for Endstone.",
+  "categories": [
+    "admin_tools"
+  ],
+  "repository": "luibara2/endstone-vanish"
+}

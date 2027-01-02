@@ -1,0 +1,53 @@
+{
+  "plugin": "kdr",
+  "repositoryId": 1482658573,
+  "repository": "whittte169/EndstoneKDR",
+  "listedRepository": "whittte169/EndstoneKDR",
+  "status": "active",
+  "stars": 0,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/whittte169/EndstoneKDR/1.0.1-stable/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "published": "2026-12-09T17:17:41.000Z",
+      "url": "https://github.com/whittte169/EndstoneKDR/releases/tag/1.0.1-stable",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11.0",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_kdr-1.0.1-py2.py3-none-any.whl",
+          "url": "https://github.com/whittte169/EndstoneKDR/releases/download/1.0.1-stable/endstone_kdr-1.0.1-py2.py3-none-any.whl",
+          "size": 3103,
+          "sha256": "5d590aa7e79383345e24aeeac0223841c4f6b70e1b4334956ff45608af1c25a8",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "published": "2026-12-03T21:02:06.000Z",
+      "url": "https://github.com/whittte169/EndstoneKDR/releases/tag/1.0.0-stable",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11.0",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_kdr-1.0.0-py2.py3-none-any.whl",
+          "url": "https://github.com/whittte169/EndstoneKDR/releases/download/1.0.0-stable/endstone_kdr-1.0.0-py2.py3-none-any.whl",
+          "size": 3106,
+          "sha256": "4d4bc2be04b50a57aabea72ad42f6945c0ec4d6bc31636860b8390f3fd755feb",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

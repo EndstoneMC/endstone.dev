@@ -1,0 +1,33 @@
+{
+  "plugin": "armorhide",
+  "repositoryId": 1478810293,
+  "repository": "ReallocAll/endstone-armorhide",
+  "listedRepository": "ReallocAll/endstone-armorhide",
+  "status": "active",
+  "stars": 1,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-armorhide/v0.1.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "published": "2026-12-01T05:21:05.000Z",
+      "url": "https://github.com/ReallocAll/endstone-armorhide/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.12",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_armorhide-0.1.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-armorhide/releases/download/v0.1.0/endstone_armorhide-0.1.0-py3-none-any.whl",
+          "size": 11492,
+          "sha256": "48559e8c547ab83a74355b872aa24980841fab424bc0721c82324e01f2fd02cb",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "plugin": "addons_helper",
+  "repositoryId": 1049780858,
+  "repository": "xiaoranawa/endstone-addonshelper",
+  "listedRepository": "xiaoranawa/endstone-addonshelper",
+  "status": "active",
+  "stars": 0,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/xiaoranawa/endstone-addonshelper/1.3.3/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "1.3.3",
+      "published": "2026-07-22T12:44:47.000Z",
+      "url": "https://github.com/xiaoranawa/endstone-addonshelper/releases/tag/1.3.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": "<0.12,>=0.11",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_addons_helper-1.3.3-py3-none-any.whl",
+          "url": "https://github.com/xiaoranawa/endstone-addonshelper/releases/download/1.3.3/endstone_addons_helper-1.3.3-py3-none-any.whl",
+          "size": 18344,
+          "sha256": "1a2125c47b7a8bfa5547557030f4bff131a6b3682e9d193ad744fe41978d4695",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "1.0.3",
+      "published": "2025-09-06T06:53:00.000Z",
+      "url": "https://github.com/xiaoranawa/endstone-addonshelper/releases/tag/v1.0.3",
+      "apiVersion": "0.10",
+      "requiresEndstone": ">=0.5.0",
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_addons_helper-1.0.3-py3-none-any.whl",
+          "url": "https://github.com/xiaoranawa/endstone-addonshelper/releases/download/v1.0.3/endstone_addons_helper-1.0.3-py3-none-any.whl",
+          "size": 7375,
+          "sha256": "78d0ef32fd66c3181ad567b2660fbced9d97dd062634eb47606e518ad6c3a4f6",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

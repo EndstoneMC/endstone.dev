@@ -1,0 +1,33 @@
+{
+  "plugin": "local_chat",
+  "repositoryId": 1478438317,
+  "repository": "Maxim6321ua/elyzium-local-chat",
+  "listedRepository": "Maxim6321ua/elyzium-local-chat",
+  "status": "active",
+  "stars": 0,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/Maxim6321ua/elyzium-local-chat/v1.0.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "published": "2026-11-30T21:01:44.000Z",
+      "url": "https://github.com/Maxim6321ua/elyzium-local-chat/releases/tag/v1.0.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11.0",
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_local_chat-1.0.0-py3-none-any.whl",
+          "url": "https://github.com/Maxim6321ua/elyzium-local-chat/releases/download/v1.0.0/endstone_local_chat-1.0.0-py3-none-any.whl",
+          "size": 52889,
+          "sha256": "021318ea2f2e6766696b18b3572b40db167faa1929ab1aa8c5accae4630a8eb8",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

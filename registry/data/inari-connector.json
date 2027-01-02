@@ -1,0 +1,95 @@
+{
+  "plugin": "inari",
+  "repositoryId": 1447498528,
+  "repository": "CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector",
+  "listedRepository": "CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector",
+  "status": "active",
+  "stars": 1,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector/v0.4.0/README.md",
+  "authors": [
+    "CircuitCrafter"
+  ],
+  "versions": [
+    {
+      "version": "0.4.0",
+      "published": "2026-11-15T15:32:25.000Z",
+      "url": "https://github.com/CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector/releases/tag/v0.4.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_inari-0.4.0-py3-none-any.whl",
+          "url": "https://github.com/CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector/releases/download/v0.4.0/endstone_inari-0.4.0-py3-none-any.whl",
+          "size": 35416,
+          "sha256": "2668cfa0472b3f661bf90d3adbc7f5d1d4681653ada3c7bd601e9d8ff1c6cda7",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "published": "2026-11-11T20:29:04.000Z",
+      "url": "https://github.com/CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector/releases/tag/v0.3.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_inari-0.3.0-py3-none-any.whl",
+          "url": "https://github.com/CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector/releases/download/v0.3.0/endstone_inari-0.3.0-py3-none-any.whl",
+          "size": 30678,
+          "sha256": "45e3b0a96bd34cfb5cf7015f7aa2144034e60e014b28a1cf79dd511eee47fd77",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "published": "2026-11-07T20:12:42.000Z",
+      "url": "https://github.com/CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector/releases/tag/v0.2.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_inari-0.2.0-py3-none-any.whl",
+          "url": "https://github.com/CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector/releases/download/v0.2.0/endstone_inari-0.2.0-py3-none-any.whl",
+          "size": 27598,
+          "sha256": "1bb16099e7525a301e68b90e8f66670d34ce449f9d3977403d98747f0ff47747",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "published": "2026-11-07T12:42:58.000Z",
+      "url": "https://github.com/CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_inari-0.1.0-py3-none-any.whl",
+          "url": "https://github.com/CircuitCrafter2/Endstone-Proximity-Voice-Chat--InariConnector/releases/download/v0.1.0/endstone_inari-0.1.0-py3-none-any.whl",
+          "size": 25632,
+          "sha256": "3e791ea19f51788fad71e1cf50a155eb2f9535822cbbbdbf73c41041dae42487",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

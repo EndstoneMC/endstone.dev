@@ -1,0 +1,35 @@
+{
+  "plugin": "suicide",
+  "repositoryId": 1413053831,
+  "repository": "ReallocAll/endstone-suicide",
+  "listedRepository": "ReallocAll/endstone-suicide",
+  "status": "active",
+  "stars": 0,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-suicide/v0.1.0/README.md",
+  "authors": [
+    "ReallocAll"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "published": "2026-10-10T13:08:14.000Z",
+      "url": "https://github.com/ReallocAll/endstone-suicide/releases/tag/v0.1.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_suicide-0.1.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-suicide/releases/download/v0.1.0/endstone_suicide-0.1.0-py3-none-any.whl",
+          "size": 14686,
+          "sha256": "f282c87c5b6b34ae2df6683164dc418e55b536cbf20d724b8a73b6744486e2b1",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

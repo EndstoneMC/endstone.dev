@@ -1,0 +1,9 @@
+{
+  "id": "9bedc7f2-11d1-4c24-b3c4-dac30e7c51f7",
+  "name": "DiscordLogger",
+  "description": "An Endstone plugin for logging server events to Discord webhooks.",
+  "categories": [
+    "admin_tools"
+  ],
+  "repository": "CircuitCrafter2/Endstone-DiscordLogger"
+}

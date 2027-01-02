@@ -1,0 +1,75 @@
+{
+  "plugin": "vanish",
+  "repositoryId": 1345094078,
+  "repository": "luibara2/endstone-vanish",
+  "listedRepository": "luibara2/endstone-vanish",
+  "status": "active",
+  "stars": 3,
+  "license": "Apache-2.0",
+  "readme": "https://raw.githubusercontent.com/luibara2/endstone-vanish/v0.1.9/README.md",
+  "authors": [
+    "luibara2"
+  ],
+  "versions": [
+    {
+      "version": "0.1.9",
+      "published": "2026-12-24T12:56:12.000Z",
+      "url": "https://github.com/luibara2/endstone-vanish/releases/tag/v0.1.9",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vanish-0.1.9-py3-none-any.whl",
+          "url": "https://github.com/luibara2/endstone-vanish/releases/download/v0.1.9/endstone_vanish-0.1.9-py3-none-any.whl",
+          "size": 32571,
+          "sha256": "18726d03c521409fc44f87004af282c79801a36267abe369d582870c6c1470ee",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.8",
+      "published": "2026-12-21T22:03:21.000Z",
+      "url": "https://github.com/luibara2/endstone-vanish/releases/tag/v0.1.8",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vanish-0.1.8-py3-none-any.whl",
+          "url": "https://github.com/luibara2/endstone-vanish/releases/download/v0.1.8/endstone_vanish-0.1.8-py3-none-any.whl",
+          "size": 30478,
+          "sha256": "6a306c7145fa62a787f109cb073f623358fd924dd543c95672e41ff825a42cfe",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.7",
+      "published": "2026-08-24T15:19:08.000Z",
+      "url": "https://github.com/luibara2/endstone-vanish/releases/tag/v0.1.7",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_vanish-0.1.7-py3-none-any.whl",
+          "url": "https://github.com/luibara2/endstone-vanish/releases/download/v0.1.7/endstone_vanish-0.1.7-py3-none-any.whl",
+          "size": 28909,
+          "sha256": "6d0c2a0120415293ac294784df782e8e94b076f0e7fe08c632fcec12f86726d9",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

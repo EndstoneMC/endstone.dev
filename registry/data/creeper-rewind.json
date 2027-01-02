@@ -1,0 +1,55 @@
+{
+  "plugin": "creeper_rewind",
+  "repositoryId": 1413053704,
+  "repository": "ReallocAll/endstone-creeper-rewind",
+  "listedRepository": "ReallocAll/endstone-creeper-rewind",
+  "status": "active",
+  "stars": 0,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-creeper-rewind/v0.1.3/README.md",
+  "authors": [
+    "ReallocAll"
+  ],
+  "versions": [
+    {
+      "version": "0.1.3",
+      "published": "2026-10-22T05:27:21.000Z",
+      "url": "https://github.com/ReallocAll/endstone-creeper-rewind/releases/tag/v0.1.3",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_creeper_rewind-0.1.3-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-creeper-rewind/releases/download/v0.1.3/endstone_creeper_rewind-0.1.3-py3-none-any.whl",
+          "size": 23473,
+          "sha256": "b94981950bb667896a678ebe55ede3119113002b7ef1bab1199d1933bb8fd57d",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.1.2",
+      "published": "2026-10-10T13:08:24.000Z",
+      "url": "https://github.com/ReallocAll/endstone-creeper-rewind/releases/tag/v0.1.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_creeper_rewind-0.1.2-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-creeper-rewind/releases/download/v0.1.2/endstone_creeper_rewind-0.1.2-py3-none-any.whl",
+          "size": 22125,
+          "sha256": "e6447c42113e536fd0b677d23da9d718528d8351ac2b00911d89bf16c30e6f84",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

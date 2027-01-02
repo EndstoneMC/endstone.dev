@@ -1,0 +1,33 @@
+{
+  "plugin": "discord_logger",
+  "repositoryId": 1375838034,
+  "repository": "CircuitCrafter2/Endstone-DiscordLogger",
+  "listedRepository": "CircuitCrafter2/Endstone-DiscordLogger",
+  "status": "active",
+  "stars": 0,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/CircuitCrafter2/Endstone-DiscordLogger/V1.0.0/README.md",
+  "authors": [],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "published": "2026-09-18T14:15:42.000Z",
+      "url": "https://github.com/CircuitCrafter2/Endstone-DiscordLogger/releases/tag/V1.0.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": null,
+      "requiresPython": ">=3.10",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_discord_logger-1.0.0-py3-none-any.whl",
+          "url": "https://github.com/CircuitCrafter2/Endstone-DiscordLogger/releases/download/V1.0.0/endstone_discord_logger-1.0.0-py3-none-any.whl",
+          "size": 18875,
+          "sha256": "1c81d5fa56bf42af964e7619f7b1a4d744f38a8f541efbc9d46fe20ff5003621",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

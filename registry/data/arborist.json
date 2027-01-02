@@ -1,0 +1,95 @@
+{
+  "plugin": "arborist",
+  "repositoryId": 1413053530,
+  "repository": "ReallocAll/endstone-arborist",
+  "listedRepository": "ReallocAll/endstone-arborist",
+  "status": "active",
+  "stars": 0,
+  "license": "GPL-3.0",
+  "readme": "https://raw.githubusercontent.com/ReallocAll/endstone-arborist/v0.4.2/README.md",
+  "authors": [
+    "ReallocAll"
+  ],
+  "versions": [
+    {
+      "version": "0.4.2",
+      "published": "2026-10-15T17:05:16.000Z",
+      "url": "https://github.com/ReallocAll/endstone-arborist/releases/tag/v0.4.2",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_arborist-0.4.2-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-arborist/releases/download/v0.4.2/endstone_arborist-0.4.2-py3-none-any.whl",
+          "size": 81148,
+          "sha256": "5f128ac1812fc3b667086cd61f450e17c7214b23176492de6bb39e0f45561af8",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.1",
+      "published": "2026-10-14T06:21:15.000Z",
+      "url": "https://github.com/ReallocAll/endstone-arborist/releases/tag/v0.4.1",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_arborist-0.4.1-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-arborist/releases/download/v0.4.1/endstone_arborist-0.4.1-py3-none-any.whl",
+          "size": 80974,
+          "sha256": "24cb68f548b6ba92dcf21d7c066d09ea6d65a7de61985e60095971b7119ab6dc",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "published": "2026-10-13T18:14:18.000Z",
+      "url": "https://github.com/ReallocAll/endstone-arborist/releases/tag/v0.4.0",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_arborist-0.4.0-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-arborist/releases/download/v0.4.0/endstone_arborist-0.4.0-py3-none-any.whl",
+          "size": 80902,
+          "sha256": "c1d377ec0271e7007026bd46d8731e3bc4026a500e9aa64732b5cc36ece66e77",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.3.4",
+      "published": "2026-10-10T13:08:18.000Z",
+      "url": "https://github.com/ReallocAll/endstone-arborist/releases/tag/v0.3.4",
+      "apiVersion": "0.11",
+      "requiresEndstone": ">=0.11",
+      "requiresPython": ">=3.11",
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_arborist-0.3.4-py3-none-any.whl",
+          "url": "https://github.com/ReallocAll/endstone-arborist/releases/download/v0.3.4/endstone_arborist-0.3.4-py3-none-any.whl",
+          "size": 76847,
+          "sha256": "cea16c9bfdd24831b22d16af6fa847ab63daff97769b178aefbf9f6a0006b455",
+          "language": "python",
+          "os": "any",
+          "tag": "py3-none-any"
+        }
+      ]
+    }
+  ]
+}

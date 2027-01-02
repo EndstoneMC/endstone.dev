@@ -1,0 +1,9 @@
+{
+  "id": "6f42a396-ba6f-4333-ac0c-2151890c5d03",
+  "name": "DiscordLink",
+  "description": "Discord Components V2 account linking and role sync for Endstone.",
+  "categories": [
+    "misc"
+  ],
+  "repository": "GravityGDev/Endstone-DiscordLink"
+}

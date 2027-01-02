@@ -1,0 +1,9 @@
+{
+  "id": "9ecabc26-5d4c-4804-910c-4e3fb0d4934d",
+  "name": "Ups and Downs",
+  "description": "Simulated stock trading on live US market prices, with a built-in system that teaches about stocks.",
+  "categories": [
+    "economy"
+  ],
+  "repository": "ARC-Game-Club/EndstoneMC-ARC-Ups-And-Downs"
+}

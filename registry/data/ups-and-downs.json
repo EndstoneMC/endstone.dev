@@ -1,0 +1,56 @@
+{
+  "plugin": "up_and_down",
+  "repositoryId": 1067961754,
+  "repository": "ARC-Game-Club/EndstoneMC-ARC-Ups-And-Downs",
+  "listedRepository": "ARC-Game-Club/EndstoneMC-ARC-Ups-And-Downs",
+  "status": "active",
+  "stars": 3,
+  "license": "MIT",
+  "readme": "https://raw.githubusercontent.com/ARC-Game-Club/EndstoneMC-ARC-Ups-And-Downs/v1.0.0/README.md",
+  "authors": [
+    "kitman",
+    "DEVILENMO"
+  ],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "published": "2026-09-18T08:26:36.000Z",
+      "url": "https://github.com/ARC-Game-Club/EndstoneMC-ARC-Ups-And-Downs/releases/tag/v1.0.0",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_up_and_down-1.0.0-py2.py3-none-any.whl",
+          "url": "https://github.com/ARC-Game-Club/EndstoneMC-ARC-Ups-And-Downs/releases/download/v1.0.0/endstone_up_and_down-1.0.0-py2.py3-none-any.whl",
+          "size": 59938,
+          "sha256": "a4d7f2a50db5e1d142f7d7412549bf5ce6365463b09e8b199c008038d52def1e",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "published": "2025-11-11T15:14:10.000Z",
+      "url": "https://github.com/ARC-Game-Club/EndstoneMC-ARC-Ups-And-Downs/releases/tag/release",
+      "apiVersion": "0.6",
+      "requiresEndstone": null,
+      "requiresPython": null,
+      "depends": null,
+      "files": [
+        {
+          "filename": "endstone_up_and_down-0.5.0-py2.py3-none-any.whl",
+          "url": "https://github.com/ARC-Game-Club/EndstoneMC-ARC-Ups-And-Downs/releases/download/release/endstone_up_and_down-0.5.0-py2.py3-none-any.whl",
+          "size": 36048,
+          "sha256": "a563c76895401f68e5027f4e5bd438bad2f31c3c76eec7443e382e0a3f669124",
+          "language": "python",
+          "os": "any",
+          "tag": "py2.py3-none-any"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "1e9810e5-c739-42c0-a554-bd0d7ca04796",
+  "name": "Addons Helper",
+  "description": "Installs and manages behavior packs, texture packs and resource packs from inside the game.",
+  "categories": [
+    "admin_tools"
+  ],
+  "repository": "xiaoranawa/endstone-addonshelper"
+}
