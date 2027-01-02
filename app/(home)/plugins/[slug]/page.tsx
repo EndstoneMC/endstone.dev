@@ -207,7 +207,7 @@ export default async function Page(props: PageProps<'/plugins/[slug]'>) {
         {Readme && (
           <>
             <h2 id="readme">README</h2>
-            <div className="[&_code]:wrap-anywhere">
+            <div className="wrap-break-word">
               <Readme components={components} />
             </div>
           </>

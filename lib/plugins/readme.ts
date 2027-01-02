@@ -29,17 +29,20 @@ function rehypeReadme(address: string) {
       element.tagName = `h${Number(tagName[1]) + 1}`;
     }
   };
-  const walk = (parent: Root | Element) => {
-    for (const child of parent.children) {
-      if (child.type !== 'element') continue;
+  const walk = (parent: Pick<Element, 'children'>, inHeading = false) => {
+    parent.children = parent.children.flatMap((child) => {
+      if (child.type !== 'element') return child;
+      const { properties, tagName } = child;
+      walk(child, inHeading || /^h[1-6]$/.test(tagName));
+      if (tagName === 'a' && (inHeading || properties.href === '#')) return child.children;
       change(child);
-      walk(child);
-    }
+      return child;
+    });
   };
   return (tree: Root) => {
     const title = tree.children.find((child) => child.type === 'element');
     if (title?.tagName === 'h1') tree.children.splice(tree.children.indexOf(title), 1);
-    walk(tree);
+    walk(tree as Pick<Element, 'children'>);
   };
 }
 
