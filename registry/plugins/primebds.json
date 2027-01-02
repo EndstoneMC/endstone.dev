@@ -1,9 +1,0 @@
-{
-  "id": "035ffbed-a33f-4a9d-9fe2-79334b32a901",
-  "name": "PrimeBDS",
-  "description": "Adds diagnostics, stability and quality-of-life features to a Bedrock server.",
-  "categories": [
-    "admin_tools"
-  ],
-  "repository": "PrimeStrat/primebds"
-}
