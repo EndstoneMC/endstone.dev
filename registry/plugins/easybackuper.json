@@ -1,7 +1,7 @@
 {
   "id": "9489bbfb-080d-428e-af87-13a189947699",
   "name": "EasyBackuper",
-  "description": "Backs up the world while the server keeps running.",
+  "description": "Backs up the world while the server keeps running. Needs the 7-Zip command-line program (7za).",
   "categories": [
     "world_management",
     "admin_tools"

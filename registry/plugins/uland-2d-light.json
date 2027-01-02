@@ -1,7 +1,7 @@
 {
   "id": "35de4258-8d47-4aa1-8606-dfc0c9f365de",
   "name": "ULand 2D Light",
-  "description": "A light 2D land system plugin with rich features for EndstoneMC.",
+  "description": "A light 2D land system plugin with rich features for EndstoneMC. Needs UMoney.",
   "categories": [
     "protection",
     "world_management"

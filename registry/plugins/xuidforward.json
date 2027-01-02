@@ -1,7 +1,7 @@
 {
   "id": "f15207ab-0a02-4b44-9b11-95c09e2e1c70",
   "name": "xuidforward",
-  "description": "Endstone plugin that forces BDS to register the XUID from self-signed logins.",
+  "description": "Endstone plugin that forces BDS to register the XUID from self-signed logins. Needs a proxy in front of the server and online-mode=false.",
   "categories": [
     "misc"
   ],

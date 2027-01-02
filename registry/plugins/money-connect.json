@@ -1,7 +1,7 @@
 {
   "id": "65227512-d5cd-4230-b3bd-32e647ad3fc3",
   "name": "Money Connect",
-  "description": "Unify the interfaces of various economy plugins for Endstone, provide unified calls, and support C++.",
+  "description": "Unify the interfaces of various economy plugins for Endstone, provide unified calls, and support C++. Needs UMoney, JSONMoney or JWEconomy.",
   "categories": [
     "dev_tools",
     "economy"

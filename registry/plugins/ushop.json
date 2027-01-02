@@ -1,7 +1,7 @@
 {
   "id": "797b82ad-a414-4424-9fdb-3e18e1057df3",
   "name": "UShop",
-  "description": "A powerful shop system plugin for EndstoneMC.",
+  "description": "A powerful shop system plugin for EndstoneMC. Needs UMoney or ARC Core.",
   "categories": [
     "economy"
   ],

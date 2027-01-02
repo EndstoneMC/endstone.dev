@@ -1,7 +1,7 @@
 {
   "id": "393fb5bd-ca30-4d14-8493-815c3c43a40d",
   "name": "Endstone Dimension Lock",
-  "description": "Endstone 0.11 plugin that blocks Nether/End entry while keeping the Overworld accessible.",
+  "description": "Blocks Nether/End entry while keeping the Overworld accessible.",
   "categories": [
     "world_management",
     "admin_tools"

@@ -1,7 +1,7 @@
 {
   "id": "8e277aba-35a2-4030-88a1-07ea679f0963",
   "name": "VoteUs",
-  "description": "A simple plugin to reward players for voting on multiple Minecraft server listing sites.",
+  "description": "A simple plugin to reward players for voting on multiple Minecraft server listing sites. Needs a listing and a key on a voting site.",
   "categories": [
     "gameplay"
   ],

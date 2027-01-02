@@ -1,7 +1,7 @@
 {
   "id": "7798e18b-4230-4571-abcd-f7711e228078",
   "name": "Chat Triggers",
-  "description": "Runs server commands when Twitch events such as follows, subscriptions and bits arrive.",
+  "description": "Runs server commands when Twitch events such as follows, subscriptions and bits arrive. Needs a Twitch app or a Streamlabs account.",
   "categories": [
     "misc"
   ],
